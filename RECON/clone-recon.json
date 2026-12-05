@@ -1,0 +1,4872 @@
+{
+  "label": "clone",
+  "url": "http://127.0.0.1:5173/",
+  "capturedAt": "2026-12-05T07:36:38.044Z",
+  "console": {
+    "errors": [],
+    "warnings": [],
+    "pageErrors": []
+  },
+  "navigation": [
+    {
+      "viewport": 1440,
+      "recovered": false,
+      "url": "http://127.0.0.1:5173/",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 768,
+      "recovered": false,
+      "url": "http://127.0.0.1:5173/",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 390,
+      "recovered": false,
+      "url": "http://127.0.0.1:5173/",
+      "readyState": "interactive"
+    }
+  ],
+  "captures": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "screenshots/clone-1440.png",
+      "signals": {
+        "href": "http://127.0.0.1:5173/",
+        "title": "branding & website design studio for founders | lunö",
+        "lang": "en",
+        "bodyTextChars": 6797,
+        "scrollHeight": 16976,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "h1": [
+          "brands and websites that look as good as your product actually is"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "brands and websites that look as good as your product actually is"
+          },
+          {
+            "tag": "h2",
+            "text": "about lunö"
+          },
+          {
+            "tag": "h2",
+            "text": "selected casesselected cases"
+          },
+          {
+            "tag": "h2",
+            "text": "services"
+          },
+          {
+            "tag": "h3",
+            "text": "brand identity"
+          },
+          {
+            "tag": "h3",
+            "text": "website design"
+          },
+          {
+            "tag": "h3",
+            "text": "development"
+          },
+          {
+            "tag": "h2",
+            "text": "what you can count onwhat you can count on"
+          },
+          {
+            "tag": "h3",
+            "text": "deadlines with a guarantee"
+          },
+          {
+            "tag": "h3",
+            "text": "a fixed price, in writing"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction first"
+          },
+          {
+            "tag": "h3",
+            "text": "straight answers"
+          },
+          {
+            "tag": "h3",
+            "text": "updates you don’t have to chase"
+          },
+          {
+            "tag": "h2",
+            "text": "awards and nominationsawards and nominations"
+          },
+          {
+            "tag": "h2",
+            "text": "what clients saywhat clients say"
+          },
+          {
+            "tag": "h2",
+            "text": "how we workhow we work"
+          },
+          {
+            "tag": "h3",
+            "text": "send us a brief"
+          },
+          {
+            "tag": "h3",
+            "text": "one conversation"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction"
+          },
+          {
+            "tag": "h3",
+            "text": "design & build"
+          },
+          {
+            "tag": "h3",
+            "text": "launch"
+          },
+          {
+            "tag": "h2",
+            "text": "questions before we startquestions before we start"
+          },
+          {
+            "tag": "h2",
+            "text": "contact lunö studio"
+          },
+          {
+            "tag": "h3",
+            "text": "we use cookies"
+          }
+        ],
+        "metaDescription": "brand identity, websites and landing pages for founders in europe and the us. fixed price from $500, landing page in 2–3 weeks. free site review.",
+        "counts": {
+          "links": 48,
+          "images": 38,
+          "video": 0,
+          "canvas": 2,
+          "sections": 19,
+          "forms": 1,
+          "buttons": 15,
+          "inputs": 10,
+          "interactive": 79,
+          "scripts": 2,
+          "stylesheets": 0
+        },
+        "frameworks": {
+          "react": true,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [
+          "http://127.0.0.1:5173/@vite/client",
+          "http://127.0.0.1:5173/src/entries/home.tsx?t=1796456133971"
+        ],
+        "stylesheets": [],
+        "sections": [
+          {
+            "tag": "header",
+            "id": "",
+            "className": "header",
+            "text": "#about#services#cases#blog#contactdiscuss a projectmenu",
+            "rect": {
+              "x": 22,
+              "y": 12,
+              "width": 1385,
+              "height": 41
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "nav",
+            "text": "#about#services#cases#blog#contact",
+            "rect": {
+              "x": 442,
+              "y": 12,
+              "width": 453,
+              "height": 41
+            },
+            "style": {
+              "display": "flex",
+              "position": "absolute",
+              "backgroundColor": "rgba(255, 252, 244, 0.78)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "top",
+            "className": "",
+            "text": "available for projectsbrands and websites that look as good as your product actually isLuna, head of the studiostrategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result.discuss a p",
+            "rect": {
+              "x": 0,
+              "y": -4338,
+              "width": 1428,
+              "height": 16591
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "content",
+            "className": "hero hero-c",
+            "text": "available for projectsbrands and websites that look as good as your product actually isLuna, head of the studiostrategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result.discuss a p",
+            "rect": {
+              "x": 20,
+              "y": -4273,
+              "width": 1389,
+              "height": 810
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 90, 126)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "about",
+            "className": "about card reveal px-in in",
+            "text": "#about us#about usabout lunölunö is an independent design studio founded by yana s. we design brand identities and websites for founders in europe and the us, from one‑page landings to complex digital systemsmore about the studio >",
+            "rect": {
+              "x": 20,
+              "y": -3452,
+              "width": 1389,
+              "height": 654
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(243, 249, 255)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "cases",
+            "className": "cases cs-wide",
+            "text": "#cases#casesselected casesselected casessee all cases >SET#e-commerce · ux/ui · brandingonline store and brand identity for handmade bagsMidas#corporate · ux/uibold multi-page website for a digital marketing agencyBeeyawn#corporate · ux/ui2",
+            "rect": {
+              "x": 20,
+              "y": -2660,
+              "width": 1389,
+              "height": 3532
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "services",
+            "className": "services sv",
+            "text": "#our services#our services#our servicesservicesbrand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboar",
+            "rect": {
+              "x": 20,
+              "y": 1008,
+              "width": 1389,
+              "height": 2039
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboard & concept directions03 logo & variations04 co",
+            "rect": {
+              "x": 28,
+              "y": 1898,
+              "width": 451,
+              "height": 440
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "website designfrom $800 · 2–6 weeksa website that explains what you do on the first screen and leads visitors to one action: contacting you or buying.01 audit of your current site & competitors02 structure & wireframes03 desktop & mobile de",
+            "rect": {
+              "x": 489,
+              "y": 1898,
+              "width": 451,
+              "height": 440
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "developmentfrom $500 · from 2 weekswe build exactly what we designed, on a cms you can edit yourself. changing a text or a photo won’t need a developer.01 responsive front-end02 cms setup03 animations & interactions04 basic seo & analytics0",
+            "rect": {
+              "x": 949,
+              "y": 1898,
+              "width": 451,
+              "height": 440
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "adv av",
+            "text": "#our advantages#our advantageswhat you can count onwhat you can count ondeadlines with a guaranteea landing page in 2–3 weeks, a full website in 4–6 weeks. if we’re more than 20% late, your next project is 20% off.a fixed price, in writingy",
+            "rect": {
+              "x": 20,
+              "y": 3185,
+              "width": 1389,
+              "height": 2654
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "stats",
+            "text": "our clients raised their prices after a rebrand by up to30%years designing brands and websites4+of projects delivered on time95%",
+            "rect": {
+              "x": 20,
+              "y": 5976,
+              "width": 1389,
+              "height": 302
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "awards",
+            "text": "#awards#awardsawards and nominationsawards and nominationslunö studio2026WD web design of the daylunö studio2026CSSDA UI awardlunö studio2026CSSDA UX awardlunö studio2026CSSDA innovation awardlunö studio2026CSSDA special kudoslunö studio202",
+            "rect": {
+              "x": 20,
+              "y": 6415,
+              "width": 1389,
+              "height": 754
+            },
+            "style": {
+              "display": "block",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "reviews",
+            "className": "reviews rq-wrap",
+            "text": "#reviews#reviewswhat clients saywhat clients say[<][>]“01 / 05The team created a truly stylish brand identity for my company. They listened carefully to everything I asked for and delivered high-quality work, fast. I’d definitely recommend ",
+            "rect": {
+              "x": 20,
+              "y": 7306,
+              "width": 1389,
+              "height": 635
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "process",
+            "className": "process pw",
+            "text": "#process#processhow we workhow we worksend us a brieftell us what you’re building, who it’s for, and what you want to change.one conversationwe discuss the task, align on goals, and define the right direction together. you get a fixed quote",
+            "rect": {
+              "x": 20,
+              "y": 8078,
+              "width": 1389,
+              "height": 2613
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "faq",
+            "className": "faq",
+            "text": "#faq#faqquestions before we startquestions before we startdiscuss a project01what do you do, and who for?brand identities, websites and landing pages, from design to development. we work with founders and businesses of any size and industry",
+            "rect": {
+              "x": 20,
+              "y": 10828,
+              "width": 1389,
+              "height": 563
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "contacts",
+            "className": "contacts",
+            "text": "contact lunö studiocöntact usLuna, founder’s cattell us what you’re building and when you’d like to launchwe reply within 24 hoursnot sure where to start? get a free 15-minute video review of your site or brandi agree to the processing of m",
+            "rect": {
+              "x": 20,
+              "y": 11529,
+              "width": 1389,
+              "height": 705
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer",
+            "text": "mainservicesfaqcontactpagesaboutcasesblogcontacthey@designluno.cominstagramtelegramwhatsappbehancelegalprivacy policycookie policycookie settings5 DEC · ho chi minh",
+            "rect": {
+              "x": 20,
+              "y": 12253,
+              "width": 1389,
+              "height": 365
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 90, 126)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "mmenu",
+            "text": "home01about02services03cases04blog05contact06discuss a projecthey@designluno.comwhatsapptelegraminstagrambehance",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "style": {
+              "display": "none",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--cloth-cream",
+            "#FFFDF7"
+          ],
+          [
+            "--cloth-oat",
+            "#FFF6E6"
+          ],
+          [
+            "--cloth-frost",
+            "#F3F9FF"
+          ],
+          [
+            "--cloth-shadow",
+            "#F0E4CC"
+          ],
+          [
+            "--thread-ink",
+            "#2B2140"
+          ],
+          [
+            "--thread-chestnut",
+            "#C24A1E"
+          ],
+          [
+            "--thread-gold",
+            "#FFB400"
+          ],
+          [
+            "--thread-coral",
+            "#FF5A7E"
+          ],
+          [
+            "--thread-blue",
+            "#2B7BFF"
+          ],
+          [
+            "--thread-sage",
+            "#12C9A0"
+          ],
+          [
+            "--thread-ink-hi",
+            "rgba(255, 255, 255, 0.32)"
+          ],
+          [
+            "--thread-ink-lo",
+            "rgba(43, 33, 64, 0.3)"
+          ],
+          [
+            "--bg",
+            "var(--cloth-cream)"
+          ],
+          [
+            "--beige",
+            "var(--thread-ink)"
+          ],
+          [
+            "--beige-2",
+            "rgba(43, 33, 64, 0.72)"
+          ],
+          [
+            "--pink",
+            "var(--thread-coral)"
+          ],
+          [
+            "--glass",
+            "rgba(255, 255, 255, 0.68)"
+          ],
+          [
+            "--glass-2",
+            "rgba(255, 255, 255, 0.52)"
+          ],
+          [
+            "--glass-blur",
+            "blur(16px) saturate(1.06)"
+          ],
+          [
+            "--surface",
+            "var(--cloth-oat)"
+          ],
+          [
+            "--mono",
+            "\"Inter Variable\", \"Inter\", system-ui, sans-serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--weave-twill",
+            "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(45deg, rgba(194, 74, 30, 0.022) 0 2px, transparent 2px 11px)"
+          ],
+          [
+            "--weave-plain",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.03) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.024) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 6px)"
+          ],
+          [
+            "--weave-frost",
+            "repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.035) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.028) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.8) 0 1px, transparent 1px 5px)"
+          ],
+          [
+            "--weave-canvas",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.05) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.045) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 8px),\n    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 8px)"
+          ],
+          [
+            "--cloth-relief",
+            "radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),\n    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%)"
+          ],
+          [
+            "--patch-shadow",
+            "0 1px 0 rgba(255, 255, 255, 0.85),\n    0 12px 26px -14px rgba(43, 33, 64, 0.22),\n    0 2px 5px -2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--patch-inner",
+            "inset 0 1px 0 rgba(255, 255, 255, 0.95),\n    inset 0 -1px 0 rgba(43, 33, 64, 0.06),\n    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--thread-raise",
+            "0 1px 0 rgba(255, 255, 255, 0.6),\n    0 -1px 0 rgba(43, 33, 64, 0.2),\n    0 2px 3px rgba(43, 33, 64, 0.16)"
+          ],
+          [
+            "--thread-raise-soft",
+            "0 1px 0 rgba(255, 255, 255, 0.7),\n    0 1px 2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--stitch-color",
+            "var(--thread-chestnut)"
+          ],
+          [
+            "--stitch-dash",
+            "9px 7px"
+          ],
+          [
+            "--stitch-width",
+            "2px"
+          ],
+          [
+            "--stitch-inset",
+            "9px"
+          ],
+          [
+            "--ease-out-soft",
+            "cubic-bezier(0.2, 0.7, 0.2, 1)"
+          ],
+          [
+            "--ease-spring",
+            "cubic-bezier(0.34, 1.35, 0.64, 1)"
+          ],
+          [
+            "--ease-stitch",
+            "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          ],
+          [
+            "--ease-drape",
+            "cubic-bezier(0.76, 0, 0.24, 1)"
+          ],
+          [
+            "--grad-coral",
+            "linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%)"
+          ],
+          [
+            "--grad-gold",
+            "linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%)"
+          ],
+          [
+            "--grad-plum",
+            "linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%)"
+          ],
+          [
+            "--grad-oat",
+            "linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%)"
+          ],
+          [
+            "--grad-frost",
+            "linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%)"
+          ],
+          [
+            "--sh",
+            "600px"
+          ],
+          [
+            "--r",
+            "190px"
+          ],
+          [
+            "--sh",
+            "min(780px,calc(100vh / var(--dz,1) - 60px))"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--sheen",
+            "-30%"
+          ],
+          [
+            "--x",
+            "50%"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--cloth-cream",
+            "#FFFDF7"
+          ],
+          [
+            "--cloth-oat",
+            "#FFF6E6"
+          ],
+          [
+            "--cloth-frost",
+            "#F3F9FF"
+          ],
+          [
+            "--cloth-shadow",
+            "#F0E4CC"
+          ],
+          [
+            "--thread-ink",
+            "#2B2140"
+          ],
+          [
+            "--thread-chestnut",
+            "#C24A1E"
+          ],
+          [
+            "--thread-gold",
+            "#FFB400"
+          ],
+          [
+            "--thread-coral",
+            "#FF5A7E"
+          ],
+          [
+            "--thread-blue",
+            "#2B7BFF"
+          ],
+          [
+            "--thread-sage",
+            "#12C9A0"
+          ],
+          [
+            "--thread-ink-hi",
+            "rgba(255, 255, 255, 0.32)"
+          ],
+          [
+            "--thread-ink-lo",
+            "rgba(43, 33, 64, 0.3)"
+          ],
+          [
+            "--bg",
+            "#FFFDF7"
+          ],
+          [
+            "--beige",
+            "#2B2140"
+          ],
+          [
+            "--beige-2",
+            "rgba(43, 33, 64, 0.72)"
+          ],
+          [
+            "--pink",
+            "#FF5A7E"
+          ],
+          [
+            "--glass",
+            "rgba(255, 255, 255, 0.68)"
+          ],
+          [
+            "--glass-2",
+            "rgba(255, 255, 255, 0.52)"
+          ],
+          [
+            "--glass-blur",
+            "blur(16px) saturate(1.06)"
+          ],
+          [
+            "--surface",
+            "#FFF6E6"
+          ],
+          [
+            "--mono",
+            "\"Inter Variable\", \"Inter\", system-ui, sans-serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--weave-twill",
+            "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(45deg, rgba(194, 74, 30, 0.022) 0 2px, transparent 2px 11px)"
+          ],
+          [
+            "--weave-plain",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.03) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.024) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 6px)"
+          ],
+          [
+            "--weave-frost",
+            "repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.035) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.028) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.8) 0 1px, transparent 1px 5px)"
+          ],
+          [
+            "--weave-canvas",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.05) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.045) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 8px),\n    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 8px)"
+          ],
+          [
+            "--cloth-relief",
+            "radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),\n    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%)"
+          ],
+          [
+            "--patch-shadow",
+            "0 1px 0 rgba(255, 255, 255, 0.85),\n    0 12px 26px -14px rgba(43, 33, 64, 0.22),\n    0 2px 5px -2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--patch-inner",
+            "inset 0 1px 0 rgba(255, 255, 255, 0.95),\n    inset 0 -1px 0 rgba(43, 33, 64, 0.06),\n    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--thread-raise",
+            "0 1px 0 rgba(255, 255, 255, 0.6),\n    0 -1px 0 rgba(43, 33, 64, 0.2),\n    0 2px 3px rgba(43, 33, 64, 0.16)"
+          ],
+          [
+            "--thread-raise-soft",
+            "0 1px 0 rgba(255, 255, 255, 0.7),\n    0 1px 2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--stitch-color",
+            "#C24A1E"
+          ],
+          [
+            "--stitch-dash",
+            "9px 7px"
+          ],
+          [
+            "--stitch-width",
+            "2px"
+          ],
+          [
+            "--stitch-inset",
+            "9px"
+          ],
+          [
+            "--ease-out-soft",
+            "cubic-bezier(0.2, 0.7, 0.2, 1)"
+          ],
+          [
+            "--ease-spring",
+            "cubic-bezier(0.34, 1.35, 0.64, 1)"
+          ],
+          [
+            "--ease-stitch",
+            "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          ],
+          [
+            "--ease-drape",
+            "cubic-bezier(0.76, 0, 0.24, 1)"
+          ],
+          [
+            "--grad-coral",
+            "linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%)"
+          ],
+          [
+            "--grad-gold",
+            "linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%)"
+          ],
+          [
+            "--grad-plum",
+            "linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%)"
+          ],
+          [
+            "--grad-oat",
+            "linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%)"
+          ],
+          [
+            "--grad-frost",
+            "linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%)"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(255, 253, 247)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0px, rgba(43, 33, 64, 0.04) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 4px), repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0px, rgba(255, 255, 255, 0.7) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 4px), repeating-linear-gradient(4"
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(255, 252, 244, 0.78)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgba(43, 34, 30, 0.14)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(255, 90, 126)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 180, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "menu",
+              "backgroundColor": "rgb(255, 246, 230)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "Arial",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(43, 33, 64)",
+              "color": "rgb(255, 253, 247)",
+              "borderColor": "rgb(255, 253, 247)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "deadlines with a guaranteea landing page",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "a fixed price, in writingyou know the fu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "you see the direction firstyou approve t",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "straight answersif an idea could hurt yo",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "updates you don’t have to chaseregular u",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[<]",
+              "backgroundColor": "rgba(255, 252, 244, 0.3)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[>]",
+              "backgroundColor": "rgba(255, 252, 244, 0.5)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 180, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "01what do you do, and who for?",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "smooth",
+          "scrollSnapRules": 5,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 7
+        },
+        "fonts": [
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Sometype Mono",
+          "Sometype Mono",
+          "Sometype Mono",
+          "Sometype Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+1F00-1FFF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "500",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 500; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff\") format(\"woff\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "500",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 500; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff\") format(\"woff\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "600",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 600; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff\") format(\"woff\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "600",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 600; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff\") format(\"woff\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          }
+        ],
+        "resources": {
+          "images": [
+            "http://127.0.0.1:5173/img/fabric.webp",
+            "http://127.0.0.1:5173/img/logo.webp",
+            "http://127.0.0.1:5173/img/cat/pupil-0.webp",
+            "http://127.0.0.1:5173/img/cat/eyes.webp",
+            "http://127.0.0.1:5173/img/cat/pupil-1.webp",
+            "http://127.0.0.1:5173/img/icon-adv-1.webp",
+            "http://127.0.0.1:5173/img/cat/base.webp",
+            "http://127.0.0.1:5173/img/footer-band.webp",
+            "http://127.0.0.1:5173/img/icon-eye.webp",
+            "http://127.0.0.1:5173/img/awards/wdod.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-ui.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-ux.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-inn.webp",
+            "http://127.0.0.1:5173/img/awards/wd.webp",
+            "http://127.0.0.1:5173/favicon.ico",
+            "http://127.0.0.1:5173/img/case-set-cover.webp",
+            "http://127.0.0.1:5173/img/case-midas-cover.webp",
+            "http://127.0.0.1:5173/img/case-bee-cover.webp",
+            "http://127.0.0.1:5173/img/icon-star.webp",
+            "http://127.0.0.1:5173/img/case-form-cover.webp",
+            "http://127.0.0.1:5173/img/icon-adv-2.webp",
+            "http://127.0.0.1:5173/img/icon-adv-3.webp",
+            "http://127.0.0.1:5173/img/icon-adv-4.webp",
+            "http://127.0.0.1:5173/img/icon-adv-5.webp",
+            "http://127.0.0.1:5173/img/icon-stat-1.webp",
+            "http://127.0.0.1:5173/img/icon-stat-2.webp",
+            "http://127.0.0.1:5173/img/icon-stat-3.webp",
+            "http://127.0.0.1:5173/img/review-anton.webp",
+            "http://127.0.0.1:5173/img/review-sveta.webp",
+            "http://127.0.0.1:5173/img/review-danil.webp",
+            "http://127.0.0.1:5173/img/num-02.webp",
+            "http://127.0.0.1:5173/img/num-01.webp",
+            "http://127.0.0.1:5173/img/num-04.webp",
+            "http://127.0.0.1:5173/img/num-03.webp",
+            "http://127.0.0.1:5173/img/num-05.webp",
+            "http://127.0.0.1:5173/img/luna.webp"
+          ],
+          "fonts": [
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2",
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:5173/img/logo.webp",
+            "srcset": "",
+            "alt": "lunö",
+            "width": 588,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/eyes.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 780,
+            "height": 770
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/pupil-0.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 76,
+            "height": 76
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/pupil-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 76,
+            "height": 76
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/base.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 780,
+            "height": 770
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-eye.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 268,
+            "height": 168
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-set-cover.webp",
+            "srcset": "",
+            "alt": "SET — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-midas-cover.webp",
+            "srcset": "",
+            "alt": "Midas — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-bee-cover.webp",
+            "srcset": "",
+            "alt": "Beeyawn — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-form-cover.webp",
+            "srcset": "",
+            "alt": "førm — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-2.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-3.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-4.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-5.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-2.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-3.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/wdod.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-ui.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-ux.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-inn.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/wd.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-anton.webp",
+            "srcset": "",
+            "alt": "Anton G., founder at førm",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-sveta.webp",
+            "srcset": "",
+            "alt": "Sveta, CEO at SET",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-danil.webp",
+            "srcset": "",
+            "alt": "Danil, Founder at Midas",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-altynai.webp",
+            "srcset": "",
+            "alt": "Altynai, Social Media Manager at ORTA",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-alexandra.webp",
+            "srcset": "",
+            "alt": "Alexandra, Lawyer at Ruskapital",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-01.webp",
+            "srcset": "",
+            "alt": "step 01",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-02.webp",
+            "srcset": "",
+            "alt": "step 02",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-03.webp",
+            "srcset": "",
+            "alt": "step 03",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-04.webp",
+            "srcset": "",
+            "alt": "step 04",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-05.webp",
+            "srcset": "",
+            "alt": "step 05",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/luna.webp",
+            "srcset": "",
+            "alt": "Luna, the studio founder’s cat",
+            "width": 240,
+            "height": 240
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/footer-band.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 1800,
+            "height": 400
+          }
+        ],
+        "canvases": [
+          {
+            "width": 300,
+            "height": 150,
+            "cssWidth": 0,
+            "cssHeight": 0
+          },
+          {
+            "width": 200,
+            "height": 56,
+            "cssWidth": 97.953125,
+            "cssHeight": 27.421875
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "screenshot": "screenshots/clone-768.png",
+      "signals": {
+        "href": "http://127.0.0.1:5173/",
+        "title": "branding & website design studio for founders | lunö",
+        "lang": "en",
+        "bodyTextChars": 6722,
+        "scrollHeight": 16887,
+        "viewport": {
+          "width": 768,
+          "height": 900
+        },
+        "h1": [
+          "brands and websites that look as good as your product actually is"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "brands and websites that look as good as your product actually is"
+          },
+          {
+            "tag": "h2",
+            "text": "about lunö"
+          },
+          {
+            "tag": "h2",
+            "text": "selected casesselected cases"
+          },
+          {
+            "tag": "h2",
+            "text": "services"
+          },
+          {
+            "tag": "h3",
+            "text": "brand identity"
+          },
+          {
+            "tag": "h3",
+            "text": "website design"
+          },
+          {
+            "tag": "h3",
+            "text": "development"
+          },
+          {
+            "tag": "h2",
+            "text": "what you can count onwhat you can count on"
+          },
+          {
+            "tag": "h3",
+            "text": "deadlines with a guarantee"
+          },
+          {
+            "tag": "h3",
+            "text": "a fixed price, in writing"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction first"
+          },
+          {
+            "tag": "h3",
+            "text": "straight answers"
+          },
+          {
+            "tag": "h3",
+            "text": "updates you don’t have to chase"
+          },
+          {
+            "tag": "h2",
+            "text": "awards and nominationsawards and nominations"
+          },
+          {
+            "tag": "h2",
+            "text": "what clients saywhat clients say"
+          },
+          {
+            "tag": "h2",
+            "text": "how we workhow we work"
+          },
+          {
+            "tag": "h3",
+            "text": "send us a brief"
+          },
+          {
+            "tag": "h3",
+            "text": "one conversation"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction"
+          },
+          {
+            "tag": "h3",
+            "text": "design & build"
+          },
+          {
+            "tag": "h3",
+            "text": "launch"
+          },
+          {
+            "tag": "h2",
+            "text": "questions before we startquestions before we start"
+          },
+          {
+            "tag": "h2",
+            "text": "contact lunö studio"
+          },
+          {
+            "tag": "h3",
+            "text": "we use cookies"
+          }
+        ],
+        "metaDescription": "brand identity, websites and landing pages for founders in europe and the us. fixed price from $500, landing page in 2–3 weeks. free site review.",
+        "counts": {
+          "links": 48,
+          "images": 38,
+          "video": 0,
+          "canvas": 2,
+          "sections": 19,
+          "forms": 1,
+          "buttons": 15,
+          "inputs": 10,
+          "interactive": 79,
+          "scripts": 2,
+          "stylesheets": 0
+        },
+        "frameworks": {
+          "react": true,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [
+          "http://127.0.0.1:5173/@vite/client",
+          "http://127.0.0.1:5173/src/entries/home.tsx?t=1796456133971"
+        ],
+        "stylesheets": [],
+        "sections": [
+          {
+            "tag": "header",
+            "id": "",
+            "className": "header",
+            "text": "#about#services#cases#blog#contactdiscuss a projectmenu",
+            "rect": {
+              "x": 12,
+              "y": 12,
+              "width": 732,
+              "height": 42
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "nav",
+            "text": "#about#services#cases#blog#contact",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "style": {
+              "display": "none",
+              "position": "absolute",
+              "backgroundColor": "rgba(255, 252, 244, 0.78)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "top",
+            "className": "",
+            "text": "available for projectsbrands and websites that look as good as your product actually isLuna, head of the studiostrategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result.discuss a p",
+            "rect": {
+              "x": 0,
+              "y": -4054,
+              "width": 756,
+              "height": 16063
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "content",
+            "className": "hero hero-c",
+            "text": "available for projectsbrands and websites that look as good as your product actually isLuna, head of the studiostrategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result.discuss a p",
+            "rect": {
+              "x": 12,
+              "y": -3988,
+              "width": 732,
+              "height": 660
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 90, 126)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "about",
+            "className": "about card reveal in px-in",
+            "text": "#about us#about usabout lunölunö is an independent design studio founded by yana s. we design brand identities and websites for founders in europe and the us, from one‑page landings to complex digital systemsmore about the studio >",
+            "rect": {
+              "x": 12,
+              "y": -3316,
+              "width": 732,
+              "height": 608
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(243, 249, 255)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "cases",
+            "className": "cases cs-wide",
+            "text": "#cases#casesselected casesselected casessee all cases >SET#e-commerce · ux/ui · brandingonline store and brand identity for handmade bagsMidas#corporate · ux/uibold multi-page website for a digital marketing agencyBeeyawn#corporate · ux/ui2",
+            "rect": {
+              "x": 12,
+              "y": -2628,
+              "width": 732,
+              "height": 2559
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "services",
+            "className": "services sv",
+            "text": "#our services#our services#our servicesservicesbrand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboar",
+            "rect": {
+              "x": 12,
+              "y": 11,
+              "width": 732,
+              "height": 2880
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboard & concept directions03 logo & variations04 co",
+            "rect": {
+              "x": 12,
+              "y": 644,
+              "width": 732,
+              "height": 390
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "website designfrom $800 · 2–6 weeksa website that explains what you do on the first screen and leads visitors to one action: contacting you or buying.01 audit of your current site & competitors02 structure & wireframes03 desktop & mobile de",
+            "rect": {
+              "x": 12,
+              "y": 1216,
+              "width": 732,
+              "height": 376
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "developmentfrom $500 · from 2 weekswe build exactly what we designed, on a cms you can edit yourself. changing a text or a photo won’t need a developer.01 responsive front-end02 cms setup03 animations & interactions04 basic seo & analytics0",
+            "rect": {
+              "x": 12,
+              "y": 1230,
+              "width": 732,
+              "height": 362
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "adv av",
+            "text": "#our advantages#our advantageswhat you can count onwhat you can count ondeadlines with a guaranteea landing page in 2–3 weeks, a full website in 4–6 weeks. if we’re more than 20% late, your next project is 20% off.a fixed price, in writingy",
+            "rect": {
+              "x": 12,
+              "y": 2971,
+              "width": 732,
+              "height": 2710
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "stats",
+            "text": "our clients raised their prices after a rebrand by up to30%years designing brands and websites4+of projects delivered on time95%",
+            "rect": {
+              "x": 12,
+              "y": 5761,
+              "width": 732,
+              "height": 680
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "awards",
+            "text": "#awards#awardsawards and nominationsawards and nominationslunö studio2026WD web design of the daylunö studio2026CSSDA UI awardlunö studio2026CSSDA UX awardlunö studio2026CSSDA innovation awardlunö studio2026CSSDA special kudoslunö studio202",
+            "rect": {
+              "x": 12,
+              "y": 6521,
+              "width": 732,
+              "height": 728
+            },
+            "style": {
+              "display": "block",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "reviews",
+            "className": "reviews rq-wrap",
+            "text": "#reviews#reviewswhat clients saywhat clients say[<][>]“01 / 05The team created a truly stylish brand identity for my company. They listened carefully to everything I asked for and delivered high-quality work, fast. I’d definitely recommend ",
+            "rect": {
+              "x": 12,
+              "y": 7329,
+              "width": 732,
+              "height": 505
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "process",
+            "className": "process pw",
+            "text": "#process#processhow we workhow we worksend us a brieftell us what you’re building, who it’s for, and what you want to change.one conversationwe discuss the task, align on goals, and define the right direction together. you get a fixed quote",
+            "rect": {
+              "x": 12,
+              "y": 7913,
+              "width": 732,
+              "height": 2280
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "faq",
+            "className": "faq",
+            "text": "#faq#faqquestions before we startquestions before we startdiscuss a project01what do you do, and who for?brand identities, websites and landing pages, from design to development. we work with founders and businesses of any size and industry",
+            "rect": {
+              "x": 12,
+              "y": 10273,
+              "width": 732,
+              "height": 981
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "contacts",
+            "className": "contacts",
+            "text": "contact lunö studiocöntact usLuna, founder’s cattell us what you’re building and when you’d like to launchwe reply within 24 hoursnot sure where to start? get a free 15-minute video review of your site or brandi agree to the processing of m",
+            "rect": {
+              "x": 12,
+              "y": 11334,
+              "width": 732,
+              "height": 655
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer",
+            "text": "mainservicesfaqcontactpagesaboutcasesblogcontacthey@designluno.cominstagramtelegramwhatsappbehancelegalprivacy policycookie policycookie settings5 DEC · ho chi minh",
+            "rect": {
+              "x": 12,
+              "y": 12009,
+              "width": 732,
+              "height": 811
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 90, 126)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "mmenu",
+            "text": "home01about02services03cases04blog05contact06discuss a projecthey@designluno.comwhatsapptelegraminstagrambehance",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 756,
+              "height": 900
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgb(255, 253, 247)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--cloth-cream",
+            "#FFFDF7"
+          ],
+          [
+            "--cloth-oat",
+            "#FFF6E6"
+          ],
+          [
+            "--cloth-frost",
+            "#F3F9FF"
+          ],
+          [
+            "--cloth-shadow",
+            "#F0E4CC"
+          ],
+          [
+            "--thread-ink",
+            "#2B2140"
+          ],
+          [
+            "--thread-chestnut",
+            "#C24A1E"
+          ],
+          [
+            "--thread-gold",
+            "#FFB400"
+          ],
+          [
+            "--thread-coral",
+            "#FF5A7E"
+          ],
+          [
+            "--thread-blue",
+            "#2B7BFF"
+          ],
+          [
+            "--thread-sage",
+            "#12C9A0"
+          ],
+          [
+            "--thread-ink-hi",
+            "rgba(255, 255, 255, 0.32)"
+          ],
+          [
+            "--thread-ink-lo",
+            "rgba(43, 33, 64, 0.3)"
+          ],
+          [
+            "--bg",
+            "var(--cloth-cream)"
+          ],
+          [
+            "--beige",
+            "var(--thread-ink)"
+          ],
+          [
+            "--beige-2",
+            "rgba(43, 33, 64, 0.72)"
+          ],
+          [
+            "--pink",
+            "var(--thread-coral)"
+          ],
+          [
+            "--glass",
+            "rgba(255, 255, 255, 0.68)"
+          ],
+          [
+            "--glass-2",
+            "rgba(255, 255, 255, 0.52)"
+          ],
+          [
+            "--glass-blur",
+            "blur(16px) saturate(1.06)"
+          ],
+          [
+            "--surface",
+            "var(--cloth-oat)"
+          ],
+          [
+            "--mono",
+            "\"Inter Variable\", \"Inter\", system-ui, sans-serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--weave-twill",
+            "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(45deg, rgba(194, 74, 30, 0.022) 0 2px, transparent 2px 11px)"
+          ],
+          [
+            "--weave-plain",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.03) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.024) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 6px)"
+          ],
+          [
+            "--weave-frost",
+            "repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.035) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.028) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.8) 0 1px, transparent 1px 5px)"
+          ],
+          [
+            "--weave-canvas",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.05) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.045) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 8px),\n    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 8px)"
+          ],
+          [
+            "--cloth-relief",
+            "radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),\n    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%)"
+          ],
+          [
+            "--patch-shadow",
+            "0 1px 0 rgba(255, 255, 255, 0.85),\n    0 12px 26px -14px rgba(43, 33, 64, 0.22),\n    0 2px 5px -2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--patch-inner",
+            "inset 0 1px 0 rgba(255, 255, 255, 0.95),\n    inset 0 -1px 0 rgba(43, 33, 64, 0.06),\n    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--thread-raise",
+            "0 1px 0 rgba(255, 255, 255, 0.6),\n    0 -1px 0 rgba(43, 33, 64, 0.2),\n    0 2px 3px rgba(43, 33, 64, 0.16)"
+          ],
+          [
+            "--thread-raise-soft",
+            "0 1px 0 rgba(255, 255, 255, 0.7),\n    0 1px 2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--stitch-color",
+            "var(--thread-chestnut)"
+          ],
+          [
+            "--stitch-dash",
+            "9px 7px"
+          ],
+          [
+            "--stitch-width",
+            "2px"
+          ],
+          [
+            "--stitch-inset",
+            "9px"
+          ],
+          [
+            "--ease-out-soft",
+            "cubic-bezier(0.2, 0.7, 0.2, 1)"
+          ],
+          [
+            "--ease-spring",
+            "cubic-bezier(0.34, 1.35, 0.64, 1)"
+          ],
+          [
+            "--ease-stitch",
+            "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          ],
+          [
+            "--ease-drape",
+            "cubic-bezier(0.76, 0, 0.24, 1)"
+          ],
+          [
+            "--grad-coral",
+            "linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%)"
+          ],
+          [
+            "--grad-gold",
+            "linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%)"
+          ],
+          [
+            "--grad-plum",
+            "linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%)"
+          ],
+          [
+            "--grad-oat",
+            "linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%)"
+          ],
+          [
+            "--grad-frost",
+            "linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%)"
+          ],
+          [
+            "--sh",
+            "600px"
+          ],
+          [
+            "--r",
+            "190px"
+          ],
+          [
+            "--sh",
+            "min(780px,calc(100vh / var(--dz,1) - 60px))"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--sheen",
+            "-30%"
+          ],
+          [
+            "--x",
+            "50%"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--cloth-cream",
+            "#FFFDF7"
+          ],
+          [
+            "--cloth-oat",
+            "#FFF6E6"
+          ],
+          [
+            "--cloth-frost",
+            "#F3F9FF"
+          ],
+          [
+            "--cloth-shadow",
+            "#F0E4CC"
+          ],
+          [
+            "--thread-ink",
+            "#2B2140"
+          ],
+          [
+            "--thread-chestnut",
+            "#C24A1E"
+          ],
+          [
+            "--thread-gold",
+            "#FFB400"
+          ],
+          [
+            "--thread-coral",
+            "#FF5A7E"
+          ],
+          [
+            "--thread-blue",
+            "#2B7BFF"
+          ],
+          [
+            "--thread-sage",
+            "#12C9A0"
+          ],
+          [
+            "--thread-ink-hi",
+            "rgba(255, 255, 255, 0.32)"
+          ],
+          [
+            "--thread-ink-lo",
+            "rgba(43, 33, 64, 0.3)"
+          ],
+          [
+            "--bg",
+            "#FFFDF7"
+          ],
+          [
+            "--beige",
+            "#2B2140"
+          ],
+          [
+            "--beige-2",
+            "rgba(43, 33, 64, 0.72)"
+          ],
+          [
+            "--pink",
+            "#FF5A7E"
+          ],
+          [
+            "--glass",
+            "rgba(255, 255, 255, 0.68)"
+          ],
+          [
+            "--glass-2",
+            "rgba(255, 255, 255, 0.52)"
+          ],
+          [
+            "--glass-blur",
+            "blur(16px) saturate(1.06)"
+          ],
+          [
+            "--surface",
+            "#FFF6E6"
+          ],
+          [
+            "--mono",
+            "\"Inter Variable\", \"Inter\", system-ui, sans-serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--r-in",
+            "10px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--weave-twill",
+            "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(45deg, rgba(194, 74, 30, 0.022) 0 2px, transparent 2px 11px)"
+          ],
+          [
+            "--weave-plain",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.03) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.024) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 6px)"
+          ],
+          [
+            "--weave-frost",
+            "repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.035) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.028) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.8) 0 1px, transparent 1px 5px)"
+          ],
+          [
+            "--weave-canvas",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.05) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.045) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 8px),\n    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 8px)"
+          ],
+          [
+            "--cloth-relief",
+            "radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),\n    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%)"
+          ],
+          [
+            "--patch-shadow",
+            "0 1px 0 rgba(255, 255, 255, 0.85),\n    0 12px 26px -14px rgba(43, 33, 64, 0.22),\n    0 2px 5px -2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--patch-inner",
+            "inset 0 1px 0 rgba(255, 255, 255, 0.95),\n    inset 0 -1px 0 rgba(43, 33, 64, 0.06),\n    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--thread-raise",
+            "0 1px 0 rgba(255, 255, 255, 0.6),\n    0 -1px 0 rgba(43, 33, 64, 0.2),\n    0 2px 3px rgba(43, 33, 64, 0.16)"
+          ],
+          [
+            "--thread-raise-soft",
+            "0 1px 0 rgba(255, 255, 255, 0.7),\n    0 1px 2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--stitch-color",
+            "#C24A1E"
+          ],
+          [
+            "--stitch-dash",
+            "9px 7px"
+          ],
+          [
+            "--stitch-width",
+            "2px"
+          ],
+          [
+            "--stitch-inset",
+            "9px"
+          ],
+          [
+            "--ease-out-soft",
+            "cubic-bezier(0.2, 0.7, 0.2, 1)"
+          ],
+          [
+            "--ease-spring",
+            "cubic-bezier(0.34, 1.35, 0.64, 1)"
+          ],
+          [
+            "--ease-stitch",
+            "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          ],
+          [
+            "--ease-drape",
+            "cubic-bezier(0.76, 0, 0.24, 1)"
+          ],
+          [
+            "--grad-coral",
+            "linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%)"
+          ],
+          [
+            "--grad-gold",
+            "linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%)"
+          ],
+          [
+            "--grad-plum",
+            "linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%)"
+          ],
+          [
+            "--grad-oat",
+            "linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%)"
+          ],
+          [
+            "--grad-frost",
+            "linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%)"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(255, 253, 247)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0px, rgba(43, 33, 64, 0.04) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 4px), repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0px, rgba(255, 255, 255, 0.7) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 4px), repeating-linear-gradient(4"
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(255, 252, 244, 0.78)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgba(43, 34, 30, 0.14)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(255, 90, 126)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 180, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "menu",
+              "backgroundColor": "rgb(255, 246, 230)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgba(110, 71, 48, 0.45)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(43, 33, 64)",
+              "color": "rgb(255, 253, 247)",
+              "borderColor": "rgb(255, 253, 247)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "deadlines with a guaranteea landing page",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "a fixed price, in writingyou know the fu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "you see the direction firstyou approve t",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "straight answersif an idea could hurt yo",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "updates you don’t have to chaseregular u",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[<]",
+              "backgroundColor": "rgba(255, 252, 244, 0.3)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[>]",
+              "backgroundColor": "rgba(255, 252, 244, 0.5)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 180, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "01what do you do, and who for?",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "smooth",
+          "scrollSnapRules": 5,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 8
+        },
+        "fonts": [
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Sometype Mono",
+          "Sometype Mono",
+          "Sometype Mono",
+          "Sometype Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+1F00-1FFF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "500",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 500; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff\") format(\"woff\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "500",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 500; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff\") format(\"woff\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "600",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 600; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff\") format(\"woff\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "600",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 600; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff\") format(\"woff\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          }
+        ],
+        "resources": {
+          "images": [
+            "http://127.0.0.1:5173/img/fabric.webp",
+            "http://127.0.0.1:5173/img/logo.webp",
+            "http://127.0.0.1:5173/img/cat/eyes.webp",
+            "http://127.0.0.1:5173/img/cat/pupil-0.webp",
+            "http://127.0.0.1:5173/img/cat/pupil-1.webp",
+            "http://127.0.0.1:5173/img/cat/base.webp",
+            "http://127.0.0.1:5173/img/icon-adv-1.webp",
+            "http://127.0.0.1:5173/img/footer-band.webp",
+            "http://127.0.0.1:5173/img/awards/wdod.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-ui.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-ux.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-inn.webp",
+            "http://127.0.0.1:5173/img/awards/wd.webp",
+            "http://127.0.0.1:5173/img/icon-eye.webp",
+            "http://127.0.0.1:5173/img/case-set-cover.webp",
+            "http://127.0.0.1:5173/img/case-midas-cover.webp",
+            "http://127.0.0.1:5173/img/icon-star.webp",
+            "http://127.0.0.1:5173/img/case-bee-cover.webp",
+            "http://127.0.0.1:5173/img/case-form-cover.webp",
+            "http://127.0.0.1:5173/img/icon-adv-2.webp",
+            "http://127.0.0.1:5173/img/icon-adv-3.webp",
+            "http://127.0.0.1:5173/img/icon-adv-4.webp",
+            "http://127.0.0.1:5173/img/icon-adv-5.webp",
+            "http://127.0.0.1:5173/img/icon-stat-1.webp",
+            "http://127.0.0.1:5173/img/icon-stat-2.webp",
+            "http://127.0.0.1:5173/img/icon-stat-3.webp",
+            "http://127.0.0.1:5173/img/review-anton.webp",
+            "http://127.0.0.1:5173/img/review-sveta.webp",
+            "http://127.0.0.1:5173/img/num-01.webp",
+            "http://127.0.0.1:5173/img/num-02.webp",
+            "http://127.0.0.1:5173/img/num-03.webp",
+            "http://127.0.0.1:5173/img/num-05.webp",
+            "http://127.0.0.1:5173/img/num-04.webp",
+            "http://127.0.0.1:5173/img/luna.webp"
+          ],
+          "fonts": [
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2",
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:5173/img/logo.webp",
+            "srcset": "",
+            "alt": "lunö",
+            "width": 588,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/eyes.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 780,
+            "height": 770
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/pupil-0.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 76,
+            "height": 76
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/pupil-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 76,
+            "height": 76
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/base.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 780,
+            "height": 770
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-eye.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 268,
+            "height": 168
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-set-cover.webp",
+            "srcset": "",
+            "alt": "SET — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-midas-cover.webp",
+            "srcset": "",
+            "alt": "Midas — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-bee-cover.webp",
+            "srcset": "",
+            "alt": "Beeyawn — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-form-cover.webp",
+            "srcset": "",
+            "alt": "førm — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-2.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-3.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-4.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-5.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-2.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-3.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/wdod.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-ui.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-ux.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-inn.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/wd.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-anton.webp",
+            "srcset": "",
+            "alt": "Anton G., founder at førm",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-sveta.webp",
+            "srcset": "",
+            "alt": "Sveta, CEO at SET",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-danil.webp",
+            "srcset": "",
+            "alt": "Danil, Founder at Midas",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-altynai.webp",
+            "srcset": "",
+            "alt": "Altynai, Social Media Manager at ORTA",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-alexandra.webp",
+            "srcset": "",
+            "alt": "Alexandra, Lawyer at Ruskapital",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-01.webp",
+            "srcset": "",
+            "alt": "step 01",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-02.webp",
+            "srcset": "",
+            "alt": "step 02",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-03.webp",
+            "srcset": "",
+            "alt": "step 03",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-04.webp",
+            "srcset": "",
+            "alt": "step 04",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-05.webp",
+            "srcset": "",
+            "alt": "step 05",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/luna.webp",
+            "srcset": "",
+            "alt": "Luna, the studio founder’s cat",
+            "width": 240,
+            "height": 240
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/footer-band.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 1800,
+            "height": 400
+          }
+        ],
+        "canvases": [
+          {
+            "width": 300,
+            "height": 150,
+            "cssWidth": 0,
+            "cssHeight": 0
+          },
+          {
+            "width": 200,
+            "height": 56,
+            "cssWidth": 100,
+            "cssHeight": 28
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "screenshot": "screenshots/clone-390.png",
+      "signals": {
+        "href": "http://127.0.0.1:5173/",
+        "title": "branding & website design studio for founders | lunö",
+        "lang": "en",
+        "bodyTextChars": 6722,
+        "scrollHeight": 16489,
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "h1": [
+          "brands and websites that look as good as your product actually is"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "brands and websites that look as good as your product actually is"
+          },
+          {
+            "tag": "h2",
+            "text": "about lunö"
+          },
+          {
+            "tag": "h2",
+            "text": "selected casesselected cases"
+          },
+          {
+            "tag": "h2",
+            "text": "services"
+          },
+          {
+            "tag": "h3",
+            "text": "brand identity"
+          },
+          {
+            "tag": "h3",
+            "text": "website design"
+          },
+          {
+            "tag": "h3",
+            "text": "development"
+          },
+          {
+            "tag": "h2",
+            "text": "what you can count onwhat you can count on"
+          },
+          {
+            "tag": "h3",
+            "text": "deadlines with a guarantee"
+          },
+          {
+            "tag": "h3",
+            "text": "a fixed price, in writing"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction first"
+          },
+          {
+            "tag": "h3",
+            "text": "straight answers"
+          },
+          {
+            "tag": "h3",
+            "text": "updates you don’t have to chase"
+          },
+          {
+            "tag": "h2",
+            "text": "awards and nominationsawards and nominations"
+          },
+          {
+            "tag": "h2",
+            "text": "what clients saywhat clients say"
+          },
+          {
+            "tag": "h2",
+            "text": "how we workhow we work"
+          },
+          {
+            "tag": "h3",
+            "text": "send us a brief"
+          },
+          {
+            "tag": "h3",
+            "text": "one conversation"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction"
+          },
+          {
+            "tag": "h3",
+            "text": "design & build"
+          },
+          {
+            "tag": "h3",
+            "text": "launch"
+          },
+          {
+            "tag": "h2",
+            "text": "questions before we startquestions before we start"
+          },
+          {
+            "tag": "h2",
+            "text": "contact lunö studio"
+          },
+          {
+            "tag": "h3",
+            "text": "we use cookies"
+          }
+        ],
+        "metaDescription": "brand identity, websites and landing pages for founders in europe and the us. fixed price from $500, landing page in 2–3 weeks. free site review.",
+        "counts": {
+          "links": 48,
+          "images": 38,
+          "video": 0,
+          "canvas": 2,
+          "sections": 19,
+          "forms": 1,
+          "buttons": 15,
+          "inputs": 10,
+          "interactive": 79,
+          "scripts": 2,
+          "stylesheets": 0
+        },
+        "frameworks": {
+          "react": true,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": false
+        },
+        "scripts": [
+          "http://127.0.0.1:5173/@vite/client",
+          "http://127.0.0.1:5173/src/entries/home.tsx?t=1796456133971"
+        ],
+        "stylesheets": [],
+        "sections": [
+          {
+            "tag": "header",
+            "id": "",
+            "className": "header",
+            "text": "#about#services#cases#blog#contactdiscuss a projectmenu",
+            "rect": {
+              "x": 12,
+              "y": 12,
+              "width": 354,
+              "height": 42
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "nav",
+            "text": "#about#services#cases#blog#contact",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "style": {
+              "display": "none",
+              "position": "absolute",
+              "backgroundColor": "rgba(255, 252, 244, 0.78)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "top",
+            "className": "",
+            "text": "available for projectsbrands and websites that look as good as your product actually isLuna, head of the studiostrategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result.discuss a p",
+            "rect": {
+              "x": 0,
+              "y": -3946,
+              "width": 378,
+              "height": 15666
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "content",
+            "className": "hero hero-c",
+            "text": "available for projectsbrands and websites that look as good as your product actually isLuna, head of the studiostrategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result.discuss a p",
+            "rect": {
+              "x": 12,
+              "y": -3880,
+              "width": 354,
+              "height": 805
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 90, 126)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "about",
+            "className": "about card reveal px-in in",
+            "text": "#about us#about usabout lunölunö is an independent design studio founded by yana s. we design brand identities and websites for founders in europe and the us, from one‑page landings to complex digital systemsmore about the studio >",
+            "rect": {
+              "x": 12,
+              "y": -3063,
+              "width": 354,
+              "height": 627
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(243, 249, 255)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "cases",
+            "className": "cases cs-wide",
+            "text": "#cases#casesselected casesselected casessee all cases >SET#e-commerce · ux/ui · brandingonline store and brand identity for handmade bagsMidas#corporate · ux/uibold multi-page website for a digital marketing agencyBeeyawn#corporate · ux/ui2",
+            "rect": {
+              "x": 12,
+              "y": -2355,
+              "width": 354,
+              "height": 1708
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "services",
+            "className": "services sv",
+            "text": "#our services#our services#our servicesservicesbrand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboar",
+            "rect": {
+              "x": 12,
+              "y": -567,
+              "width": 354,
+              "height": 2880
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboard & concept directions03 logo & variations04 co",
+            "rect": {
+              "x": 12,
+              "y": 307,
+              "width": 354,
+              "height": 448
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "website designfrom $800 · 2–6 weeksa website that explains what you do on the first screen and leads visitors to one action: contacting you or buying.01 audit of your current site & competitors02 structure & wireframes03 desktop & mobile de",
+            "rect": {
+              "x": 12,
+              "y": 864,
+              "width": 354,
+              "height": 434
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "developmentfrom $500 · from 2 weekswe build exactly what we designed, on a cms you can edit yourself. changing a text or a photo won’t need a developer.01 responsive front-end02 cms setup03 animations & interactions04 basic seo & analytics0",
+            "rect": {
+              "x": 12,
+              "y": 1190,
+              "width": 354,
+              "height": 420
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgba(255, 252, 244, 0.86)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "adv av",
+            "text": "#our advantages#our advantageswhat you can count onwhat you can count ondeadlines with a guaranteea landing page in 2–3 weeks, a full website in 4–6 weeks. if we’re more than 20% late, your next project is 20% off.a fixed price, in writingy",
+            "rect": {
+              "x": 12,
+              "y": 2393,
+              "width": 354,
+              "height": 2710
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "stats",
+            "text": "our clients raised their prices after a rebrand by up to30%years designing brands and websites4+of projects delivered on time95%",
+            "rect": {
+              "x": 12,
+              "y": 5183,
+              "width": 354,
+              "height": 680
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "awards",
+            "text": "#awards#awardsawards and nominationsawards and nominationslunö studio2026WD web design of the daylunö studio2026CSSDA UI awardlunö studio2026CSSDA UX awardlunö studio2026CSSDA innovation awardlunö studio2026CSSDA special kudoslunö studio202",
+            "rect": {
+              "x": 12,
+              "y": 5943,
+              "width": 354,
+              "height": 792
+            },
+            "style": {
+              "display": "block",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "reviews",
+            "className": "reviews rq-wrap",
+            "text": "#reviews#reviewswhat clients saywhat clients say[<][>]“01 / 05The team created a truly stylish brand identity for my company. They listened carefully to everything I asked for and delivered high-quality work, fast. I’d definitely recommend ",
+            "rect": {
+              "x": 12,
+              "y": 6815,
+              "width": 354,
+              "height": 561
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "process",
+            "className": "process pw",
+            "text": "#process#processhow we workhow we worksend us a brieftell us what you’re building, who it’s for, and what you want to change.one conversationwe discuss the task, align on goals, and define the right direction together. you get a fixed quote",
+            "rect": {
+              "x": 12,
+              "y": 7455,
+              "width": 354,
+              "height": 2280
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "faq",
+            "className": "faq",
+            "text": "#faq#faqquestions before we startquestions before we startdiscuss a project01what do you do, and who for?brand identities, websites and landing pages, from design to development. we work with founders and businesses of any size and industry",
+            "rect": {
+              "x": 12,
+              "y": 9815,
+              "width": 354,
+              "height": 1094
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "contacts",
+            "className": "contacts",
+            "text": "contact lunö studiocöntact usLuna, founder’s cattell us what you’re building and when you’d like to launchwe reply within 24 hoursnot sure where to start? get a free 15-minute video review of your site or brandi agree to the processing of m",
+            "rect": {
+              "x": 12,
+              "y": 10989,
+              "width": 354,
+              "height": 710
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer",
+            "text": "mainservicesfaqcontactpagesaboutcasesblogcontacthey@designluno.cominstagramtelegramwhatsappbehancelegalprivacy policycookie policycookie settings5 DEC · ho chi minh",
+            "rect": {
+              "x": 12,
+              "y": 11720,
+              "width": 354,
+              "height": 811
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 90, 126)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "mmenu",
+            "text": "home01about02services03cases04blog05contact06discuss a projecthey@designluno.comwhatsapptelegraminstagrambehance",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 378,
+              "height": 900
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgb(255, 253, 247)",
+              "color": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "fontSize": "16px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--cloth-cream",
+            "#FFFDF7"
+          ],
+          [
+            "--cloth-oat",
+            "#FFF6E6"
+          ],
+          [
+            "--cloth-frost",
+            "#F3F9FF"
+          ],
+          [
+            "--cloth-shadow",
+            "#F0E4CC"
+          ],
+          [
+            "--thread-ink",
+            "#2B2140"
+          ],
+          [
+            "--thread-chestnut",
+            "#C24A1E"
+          ],
+          [
+            "--thread-gold",
+            "#FFB400"
+          ],
+          [
+            "--thread-coral",
+            "#FF5A7E"
+          ],
+          [
+            "--thread-blue",
+            "#2B7BFF"
+          ],
+          [
+            "--thread-sage",
+            "#12C9A0"
+          ],
+          [
+            "--thread-ink-hi",
+            "rgba(255, 255, 255, 0.32)"
+          ],
+          [
+            "--thread-ink-lo",
+            "rgba(43, 33, 64, 0.3)"
+          ],
+          [
+            "--bg",
+            "var(--cloth-cream)"
+          ],
+          [
+            "--beige",
+            "var(--thread-ink)"
+          ],
+          [
+            "--beige-2",
+            "rgba(43, 33, 64, 0.72)"
+          ],
+          [
+            "--pink",
+            "var(--thread-coral)"
+          ],
+          [
+            "--glass",
+            "rgba(255, 255, 255, 0.68)"
+          ],
+          [
+            "--glass-2",
+            "rgba(255, 255, 255, 0.52)"
+          ],
+          [
+            "--glass-blur",
+            "blur(16px) saturate(1.06)"
+          ],
+          [
+            "--surface",
+            "var(--cloth-oat)"
+          ],
+          [
+            "--mono",
+            "\"Inter Variable\", \"Inter\", system-ui, sans-serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--weave-twill",
+            "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(45deg, rgba(194, 74, 30, 0.022) 0 2px, transparent 2px 11px)"
+          ],
+          [
+            "--weave-plain",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.03) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.024) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 6px)"
+          ],
+          [
+            "--weave-frost",
+            "repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.035) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.028) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.8) 0 1px, transparent 1px 5px)"
+          ],
+          [
+            "--weave-canvas",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.05) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.045) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 8px),\n    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 8px)"
+          ],
+          [
+            "--cloth-relief",
+            "radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),\n    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%)"
+          ],
+          [
+            "--patch-shadow",
+            "0 1px 0 rgba(255, 255, 255, 0.85),\n    0 12px 26px -14px rgba(43, 33, 64, 0.22),\n    0 2px 5px -2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--patch-inner",
+            "inset 0 1px 0 rgba(255, 255, 255, 0.95),\n    inset 0 -1px 0 rgba(43, 33, 64, 0.06),\n    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--thread-raise",
+            "0 1px 0 rgba(255, 255, 255, 0.6),\n    0 -1px 0 rgba(43, 33, 64, 0.2),\n    0 2px 3px rgba(43, 33, 64, 0.16)"
+          ],
+          [
+            "--thread-raise-soft",
+            "0 1px 0 rgba(255, 255, 255, 0.7),\n    0 1px 2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--stitch-color",
+            "var(--thread-chestnut)"
+          ],
+          [
+            "--stitch-dash",
+            "9px 7px"
+          ],
+          [
+            "--stitch-width",
+            "2px"
+          ],
+          [
+            "--stitch-inset",
+            "9px"
+          ],
+          [
+            "--ease-out-soft",
+            "cubic-bezier(0.2, 0.7, 0.2, 1)"
+          ],
+          [
+            "--ease-spring",
+            "cubic-bezier(0.34, 1.35, 0.64, 1)"
+          ],
+          [
+            "--ease-stitch",
+            "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          ],
+          [
+            "--ease-drape",
+            "cubic-bezier(0.76, 0, 0.24, 1)"
+          ],
+          [
+            "--grad-coral",
+            "linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%)"
+          ],
+          [
+            "--grad-gold",
+            "linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%)"
+          ],
+          [
+            "--grad-plum",
+            "linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%)"
+          ],
+          [
+            "--grad-oat",
+            "linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%)"
+          ],
+          [
+            "--grad-frost",
+            "linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%)"
+          ],
+          [
+            "--sh",
+            "600px"
+          ],
+          [
+            "--r",
+            "190px"
+          ],
+          [
+            "--sh",
+            "min(780px,calc(100vh / var(--dz,1) - 60px))"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--sheen",
+            "-30%"
+          ],
+          [
+            "--x",
+            "50%"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--cloth-cream",
+            "#FFFDF7"
+          ],
+          [
+            "--cloth-oat",
+            "#FFF6E6"
+          ],
+          [
+            "--cloth-frost",
+            "#F3F9FF"
+          ],
+          [
+            "--cloth-shadow",
+            "#F0E4CC"
+          ],
+          [
+            "--thread-ink",
+            "#2B2140"
+          ],
+          [
+            "--thread-chestnut",
+            "#C24A1E"
+          ],
+          [
+            "--thread-gold",
+            "#FFB400"
+          ],
+          [
+            "--thread-coral",
+            "#FF5A7E"
+          ],
+          [
+            "--thread-blue",
+            "#2B7BFF"
+          ],
+          [
+            "--thread-sage",
+            "#12C9A0"
+          ],
+          [
+            "--thread-ink-hi",
+            "rgba(255, 255, 255, 0.32)"
+          ],
+          [
+            "--thread-ink-lo",
+            "rgba(43, 33, 64, 0.3)"
+          ],
+          [
+            "--bg",
+            "#FFFDF7"
+          ],
+          [
+            "--beige",
+            "#2B2140"
+          ],
+          [
+            "--beige-2",
+            "rgba(43, 33, 64, 0.72)"
+          ],
+          [
+            "--pink",
+            "#FF5A7E"
+          ],
+          [
+            "--glass",
+            "rgba(255, 255, 255, 0.68)"
+          ],
+          [
+            "--glass-2",
+            "rgba(255, 255, 255, 0.52)"
+          ],
+          [
+            "--glass-blur",
+            "blur(16px) saturate(1.06)"
+          ],
+          [
+            "--surface",
+            "#FFF6E6"
+          ],
+          [
+            "--mono",
+            "\"Inter Variable\", \"Inter\", system-ui, sans-serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--r-in",
+            "10px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--weave-twill",
+            "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(45deg, rgba(194, 74, 30, 0.022) 0 2px, transparent 2px 11px)"
+          ],
+          [
+            "--weave-plain",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.03) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.024) 0 1px, transparent 1px 3px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.55) 0 1px, transparent 1px 6px)"
+          ],
+          [
+            "--weave-frost",
+            "repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.035) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.028) 0 1px, transparent 1px 2px),\n    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.8) 0 1px, transparent 1px 5px)"
+          ],
+          [
+            "--weave-canvas",
+            "repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.05) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.045) 0 1px, transparent 1px 4px),\n    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.5) 0 1px, transparent 1px 8px),\n    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.45) 0 1px, transparent 1px 8px)"
+          ],
+          [
+            "--cloth-relief",
+            "radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),\n    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%)"
+          ],
+          [
+            "--patch-shadow",
+            "0 1px 0 rgba(255, 255, 255, 0.85),\n    0 12px 26px -14px rgba(43, 33, 64, 0.22),\n    0 2px 5px -2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--patch-inner",
+            "inset 0 1px 0 rgba(255, 255, 255, 0.95),\n    inset 0 -1px 0 rgba(43, 33, 64, 0.06),\n    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--thread-raise",
+            "0 1px 0 rgba(255, 255, 255, 0.6),\n    0 -1px 0 rgba(43, 33, 64, 0.2),\n    0 2px 3px rgba(43, 33, 64, 0.16)"
+          ],
+          [
+            "--thread-raise-soft",
+            "0 1px 0 rgba(255, 255, 255, 0.7),\n    0 1px 2px rgba(43, 33, 64, 0.12)"
+          ],
+          [
+            "--stitch-color",
+            "#C24A1E"
+          ],
+          [
+            "--stitch-dash",
+            "9px 7px"
+          ],
+          [
+            "--stitch-width",
+            "2px"
+          ],
+          [
+            "--stitch-inset",
+            "9px"
+          ],
+          [
+            "--ease-out-soft",
+            "cubic-bezier(0.2, 0.7, 0.2, 1)"
+          ],
+          [
+            "--ease-spring",
+            "cubic-bezier(0.34, 1.35, 0.64, 1)"
+          ],
+          [
+            "--ease-stitch",
+            "cubic-bezier(0.34, 1.56, 0.64, 1)"
+          ],
+          [
+            "--ease-drape",
+            "cubic-bezier(0.76, 0, 0.24, 1)"
+          ],
+          [
+            "--grad-coral",
+            "linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%)"
+          ],
+          [
+            "--grad-gold",
+            "linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%)"
+          ],
+          [
+            "--grad-plum",
+            "linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%)"
+          ],
+          [
+            "--grad-oat",
+            "linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%)"
+          ],
+          [
+            "--grad-frost",
+            "linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%)"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ],
+          [
+            "--serif",
+            "\"Fraunces Variable\", \"Fraunces\", Georgia, \"Times New Roman\", serif"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(255, 253, 247)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": "repeating-linear-gradient(45deg, rgba(43, 33, 64, 0.04) 0px, rgba(43, 33, 64, 0.04) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 4px), repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.7) 0px, rgba(255, 255, 255, 0.7) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 4px), repeating-linear-gradient(4"
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(255, 252, 244, 0.78)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgba(43, 34, 30, 0.14)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(255, 90, 126)",
+            "color": "rgb(43, 33, 64)",
+            "borderColor": "rgb(43, 33, 64)",
+            "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 180, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "menu",
+              "backgroundColor": "rgb(255, 246, 230)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgba(110, 71, 48, 0.45)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(43, 33, 64)",
+              "color": "rgb(255, 253, 247)",
+              "borderColor": "rgb(255, 253, 247)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "deadlines with a guaranteea landing page",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "a fixed price, in writingyou know the fu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "you see the direction firstyou approve t",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "straight answersif an idea could hurt yo",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "updates you don’t have to chaseregular u",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[<]",
+              "backgroundColor": "rgba(255, 252, 244, 0.3)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[>]",
+              "backgroundColor": "rgba(255, 252, 244, 0.5)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 180, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "01what do you do, and who for?",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(43, 33, 64)",
+              "borderColor": "rgb(43, 33, 64)",
+              "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "smooth",
+          "scrollSnapRules": 5,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 8
+        },
+        "fonts": [
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Inter Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Fraunces Variable",
+          "Sometype Mono",
+          "Sometype Mono",
+          "Sometype Mono",
+          "Sometype Mono"
+        ],
+        "fontFaces": [
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+1F00-1FFF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Inter Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Inter Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: normal; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-vietnamese-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-ext-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Fraunces Variable",
+            "weight": "100 900",
+            "style": "italic",
+            "srcUrls": [
+              "/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Fraunces Variable\"; font-style: italic; font-display: swap; font-weight: 100 900; src: url(\"/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2\") format(\"woff2-variations\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "500",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 500; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-500-normal.woff\") format(\"woff\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "500",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 500; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-500-normal.woff\") format(\"woff\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "600",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 600; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-ext-600-normal.woff\") format(\"woff\"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "600",
+            "style": "normal",
+            "srcUrls": [
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff2",
+              "/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-display: swap; font-weight: 600; src: url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff2\") format(\"woff2\"), url(\"/node_modules/@fontsource/sometype-mono/files/sometype-mono-latin-600-normal.woff\") format(\"woff\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "http://127.0.0.1:5173/"
+          }
+        ],
+        "resources": {
+          "images": [
+            "http://127.0.0.1:5173/img/fabric.webp",
+            "http://127.0.0.1:5173/img/logo.webp",
+            "http://127.0.0.1:5173/img/cat/eyes.webp",
+            "http://127.0.0.1:5173/img/cat/pupil-0.webp",
+            "http://127.0.0.1:5173/img/cat/base.webp",
+            "http://127.0.0.1:5173/img/cat/pupil-1.webp",
+            "http://127.0.0.1:5173/img/icon-adv-1.webp",
+            "http://127.0.0.1:5173/img/footer-band.webp",
+            "http://127.0.0.1:5173/img/icon-eye.webp",
+            "http://127.0.0.1:5173/img/awards/wdod.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-ui.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-ux.webp",
+            "http://127.0.0.1:5173/img/awards/cssda-inn.webp",
+            "http://127.0.0.1:5173/img/awards/wd.webp",
+            "http://127.0.0.1:5173/img/case-set-cover.webp",
+            "http://127.0.0.1:5173/img/case-midas-cover.webp",
+            "http://127.0.0.1:5173/img/case-bee-cover.webp",
+            "http://127.0.0.1:5173/img/case-form-cover.webp",
+            "http://127.0.0.1:5173/img/icon-star.webp",
+            "http://127.0.0.1:5173/img/icon-adv-2.webp",
+            "http://127.0.0.1:5173/img/icon-adv-3.webp",
+            "http://127.0.0.1:5173/img/icon-adv-4.webp",
+            "http://127.0.0.1:5173/img/icon-adv-5.webp",
+            "http://127.0.0.1:5173/img/icon-stat-1.webp",
+            "http://127.0.0.1:5173/img/icon-stat-2.webp",
+            "http://127.0.0.1:5173/img/icon-stat-3.webp",
+            "http://127.0.0.1:5173/img/review-anton.webp",
+            "http://127.0.0.1:5173/img/num-01.webp",
+            "http://127.0.0.1:5173/img/num-02.webp",
+            "http://127.0.0.1:5173/img/num-03.webp",
+            "http://127.0.0.1:5173/img/num-04.webp",
+            "http://127.0.0.1:5173/img/num-05.webp",
+            "http://127.0.0.1:5173/img/luna.webp"
+          ],
+          "fonts": [
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-normal.woff2",
+            "http://127.0.0.1:5173/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-opsz-italic.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "http://127.0.0.1:5173/img/logo.webp",
+            "srcset": "",
+            "alt": "lunö",
+            "width": 588,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/eyes.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 780,
+            "height": 770
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/pupil-0.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 76,
+            "height": 76
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/pupil-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 76,
+            "height": 76
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/cat/base.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 780,
+            "height": 770
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-eye.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 268,
+            "height": 168
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-set-cover.webp",
+            "srcset": "",
+            "alt": "SET — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-midas-cover.webp",
+            "srcset": "",
+            "alt": "Midas — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-bee-cover.webp",
+            "srcset": "",
+            "alt": "Beeyawn — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/case-form-cover.webp",
+            "srcset": "",
+            "alt": "førm — lunö studio case",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-star.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 128,
+            "height": 128
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-2.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-3.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-4.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-adv-5.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 320,
+            "height": 320
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-1.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-2.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/icon-stat-3.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 160,
+            "height": 160
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/wdod.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-ui.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-ux.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/cssda-inn.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/awards/wd.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 995
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-anton.webp",
+            "srcset": "",
+            "alt": "Anton G., founder at førm",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-sveta.webp",
+            "srcset": "",
+            "alt": "Sveta, CEO at SET",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-danil.webp",
+            "srcset": "",
+            "alt": "Danil, Founder at Midas",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-altynai.webp",
+            "srcset": "",
+            "alt": "Altynai, Social Media Manager at ORTA",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/review-alexandra.webp",
+            "srcset": "",
+            "alt": "Alexandra, Lawyer at Ruskapital",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-01.webp",
+            "srcset": "",
+            "alt": "step 01",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-02.webp",
+            "srcset": "",
+            "alt": "step 02",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-03.webp",
+            "srcset": "",
+            "alt": "step 03",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-04.webp",
+            "srcset": "",
+            "alt": "step 04",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/num-05.webp",
+            "srcset": "",
+            "alt": "step 05",
+            "width": 340,
+            "height": 192
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/luna.webp",
+            "srcset": "",
+            "alt": "Luna, the studio founder’s cat",
+            "width": 240,
+            "height": 240
+          },
+          {
+            "src": "http://127.0.0.1:5173/img/footer-band.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 1800,
+            "height": 400
+          }
+        ],
+        "canvases": [
+          {
+            "width": 300,
+            "height": 150,
+            "cssWidth": 0,
+            "cssHeight": 0
+          },
+          {
+            "width": 200,
+            "height": 56,
+            "cssWidth": 100,
+            "cssHeight": 28
+          }
+        ]
+      }
+    }
+  ]
+}

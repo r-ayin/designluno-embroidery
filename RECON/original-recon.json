@@ -1,0 +1,3484 @@
+{
+  "label": "original",
+  "url": "https://designluno.com/",
+  "capturedAt": "2026-12-05T06:41:58.045Z",
+  "console": {
+    "errors": [],
+    "warnings": [],
+    "pageErrors": []
+  },
+  "navigation": [
+    {
+      "viewport": 1440,
+      "recovered": false,
+      "url": "https://designluno.com/",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 768,
+      "recovered": false,
+      "url": "https://designluno.com/",
+      "readyState": "interactive"
+    },
+    {
+      "viewport": 390,
+      "recovered": false,
+      "url": "https://designluno.com/",
+      "readyState": "interactive"
+    }
+  ],
+  "captures": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "screenshots/original-1440.png",
+      "signals": {
+        "href": "https://designluno.com/",
+        "title": "branding & website design studio for founders | lunö",
+        "lang": "en",
+        "bodyTextChars": 6787,
+        "scrollHeight": 17024,
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "h1": [
+          "brands and websites that look as good as your product actually is"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "brands and websites that look as good as your product actually is"
+          },
+          {
+            "tag": "h2",
+            "text": "about lunö"
+          },
+          {
+            "tag": "h2",
+            "text": "selected casesselected cases"
+          },
+          {
+            "tag": "h2",
+            "text": "services"
+          },
+          {
+            "tag": "h3",
+            "text": "brand identity"
+          },
+          {
+            "tag": "h3",
+            "text": "website design"
+          },
+          {
+            "tag": "h3",
+            "text": "development"
+          },
+          {
+            "tag": "h2",
+            "text": "what you can count onwhat you can count on"
+          },
+          {
+            "tag": "h3",
+            "text": "deadlines with a guarantee"
+          },
+          {
+            "tag": "h3",
+            "text": "a fixed price, in writing"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction first"
+          },
+          {
+            "tag": "h3",
+            "text": "straight answers"
+          },
+          {
+            "tag": "h3",
+            "text": "updates you don’t have to chase"
+          },
+          {
+            "tag": "h2",
+            "text": "awards and nominationsawards and nominations"
+          },
+          {
+            "tag": "h2",
+            "text": "what clients saywhat clients say"
+          },
+          {
+            "tag": "h2",
+            "text": "how we workhow we work"
+          },
+          {
+            "tag": "h3",
+            "text": "send us a brief"
+          },
+          {
+            "tag": "h3",
+            "text": "one conversation"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction"
+          },
+          {
+            "tag": "h3",
+            "text": "design & build"
+          },
+          {
+            "tag": "h3",
+            "text": "launch"
+          },
+          {
+            "tag": "h2",
+            "text": "questions before we startquestions before we start"
+          },
+          {
+            "tag": "h2",
+            "text": "contact lunö studio"
+          },
+          {
+            "tag": "h3",
+            "text": "we use cookies"
+          }
+        ],
+        "metaDescription": "brand identity, websites and landing pages for founders in europe and the us. fixed price from $500, landing page in 2–3 weeks. free site review.",
+        "counts": {
+          "links": 48,
+          "images": 23,
+          "video": 0,
+          "canvas": 13,
+          "sections": 19,
+          "forms": 1,
+          "buttons": 15,
+          "inputs": 10,
+          "interactive": 79,
+          "scripts": 1,
+          "stylesheets": 1
+        },
+        "frameworks": {
+          "react": false,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": true
+        },
+        "scripts": [
+          "https://designluno.com/js/app.min.js?v=1796390482"
+        ],
+        "stylesheets": [
+          "https://designluno.com/css/style.css?v=1796390482"
+        ],
+        "sections": [
+          {
+            "tag": "header",
+            "id": "",
+            "className": "header",
+            "text": "#about#services#cases#blog#contact discuss a project menu",
+            "rect": {
+              "x": 22,
+              "y": 12,
+              "width": 1397,
+              "height": 41
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "nav",
+            "text": "#about#services#cases#blog#contact",
+            "rect": {
+              "x": 448,
+              "y": 12,
+              "width": 453,
+              "height": 41
+            },
+            "style": {
+              "display": "flex",
+              "position": "absolute",
+              "backgroundColor": "rgba(20, 20, 20, 0.72)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "top",
+            "className": "",
+            "text": "available for projects brands and websites that look as good as your product actually is Luna, head of the studio strategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result. discuss",
+            "rect": {
+              "x": 0,
+              "y": -4068,
+              "width": 1440,
+              "height": 16639
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "content",
+            "className": "hero hero-c",
+            "text": "available for projects brands and websites that look as good as your product actually is Luna, head of the studio strategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result. discuss",
+            "rect": {
+              "x": 20,
+              "y": -4003,
+              "width": 1401,
+              "height": 810
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "about",
+            "className": "about card reveal px-in in",
+            "text": "#about us#about us about lunö lunö is an independent design studio founded by yana s. we design brand identities and websites for founders in europe and the us, from one‑page landings to complex digital systems more about the studio >",
+            "rect": {
+              "x": 20,
+              "y": -3182,
+              "width": 1401,
+              "height": 708
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(242, 231, 220, 0.05)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "cases",
+            "className": "cases cs-wide",
+            "text": "#cases#casesselected casesselected casessee all cases > SET#e-commerce · ux/ui · brandingonline store and brand identity for handmade bags Midas#corporate · ux/uibold multi-page website for a digital marketing agency Beeyawn#corporate · ux/",
+            "rect": {
+              "x": 20,
+              "y": -2337,
+              "width": 1401,
+              "height": 3532
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "services",
+            "className": "services sv",
+            "text": "#our services#our services#our services services brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodbo",
+            "rect": {
+              "x": 20,
+              "y": 1332,
+              "width": 1401,
+              "height": 2039
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboard & concept directions03 logo & variations04 co",
+            "rect": {
+              "x": 34,
+              "y": 2222,
+              "width": 451,
+              "height": 440
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(242, 231, 220, 0.05)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "website designfrom $800 · 2–6 weeksa website that explains what you do on the first screen and leads visitors to one action: contacting you or buying.01 audit of your current site & competitors02 structure & wireframes03 desktop & mobile de",
+            "rect": {
+              "x": 495,
+              "y": 2222,
+              "width": 451,
+              "height": 440
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(242, 231, 220, 0.05)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "developmentfrom $500 · from 2 weekswe build exactly what we designed, on a cms you can edit yourself. changing a text or a photo won’t need a developer.01 responsive front-end02 cms setup03 animations & interactions04 basic seo & analytics0",
+            "rect": {
+              "x": 955,
+              "y": 2222,
+              "width": 451,
+              "height": 440
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(242, 231, 220, 0.05)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "adv av",
+            "text": "#our advantages#our advantageswhat you can count onwhat you can count on deadlines with a guaranteea landing page in 2–3 weeks, a full website in 4–6 weeks. if we’re more than 20% late, your next project is 20% off. a fixed price, in writin",
+            "rect": {
+              "x": 20,
+              "y": 3508,
+              "width": 1401,
+              "height": 2654
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "stats",
+            "text": "our clients raised their prices after a rebrand by up to30% years designing brands and websites4+ of projects delivered on time94%",
+            "rect": {
+              "x": 20,
+              "y": 6300,
+              "width": 1401,
+              "height": 302
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "awards",
+            "text": "#awards#awards awards and nominationsawards and nominations lunö studio2026WD web design of the daylunö studio2026CSSDA UI awardlunö studio2026CSSDA UX awardlunö studio2026CSSDA innovation awardlunö studio2026CSSDA special kudoslunö studio2",
+            "rect": {
+              "x": 20,
+              "y": 6738,
+              "width": 1401,
+              "height": 754
+            },
+            "style": {
+              "display": "block",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "reviews",
+            "className": "reviews rq-wrap",
+            "text": "#reviews#reviewswhat clients saywhat clients say [<][>] 01 / 05The team created a truly stylish brand identity for my company. They listened carefully to everything I asked for and delivered high-quality work, fast. I’d definitely recommend",
+            "rect": {
+              "x": 20,
+              "y": 7629,
+              "width": 1401,
+              "height": 629
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "process",
+            "className": "process pw",
+            "text": "#process#processhow we workhow we work send us a brieftell us what you’re building, who it’s for, and what you want to change.one conversationwe discuss the task, align on goals, and define the right direction together. you get a fixed quot",
+            "rect": {
+              "x": 20,
+              "y": 8395,
+              "width": 1401,
+              "height": 2613
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "faq",
+            "className": "faq",
+            "text": "#faq#faq questions before we startquestions before we startdiscuss a project 01what do you do, and who for?brand identities, websites and landing pages, from design to development. we work with founders and businesses of any size and indust",
+            "rect": {
+              "x": 20,
+              "y": 11145,
+              "width": 1401,
+              "height": 563
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "contacts",
+            "className": "contacts",
+            "text": "contact lunö studio cöntact us Luna, founder’s cattell us what you’re building and when you’d like to launchwe reply within 24 hours not sure where to start? get a free 15-minute video review of your site or brand i agree to the processing ",
+            "rect": {
+              "x": 20,
+              "y": 11846,
+              "width": 1401,
+              "height": 705
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer",
+            "text": "mainservicesfaqcontact pagesaboutcasesblog contacthey@designluno.cominstagramtelegramwhatsappbehance legalprivacy policycookie policycookie settings 5 DEC · ho chi minh",
+            "rect": {
+              "x": 20,
+              "y": 12571,
+              "width": 1401,
+              "height": 365
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "mmenu",
+            "text": "home01about02services03cases04blog05contact06discuss a projecthey@designluno.comwhatsapptelegraminstagrambehance",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "style": {
+              "display": "none",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--glass-2",
+            "rgba(242,231,220,.08)"
+          ],
+          [
+            "--beige-2",
+            "rgba(242,231,220,.72)"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--bg",
+            "#141414"
+          ],
+          [
+            "--beige",
+            "#F2E7DC"
+          ],
+          [
+            "--pink",
+            "#FFB3AD"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--mono",
+            "Inter,system-ui,sans-serif"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--glass-blur",
+            "blur(20px)"
+          ],
+          [
+            "--surface",
+            "#1f1f1e"
+          ],
+          [
+            "--sh",
+            "600px"
+          ],
+          [
+            "--r",
+            "190px"
+          ],
+          [
+            "--sh",
+            "min(780px,calc(100vh / var(--dz,1) - 60px))"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--glass-2",
+            "rgba(242,231,220,.08)"
+          ],
+          [
+            "--beige-2",
+            "rgba(242,231,220,.72)"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--bg",
+            "#141414"
+          ],
+          [
+            "--beige",
+            "#F2E7DC"
+          ],
+          [
+            "--pink",
+            "#FFB3AD"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--mono",
+            "Inter,system-ui,sans-serif"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--glass-blur",
+            "blur(20px)"
+          ],
+          [
+            "--surface",
+            "#1f1f1e"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(20, 20, 20)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(20, 20, 20, 0.72)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgba(242, 231, 220, 0.12)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(255, 179, 173)",
+            "color": "rgb(20, 20, 20)",
+            "borderColor": "rgb(20, 20, 20)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "menu",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "fontFamily": "Arial",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(20, 20, 20)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "deadlines with a guaranteea landing page",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "a fixed price, in writingyou know the fu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "you see the direction firstyou approve t",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "straight answersif an idea could hurt yo",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "updates you don’t have to chaseregular u",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[<]",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[>]",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "01what do you do, and who for?",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "smooth",
+          "scrollSnapRules": 5,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 8
+        },
+        "fonts": [
+          "Inter",
+          "Inter",
+          "Sometype Mono",
+          "Redaction 35",
+          "Redaction 35"
+        ],
+        "fontFaces": [
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/inter-latin-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(\"/assets/fonts/inter-latin-wght-normal.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/inter-cyrillic-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(\"/assets/fonts/inter-cyrillic-wght-normal.woff2\") format(\"woff2\"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/sometype-mono-latin-500-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/sometype-mono-latin-500-normal.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Redaction 35",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/redaction-35-latin-400-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Redaction 35\"; font-style: normal; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/redaction-35-latin-400-normal.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Redaction 35",
+            "weight": "400",
+            "style": "italic",
+            "srcUrls": [
+              "/assets/fonts/redaction-35-latin-400-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Redaction 35\"; font-style: italic; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/redaction-35-latin-400-italic.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          }
+        ],
+        "resources": {
+          "images": [
+            "https://designluno.com/assets/img/cat/pupil-0.webp",
+            "https://designluno.com/assets/svg/logo.svg?v=2",
+            "https://designluno.com/assets/img/cat/eyes.webp",
+            "https://designluno.com/assets/img/cat/pupil-1.webp",
+            "https://designluno.com/assets/img/cat/base.webp",
+            "https://designluno.com/assets/img/grain.png?v=2",
+            "https://designluno.com/assets/svg/icon-purposeful.svg?v=2",
+            "https://designluno.com/assets/svg/icon-honesty.svg?v=2",
+            "https://designluno.com/assets/img/awards/wdod.webp",
+            "https://designluno.com/assets/svg/icon-detail.svg?v=2",
+            "https://designluno.com/assets/svg/icon-empathy.svg?v=2",
+            "https://designluno.com/assets/svg/icon-collab.svg?v=2",
+            "https://designluno.com/assets/img/awards/cssda-ux.webp",
+            "https://designluno.com/assets/img/awards/cssda-ui.webp",
+            "https://designluno.com/assets/img/awards/wd.webp",
+            "https://designluno.com/assets/img/awards/cssda-inn.webp",
+            "https://designluno.com/assets/svg/eye-67.svg",
+            "https://designluno.com/assets/img/case-set-cover.webp?v=3",
+            "https://designluno.com/assets/img/case-midas-cover.webp?v=8",
+            "https://designluno.com/assets/img/favicon-dark.png",
+            "https://designluno.com/assets/img/case-bee-cover.webp?v=7",
+            "https://designluno.com/assets/img/case-form-cover.webp?v=7",
+            "https://designluno.com/assets/svg/star.svg?v=2",
+            "https://designluno.com/assets/svg/stat-1.svg",
+            "https://designluno.com/assets/svg/stat-3.svg",
+            "https://designluno.com/assets/svg/stat-2.svg",
+            "https://designluno.com/assets/img/review-danil-192.webp",
+            "https://designluno.com/assets/img/review-sveta-192.webp",
+            "https://designluno.com/assets/img/review-anton-192.webp?v=3",
+            "https://designluno.com/assets/img/cat-luna.webp"
+          ],
+          "fonts": [
+            "https://designluno.com/assets/fonts/inter-latin-wght-normal.woff2",
+            "https://designluno.com/assets/fonts/redaction-35-latin-400-normal.woff2",
+            "https://designluno.com/assets/fonts/redaction-35-latin-400-italic.woff2",
+            "https://designluno.com/assets/fonts/sometype-mono-latin-500-normal.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "https://designluno.com/assets/svg/logo.svg?v=2",
+            "srcset": "",
+            "alt": "lunö",
+            "width": 147,
+            "height": 32
+          },
+          {
+            "src": "https://designluno.com/assets/svg/eye-67.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 296,
+            "height": 150
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-set-cover.webp?v=3",
+            "srcset": "assets/img/case-set-cover-800.webp?v=3 800w, assets/img/case-set-cover-1200.webp?v=3 1200w, assets/img/case-set-cover.webp?v=3 2000w",
+            "alt": "SET — lunö studio case",
+            "width": 1430,
+            "height": 804
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-midas-cover.webp?v=8",
+            "srcset": "assets/img/case-midas-cover-800.webp?v=8 800w, assets/img/case-midas-cover-1200.webp?v=8 1200w, assets/img/case-midas-cover.webp?v=8 2000w",
+            "alt": "Midas — lunö studio case",
+            "width": 1430,
+            "height": 804
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-bee-cover.webp?v=7",
+            "srcset": "assets/img/case-bee-cover-800.webp?v=7 800w, assets/img/case-bee-cover-1200.webp?v=7 1200w, assets/img/case-bee-cover.webp?v=7 2000w",
+            "alt": "Beeyawn — lunö studio case",
+            "width": 1430,
+            "height": 804
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-form-cover.webp?v=7",
+            "srcset": "assets/img/case-form-cover-800.webp?v=7 800w, assets/img/case-form-cover-1200.webp?v=7 1200w, assets/img/case-form-cover.webp?v=7 2000w",
+            "alt": "førm — lunö studio case",
+            "width": 1430,
+            "height": 804
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 50
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 50
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/wdod.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-ui.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-ux.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-inn.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/wd.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 963
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-anton-192.webp?v=3",
+            "srcset": "",
+            "alt": "Anton G., founder at førm",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-sveta-192.webp",
+            "srcset": "",
+            "alt": "Sveta, CEO at SET",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-danil-192.webp",
+            "srcset": "",
+            "alt": "Danil, Founder at Midas",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-altynai-192.webp",
+            "srcset": "",
+            "alt": "Altynai, Social Media Manager at ORTA",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-alexandra-192.webp",
+            "srcset": "",
+            "alt": "Alexandra, Lawyer at Ruskapital",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/cat-luna.webp",
+            "srcset": "",
+            "alt": "Luna, the studio founder’s cat",
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "canvases": [
+          {
+            "width": 300,
+            "height": 150,
+            "cssWidth": 0,
+            "cssHeight": 0
+          },
+          {
+            "width": 901,
+            "height": 890,
+            "cssWidth": 901.21875,
+            "cssHeight": 889.65625
+          },
+          {
+            "width": 533,
+            "height": 548,
+            "cssWidth": 533.984375,
+            "cssHeight": 548.5625
+          },
+          {
+            "width": 156,
+            "height": 98,
+            "cssWidth": 101.875,
+            "cssHeight": 63.671875
+          },
+          {
+            "width": 156,
+            "height": 98,
+            "cssWidth": 101.875,
+            "cssHeight": 63.671875
+          },
+          {
+            "width": 156,
+            "height": 98,
+            "cssWidth": 101.875,
+            "cssHeight": 63.671875
+          },
+          {
+            "width": 167,
+            "height": 94,
+            "cssWidth": 189.73202514648438,
+            "cssHeight": 150.0654296875
+          },
+          {
+            "width": 167,
+            "height": 94,
+            "cssWidth": 182.68096923828125,
+            "cssHeight": 127.19921875
+          },
+          {
+            "width": 167,
+            "height": 94,
+            "cssWidth": 170.07925415039062,
+            "cssHeight": 100.46875
+          },
+          {
+            "width": 167,
+            "height": 94,
+            "cssWidth": 177.70266723632812,
+            "cssHeight": 115.65625
+          },
+          {
+            "width": 167,
+            "height": 94,
+            "cssWidth": 187.27719116210938,
+            "cssHeight": 140.34765625
+          },
+          {
+            "width": 200,
+            "height": 56,
+            "cssWidth": 97.953125,
+            "cssHeight": 27.421875
+          },
+          {
+            "width": 1430,
+            "height": 233,
+            "cssWidth": 1400.8125,
+            "cssHeight": 228.234375
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "screenshot": "screenshots/original-768.png",
+      "signals": {
+        "href": "https://designluno.com/",
+        "title": "branding & website design studio for founders | lunö",
+        "lang": "en",
+        "bodyTextChars": 6712,
+        "scrollHeight": 16929,
+        "viewport": {
+          "width": 768,
+          "height": 900
+        },
+        "h1": [
+          "brands and websites that look as good as your product actually is"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "brands and websites that look as good as your product actually is"
+          },
+          {
+            "tag": "h2",
+            "text": "about lunö"
+          },
+          {
+            "tag": "h2",
+            "text": "selected casesselected cases"
+          },
+          {
+            "tag": "h2",
+            "text": "services"
+          },
+          {
+            "tag": "h3",
+            "text": "brand identity"
+          },
+          {
+            "tag": "h3",
+            "text": "website design"
+          },
+          {
+            "tag": "h3",
+            "text": "development"
+          },
+          {
+            "tag": "h2",
+            "text": "what you can count onwhat you can count on"
+          },
+          {
+            "tag": "h3",
+            "text": "deadlines with a guarantee"
+          },
+          {
+            "tag": "h3",
+            "text": "a fixed price, in writing"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction first"
+          },
+          {
+            "tag": "h3",
+            "text": "straight answers"
+          },
+          {
+            "tag": "h3",
+            "text": "updates you don’t have to chase"
+          },
+          {
+            "tag": "h2",
+            "text": "awards and nominationsawards and nominations"
+          },
+          {
+            "tag": "h2",
+            "text": "what clients saywhat clients say"
+          },
+          {
+            "tag": "h2",
+            "text": "how we workhow we work"
+          },
+          {
+            "tag": "h3",
+            "text": "send us a brief"
+          },
+          {
+            "tag": "h3",
+            "text": "one conversation"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction"
+          },
+          {
+            "tag": "h3",
+            "text": "design & build"
+          },
+          {
+            "tag": "h3",
+            "text": "launch"
+          },
+          {
+            "tag": "h2",
+            "text": "questions before we startquestions before we start"
+          },
+          {
+            "tag": "h2",
+            "text": "contact lunö studio"
+          },
+          {
+            "tag": "h3",
+            "text": "we use cookies"
+          }
+        ],
+        "metaDescription": "brand identity, websites and landing pages for founders in europe and the us. fixed price from $500, landing page in 2–3 weeks. free site review.",
+        "counts": {
+          "links": 48,
+          "images": 23,
+          "video": 0,
+          "canvas": 12,
+          "sections": 19,
+          "forms": 1,
+          "buttons": 15,
+          "inputs": 10,
+          "interactive": 79,
+          "scripts": 1,
+          "stylesheets": 1
+        },
+        "frameworks": {
+          "react": false,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": true
+        },
+        "scripts": [
+          "https://designluno.com/js/app.min.js?v=1796390482"
+        ],
+        "stylesheets": [
+          "https://designluno.com/css/style.css?v=1796390482"
+        ],
+        "sections": [
+          {
+            "tag": "header",
+            "id": "",
+            "className": "header",
+            "text": "#about#services#cases#blog#contact discuss a project menu",
+            "rect": {
+              "x": 12,
+              "y": 12,
+              "width": 744,
+              "height": 42
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "nav",
+            "text": "#about#services#cases#blog#contact",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "style": {
+              "display": "none",
+              "position": "absolute",
+              "backgroundColor": "rgba(20, 20, 20, 0.72)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "top",
+            "className": "",
+            "text": "available for projects brands and websites that look as good as your product actually is Luna, head of the studio strategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result. discuss",
+            "rect": {
+              "x": 0,
+              "y": -4070,
+              "width": 768,
+              "height": 16105
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "content",
+            "className": "hero hero-c",
+            "text": "available for projects brands and websites that look as good as your product actually is Luna, head of the studio strategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result. discuss",
+            "rect": {
+              "x": 12,
+              "y": -4004,
+              "width": 744,
+              "height": 660
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "about",
+            "className": "about card reveal in px-in",
+            "text": "#about us#about us about lunö lunö is an independent design studio founded by yana s. we design brand identities and websites for founders in europe and the us, from one‑page landings to complex digital systems more about the studio >",
+            "rect": {
+              "x": 12,
+              "y": -3332,
+              "width": 744,
+              "height": 608
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(242, 231, 220, 0.05)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "cases",
+            "className": "cases cs-wide",
+            "text": "#cases#casesselected casesselected casessee all cases > SET#e-commerce · ux/ui · brandingonline store and brand identity for handmade bags Midas#corporate · ux/uibold multi-page website for a digital marketing agency Beeyawn#corporate · ux/",
+            "rect": {
+              "x": 12,
+              "y": -2644,
+              "width": 744,
+              "height": 2603
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "services",
+            "className": "services sv",
+            "text": "#our services#our services#our services services brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodbo",
+            "rect": {
+              "x": 12,
+              "y": 39,
+              "width": 744,
+              "height": 2880
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboard & concept directions03 logo & variations04 co",
+            "rect": {
+              "x": 12,
+              "y": 672,
+              "width": 744,
+              "height": 390
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "website designfrom $800 · 2–6 weeksa website that explains what you do on the first screen and leads visitors to one action: contacting you or buying.01 audit of your current site & competitors02 structure & wireframes03 desktop & mobile de",
+            "rect": {
+              "x": 12,
+              "y": 1244,
+              "width": 744,
+              "height": 376
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "developmentfrom $500 · from 2 weekswe build exactly what we designed, on a cms you can edit yourself. changing a text or a photo won’t need a developer.01 responsive front-end02 cms setup03 animations & interactions04 basic seo & analytics0",
+            "rect": {
+              "x": 12,
+              "y": 1258,
+              "width": 744,
+              "height": 362
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "adv av",
+            "text": "#our advantages#our advantageswhat you can count onwhat you can count on deadlines with a guaranteea landing page in 2–3 weeks, a full website in 4–6 weeks. if we’re more than 20% late, your next project is 20% off. a fixed price, in writin",
+            "rect": {
+              "x": 12,
+              "y": 2999,
+              "width": 744,
+              "height": 2710
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "stats",
+            "text": "our clients raised their prices after a rebrand by up to30% years designing brands and websites4+ of projects delivered on time95%",
+            "rect": {
+              "x": 12,
+              "y": 5789,
+              "width": 744,
+              "height": 680
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "awards",
+            "text": "#awards#awards awards and nominationsawards and nominations lunö studio2026WD web design of the daylunö studio2026CSSDA UI awardlunö studio2026CSSDA UX awardlunö studio2026CSSDA innovation awardlunö studio2026CSSDA special kudoslunö studio2",
+            "rect": {
+              "x": 12,
+              "y": 6549,
+              "width": 744,
+              "height": 728
+            },
+            "style": {
+              "display": "block",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "reviews",
+            "className": "reviews rq-wrap",
+            "text": "#reviews#reviewswhat clients saywhat clients say [<][>] 01 / 05The team created a truly stylish brand identity for my company. They listened carefully to everything I asked for and delivered high-quality work, fast. I’d definitely recommend",
+            "rect": {
+              "x": 12,
+              "y": 7357,
+              "width": 744,
+              "height": 505
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "process",
+            "className": "process pw",
+            "text": "#process#processhow we workhow we work send us a brieftell us what you’re building, who it’s for, and what you want to change.one conversationwe discuss the task, align on goals, and define the right direction together. you get a fixed quot",
+            "rect": {
+              "x": 12,
+              "y": 7941,
+              "width": 744,
+              "height": 2280
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "faq",
+            "className": "faq",
+            "text": "#faq#faq questions before we startquestions before we startdiscuss a project 01what do you do, and who for?brand identities, websites and landing pages, from design to development. we work with founders and businesses of any size and indust",
+            "rect": {
+              "x": 12,
+              "y": 10301,
+              "width": 744,
+              "height": 981
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "contacts",
+            "className": "contacts",
+            "text": "contact lunö studio cöntact us Luna, founder’s cattell us what you’re building and when you’d like to launchwe reply within 24 hours not sure where to start? get a free 15-minute video review of your site or brand i agree to the processing ",
+            "rect": {
+              "x": 12,
+              "y": 11362,
+              "width": 744,
+              "height": 653
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer",
+            "text": "mainservicesfaqcontact pagesaboutcasesblog contacthey@designluno.cominstagramtelegramwhatsappbehance legalprivacy policycookie policycookie settings 5 DEC · ho chi minh",
+            "rect": {
+              "x": 12,
+              "y": 12035,
+              "width": 744,
+              "height": 811
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "mmenu",
+            "text": "home01about02services03cases04blog05contact06discuss a projecthey@designluno.comwhatsapptelegraminstagrambehance",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 768,
+              "height": 900
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--glass-2",
+            "rgba(242,231,220,.08)"
+          ],
+          [
+            "--beige-2",
+            "rgba(242,231,220,.72)"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--bg",
+            "#141414"
+          ],
+          [
+            "--beige",
+            "#F2E7DC"
+          ],
+          [
+            "--pink",
+            "#FFB3AD"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--mono",
+            "Inter,system-ui,sans-serif"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--glass-blur",
+            "blur(20px)"
+          ],
+          [
+            "--surface",
+            "#1f1f1e"
+          ],
+          [
+            "--sh",
+            "600px"
+          ],
+          [
+            "--r",
+            "190px"
+          ],
+          [
+            "--sh",
+            "min(780px,calc(100vh / var(--dz,1) - 60px))"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--glass-2",
+            "rgba(242,231,220,.08)"
+          ],
+          [
+            "--beige-2",
+            "rgba(242,231,220,.72)"
+          ],
+          [
+            "--r-in",
+            "10px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--bg",
+            "#141414"
+          ],
+          [
+            "--beige",
+            "#F2E7DC"
+          ],
+          [
+            "--pink",
+            "#FFB3AD"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--mono",
+            "Inter,system-ui,sans-serif"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--glass-blur",
+            "blur(20px)"
+          ],
+          [
+            "--surface",
+            "#1f1f1e"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(20, 20, 20)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(20, 20, 20, 0.72)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgba(242, 231, 220, 0.12)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(255, 179, 173)",
+            "color": "rgb(20, 20, 20)",
+            "borderColor": "rgb(20, 20, 20)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "menu",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgba(242, 231, 220, 0.12)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(20, 20, 20)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "deadlines with a guaranteea landing page",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "a fixed price, in writingyou know the fu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "you see the direction firstyou approve t",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "straight answersif an idea could hurt yo",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "updates you don’t have to chaseregular u",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[<]",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[>]",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "01what do you do, and who for?",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "smooth",
+          "scrollSnapRules": 5,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 9
+        },
+        "fonts": [
+          "Inter",
+          "Inter",
+          "Sometype Mono",
+          "Redaction 35",
+          "Redaction 35"
+        ],
+        "fontFaces": [
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/inter-latin-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(\"/assets/fonts/inter-latin-wght-normal.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/inter-cyrillic-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(\"/assets/fonts/inter-cyrillic-wght-normal.woff2\") format(\"woff2\"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/sometype-mono-latin-500-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/sometype-mono-latin-500-normal.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Redaction 35",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/redaction-35-latin-400-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Redaction 35\"; font-style: normal; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/redaction-35-latin-400-normal.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Redaction 35",
+            "weight": "400",
+            "style": "italic",
+            "srcUrls": [
+              "/assets/fonts/redaction-35-latin-400-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Redaction 35\"; font-style: italic; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/redaction-35-latin-400-italic.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          }
+        ],
+        "resources": {
+          "images": [
+            "https://designluno.com/assets/img/cat/pupil-0.webp",
+            "https://designluno.com/assets/svg/logo.svg?v=2",
+            "https://designluno.com/assets/img/cat/eyes.webp",
+            "https://designluno.com/assets/img/cat/pupil-1.webp",
+            "https://designluno.com/assets/img/cat/base.webp",
+            "https://designluno.com/assets/img/grain.png?v=2",
+            "https://designluno.com/assets/svg/icon-purposeful.svg?v=2",
+            "https://designluno.com/assets/svg/icon-honesty.svg?v=2",
+            "https://designluno.com/assets/svg/icon-detail.svg?v=2",
+            "https://designluno.com/assets/svg/icon-empathy.svg?v=2",
+            "https://designluno.com/assets/svg/icon-collab.svg?v=2",
+            "https://designluno.com/assets/img/awards/wdod.webp",
+            "https://designluno.com/assets/img/awards/cssda-ui.webp",
+            "https://designluno.com/assets/img/awards/cssda-ux.webp",
+            "https://designluno.com/assets/img/awards/cssda-inn.webp",
+            "https://designluno.com/assets/img/awards/wd.webp",
+            "https://designluno.com/assets/svg/eye-67.svg",
+            "https://designluno.com/assets/img/case-midas-cover-800.webp?v=8",
+            "https://designluno.com/assets/img/case-set-cover-800.webp?v=3",
+            "https://designluno.com/assets/img/case-bee-cover-800.webp?v=7",
+            "https://designluno.com/assets/img/case-form-cover-800.webp?v=7",
+            "https://designluno.com/assets/svg/star.svg?v=2",
+            "https://designluno.com/assets/svg/stat-1.svg",
+            "https://designluno.com/assets/svg/stat-2.svg",
+            "https://designluno.com/assets/svg/stat-3.svg",
+            "https://designluno.com/assets/img/review-anton-192.webp?v=3",
+            "https://designluno.com/assets/img/review-sveta-192.webp",
+            "https://designluno.com/assets/img/cat-luna.webp"
+          ],
+          "fonts": [
+            "https://designluno.com/assets/fonts/inter-latin-wght-normal.woff2",
+            "https://designluno.com/assets/fonts/redaction-35-latin-400-italic.woff2",
+            "https://designluno.com/assets/fonts/redaction-35-latin-400-normal.woff2",
+            "https://designluno.com/assets/fonts/sometype-mono-latin-500-normal.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "https://designluno.com/assets/svg/logo.svg?v=2",
+            "srcset": "",
+            "alt": "lunö",
+            "width": 147,
+            "height": 32
+          },
+          {
+            "src": "https://designluno.com/assets/svg/eye-67.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 296,
+            "height": 150
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-set-cover-800.webp?v=3",
+            "srcset": "assets/img/case-set-cover-800.webp?v=3 800w, assets/img/case-set-cover-1200.webp?v=3 1200w, assets/img/case-set-cover.webp?v=3 2000w",
+            "alt": "SET — lunö studio case",
+            "width": 768,
+            "height": 432
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-midas-cover-800.webp?v=8",
+            "srcset": "assets/img/case-midas-cover-800.webp?v=8 800w, assets/img/case-midas-cover-1200.webp?v=8 1200w, assets/img/case-midas-cover.webp?v=8 2000w",
+            "alt": "Midas — lunö studio case",
+            "width": 768,
+            "height": 432
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-bee-cover-800.webp?v=7",
+            "srcset": "assets/img/case-bee-cover-800.webp?v=7 800w, assets/img/case-bee-cover-1200.webp?v=7 1200w, assets/img/case-bee-cover.webp?v=7 2000w",
+            "alt": "Beeyawn — lunö studio case",
+            "width": 768,
+            "height": 432
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-form-cover-800.webp?v=7",
+            "srcset": "assets/img/case-form-cover-800.webp?v=7 800w, assets/img/case-form-cover-1200.webp?v=7 1200w, assets/img/case-form-cover.webp?v=7 2000w",
+            "alt": "førm — lunö studio case",
+            "width": 768,
+            "height": 432
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 50
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 50
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/wdod.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-ui.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-ux.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-inn.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/wd.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 963
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-anton-192.webp?v=3",
+            "srcset": "",
+            "alt": "Anton G., founder at førm",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-sveta-192.webp",
+            "srcset": "",
+            "alt": "Sveta, CEO at SET",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-danil-192.webp",
+            "srcset": "",
+            "alt": "Danil, Founder at Midas",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-altynai-192.webp",
+            "srcset": "",
+            "alt": "Altynai, Social Media Manager at ORTA",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-alexandra-192.webp",
+            "srcset": "",
+            "alt": "Alexandra, Lawyer at Ruskapital",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/cat-luna.webp",
+            "srcset": "",
+            "alt": "Luna, the studio founder’s cat",
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "canvases": [
+          {
+            "width": 300,
+            "height": 150,
+            "cssWidth": 0,
+            "cssHeight": 0
+          },
+          {
+            "width": 600,
+            "height": 592,
+            "cssWidth": 600,
+            "cssHeight": 592.28125
+          },
+          {
+            "width": 744,
+            "height": 252,
+            "cssWidth": 744,
+            "cssHeight": 252
+          },
+          {
+            "width": 108,
+            "height": 68,
+            "cssWidth": 72,
+            "cssHeight": 45
+          },
+          {
+            "width": 108,
+            "height": 68,
+            "cssWidth": 72,
+            "cssHeight": 45
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 73.9892807006836,
+            "cssHeight": 59.98388671875
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 70.28032684326172,
+            "cssHeight": 51.119140625
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 64.43594360351562,
+            "cssHeight": 40.701171875
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 69.65845489501953,
+            "cssHeight": 49.8857421875
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 73.64405822753906,
+            "cssHeight": 58.9619140625
+          },
+          {
+            "width": 200,
+            "height": 56,
+            "cssWidth": 100,
+            "cssHeight": 28
+          },
+          {
+            "width": 744,
+            "height": 110,
+            "cssWidth": 744,
+            "cssHeight": 110
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "screenshot": "screenshots/original-390.png",
+      "signals": {
+        "href": "https://designluno.com/",
+        "title": "branding & website design studio for founders | lunö",
+        "lang": "en",
+        "bodyTextChars": 6712,
+        "scrollHeight": 16451,
+        "viewport": {
+          "width": 390,
+          "height": 900
+        },
+        "h1": [
+          "brands and websites that look as good as your product actually is"
+        ],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "brands and websites that look as good as your product actually is"
+          },
+          {
+            "tag": "h2",
+            "text": "about lunö"
+          },
+          {
+            "tag": "h2",
+            "text": "selected casesselected cases"
+          },
+          {
+            "tag": "h2",
+            "text": "services"
+          },
+          {
+            "tag": "h3",
+            "text": "brand identity"
+          },
+          {
+            "tag": "h3",
+            "text": "website design"
+          },
+          {
+            "tag": "h3",
+            "text": "development"
+          },
+          {
+            "tag": "h2",
+            "text": "what you can count onwhat you can count on"
+          },
+          {
+            "tag": "h3",
+            "text": "deadlines with a guarantee"
+          },
+          {
+            "tag": "h3",
+            "text": "a fixed price, in writing"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction first"
+          },
+          {
+            "tag": "h3",
+            "text": "straight answers"
+          },
+          {
+            "tag": "h3",
+            "text": "updates you don’t have to chase"
+          },
+          {
+            "tag": "h2",
+            "text": "awards and nominationsawards and nominations"
+          },
+          {
+            "tag": "h2",
+            "text": "what clients saywhat clients say"
+          },
+          {
+            "tag": "h2",
+            "text": "how we workhow we work"
+          },
+          {
+            "tag": "h3",
+            "text": "send us a brief"
+          },
+          {
+            "tag": "h3",
+            "text": "one conversation"
+          },
+          {
+            "tag": "h3",
+            "text": "you see the direction"
+          },
+          {
+            "tag": "h3",
+            "text": "design & build"
+          },
+          {
+            "tag": "h3",
+            "text": "launch"
+          },
+          {
+            "tag": "h2",
+            "text": "questions before we startquestions before we start"
+          },
+          {
+            "tag": "h2",
+            "text": "contact lunö studio"
+          },
+          {
+            "tag": "h3",
+            "text": "we use cookies"
+          }
+        ],
+        "metaDescription": "brand identity, websites and landing pages for founders in europe and the us. fixed price from $500, landing page in 2–3 weeks. free site review.",
+        "counts": {
+          "links": 48,
+          "images": 23,
+          "video": 0,
+          "canvas": 12,
+          "sections": 19,
+          "forms": 1,
+          "buttons": 15,
+          "inputs": 10,
+          "interactive": 79,
+          "scripts": 1,
+          "stylesheets": 1
+        },
+        "frameworks": {
+          "react": false,
+          "next": false,
+          "vue": false,
+          "nuxt": false,
+          "svelte": false,
+          "astro": false,
+          "three": false,
+          "gsap": false,
+          "lenis": true
+        },
+        "scripts": [
+          "https://designluno.com/js/app.min.js?v=1796390482"
+        ],
+        "stylesheets": [
+          "https://designluno.com/css/style.css?v=1796390482"
+        ],
+        "sections": [
+          {
+            "tag": "header",
+            "id": "",
+            "className": "header",
+            "text": "#about#services#cases#blog#contact discuss a project menu",
+            "rect": {
+              "x": 12,
+              "y": 12,
+              "width": 366,
+              "height": 42
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "nav",
+            "text": "#about#services#cases#blog#contact",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0
+            },
+            "style": {
+              "display": "none",
+              "position": "absolute",
+              "backgroundColor": "rgba(20, 20, 20, 0.72)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "main",
+            "id": "top",
+            "className": "",
+            "text": "available for projects brands and websites that look as good as your product actually is Luna, head of the studio strategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result. discuss",
+            "rect": {
+              "x": 0,
+              "y": -3930,
+              "width": 390,
+              "height": 15628
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "content",
+            "className": "hero hero-c",
+            "text": "available for projects brands and websites that look as good as your product actually is Luna, head of the studio strategy, identity, ux/ui and development in one studio. one brief, one timeline, one team responsible for the result. discuss",
+            "rect": {
+              "x": 12,
+              "y": -3864,
+              "width": 366,
+              "height": 805
+            },
+            "style": {
+              "display": "flex",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "about",
+            "className": "about card reveal px-in in",
+            "text": "#about us#about us about lunö lunö is an independent design studio founded by yana s. we design brand identities and websites for founders in europe and the us, from one‑page landings to complex digital systems more about the studio >",
+            "rect": {
+              "x": 12,
+              "y": -3047,
+              "width": 366,
+              "height": 608
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(242, 231, 220, 0.05)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "cases",
+            "className": "cases cs-wide",
+            "text": "#cases#casesselected casesselected casessee all cases > SET#e-commerce · ux/ui · brandingonline store and brand identity for handmade bags Midas#corporate · ux/uibold multi-page website for a digital marketing agency Beeyawn#corporate · ux/",
+            "rect": {
+              "x": 12,
+              "y": -2359,
+              "width": 366,
+              "height": 1752
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "services",
+            "className": "services sv",
+            "text": "#our services#our services#our services services brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodbo",
+            "rect": {
+              "x": 12,
+              "y": -527,
+              "width": 366,
+              "height": 2880
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "brand identityfrom $600 · 3–4 weeksa logo, colors and type that make you recognizable, plus guidelines that keep everything consistent long after we’re done.01 research & positioning02 moodboard & concept directions03 logo & variations04 co",
+            "rect": {
+              "x": 12,
+              "y": 310,
+              "width": 366,
+              "height": 443
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "website designfrom $800 · 2–6 weeksa website that explains what you do on the first screen and leads visitors to one action: contacting you or buying.01 audit of your current site & competitors02 structure & wireframes03 desktop & mobile de",
+            "rect": {
+              "x": 12,
+              "y": 1030,
+              "width": 366,
+              "height": 429
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "article",
+            "id": "",
+            "className": "sv-card",
+            "text": "developmentfrom $500 · from 2 weekswe build exactly what we designed, on a cms you can edit yourself. changing a text or a photo won’t need a developer.01 responsive front-end02 cms setup03 animations & interactions04 basic seo & analytics0",
+            "rect": {
+              "x": 12,
+              "y": 1193,
+              "width": 366,
+              "height": 415
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "adv av",
+            "text": "#our advantages#our advantageswhat you can count onwhat you can count on deadlines with a guaranteea landing page in 2–3 weeks, a full website in 4–6 weeks. if we’re more than 20% late, your next project is 20% off. a fixed price, in writin",
+            "rect": {
+              "x": 12,
+              "y": 2433,
+              "width": 366,
+              "height": 2710
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "stats",
+            "text": "our clients raised their prices after a rebrand by up to30% years designing brands and websites4+ of projects delivered on time95%",
+            "rect": {
+              "x": 12,
+              "y": 5223,
+              "width": 366,
+              "height": 680
+            },
+            "style": {
+              "display": "flex",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "",
+            "className": "awards",
+            "text": "#awards#awards awards and nominationsawards and nominations lunö studio2026WD web design of the daylunö studio2026CSSDA UI awardlunö studio2026CSSDA UX awardlunö studio2026CSSDA innovation awardlunö studio2026CSSDA special kudoslunö studio2",
+            "rect": {
+              "x": 12,
+              "y": 5983,
+              "width": 366,
+              "height": 792
+            },
+            "style": {
+              "display": "block",
+              "position": "static",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "reviews",
+            "className": "reviews rq-wrap",
+            "text": "#reviews#reviewswhat clients saywhat clients say [<][>] 01 / 05The team created a truly stylish brand identity for my company. They listened carefully to everything I asked for and delivered high-quality work, fast. I’d definitely recommend",
+            "rect": {
+              "x": 12,
+              "y": 6855,
+              "width": 366,
+              "height": 561
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "process",
+            "className": "process pw",
+            "text": "#process#processhow we workhow we work send us a brieftell us what you’re building, who it’s for, and what you want to change.one conversationwe discuss the task, align on goals, and define the right direction together. you get a fixed quot",
+            "rect": {
+              "x": 12,
+              "y": 7496,
+              "width": 366,
+              "height": 2280
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "faq",
+            "className": "faq",
+            "text": "#faq#faq questions before we startquestions before we startdiscuss a project 01what do you do, and who for?brand identities, websites and landing pages, from design to development. we work with founders and businesses of any size and indust",
+            "rect": {
+              "x": 12,
+              "y": 9856,
+              "width": 366,
+              "height": 1034
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "section",
+            "id": "contacts",
+            "className": "contacts",
+            "text": "contact lunö studio cöntact us Luna, founder’s cattell us what you’re building and when you’d like to launchwe reply within 24 hours not sure where to start? get a free 15-minute video review of your site or brand i agree to the processing ",
+            "rect": {
+              "x": 12,
+              "y": 10970,
+              "width": 366,
+              "height": 708
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "footer",
+            "id": "",
+            "className": "footer",
+            "text": "mainservicesfaqcontact pagesaboutcasesblog contacthey@designluno.cominstagramtelegramwhatsappbehance legalprivacy policycookie policycookie settings 5 DEC · ho chi minh",
+            "rect": {
+              "x": 12,
+              "y": 11698,
+              "width": 366,
+              "height": 811
+            },
+            "style": {
+              "display": "block",
+              "position": "relative",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          },
+          {
+            "tag": "nav",
+            "id": "",
+            "className": "mmenu",
+            "text": "home01about02services03cases04blog05contact06discuss a projecthey@designluno.comwhatsapptelegraminstagrambehance",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 900
+            },
+            "style": {
+              "display": "flex",
+              "position": "fixed",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "fontSize": "16px"
+            }
+          }
+        ],
+        "cssVariables": [
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--r",
+            "20px"
+          ],
+          [
+            "--glass-2",
+            "rgba(242,231,220,.08)"
+          ],
+          [
+            "--beige-2",
+            "rgba(242,231,220,.72)"
+          ],
+          [
+            "--r-in",
+            "12px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--bg",
+            "#141414"
+          ],
+          [
+            "--beige",
+            "#F2E7DC"
+          ],
+          [
+            "--pink",
+            "#FFB3AD"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--mono",
+            "Inter,system-ui,sans-serif"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--glass-blur",
+            "blur(20px)"
+          ],
+          [
+            "--surface",
+            "#1f1f1e"
+          ],
+          [
+            "--sh",
+            "600px"
+          ],
+          [
+            "--r",
+            "190px"
+          ],
+          [
+            "--sh",
+            "min(780px,calc(100vh / var(--dz,1) - 60px))"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ]
+        ],
+        "rootVariables": [
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--glass-2",
+            "rgba(242,231,220,.08)"
+          ],
+          [
+            "--beige-2",
+            "rgba(242,231,220,.72)"
+          ],
+          [
+            "--r-in",
+            "10px"
+          ],
+          [
+            "--r-btn",
+            "12px"
+          ],
+          [
+            "--bg",
+            "#141414"
+          ],
+          [
+            "--beige",
+            "#F2E7DC"
+          ],
+          [
+            "--pink",
+            "#FFB3AD"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--mono",
+            "Inter,system-ui,sans-serif"
+          ],
+          [
+            "--glass",
+            "rgba(242,231,220,.05)"
+          ],
+          [
+            "--glass-blur",
+            "blur(20px)"
+          ],
+          [
+            "--surface",
+            "#1f1f1e"
+          ],
+          [
+            "--r",
+            "16px"
+          ],
+          [
+            "--serif",
+            "\"Redaction 35\",Georgia,\"Times New Roman\",serif"
+          ]
+        ],
+        "palette": {
+          "body": {
+            "backgroundColor": "rgb(20, 20, 20)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "header": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "nav": {
+            "backgroundColor": "rgba(20, 20, 20, 0.72)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgba(242, 231, 220, 0.12)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "main": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(242, 231, 220)",
+            "borderColor": "rgb(242, 231, 220)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "footer": {
+            "backgroundColor": "rgb(255, 179, 173)",
+            "color": "rgb(20, 20, 20)",
+            "borderColor": "rgb(20, 20, 20)",
+            "fontFamily": "Inter, sans-serif",
+            "backgroundImage": ""
+          },
+          "buttons": [
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "menu",
+              "backgroundColor": "rgb(31, 31, 30)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgba(242, 231, 220, 0.12)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(20, 20, 20)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "deadlines with a guaranteea landing page",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "a fixed price, in writingyou know the fu",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "you see the direction firstyou approve t",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "straight answersif an idea could hurt yo",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "updates you don’t have to chaseregular u",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[<]",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "[>]",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(242, 231, 220)",
+              "borderColor": "rgb(242, 231, 220)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "discuss a project",
+              "backgroundColor": "rgb(255, 179, 173)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            },
+            {
+              "text": "01what do you do, and who for?",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(20, 20, 20)",
+              "borderColor": "rgb(20, 20, 20)",
+              "fontFamily": "Inter, sans-serif",
+              "backgroundImage": ""
+            }
+          ]
+        },
+        "motion": {
+          "htmlScrollBehavior": "smooth",
+          "scrollSnapRules": 5,
+          "smoothScrollRules": 3,
+          "stickyOrFixedCount": 9
+        },
+        "fonts": [
+          "Inter",
+          "Inter",
+          "Sometype Mono",
+          "Redaction 35",
+          "Redaction 35"
+        ],
+        "fontFaces": [
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/inter-latin-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(\"/assets/fonts/inter-latin-wght-normal.woff2\") format(\"woff2\"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Inter",
+            "weight": "100 900",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/inter-cyrillic-wght-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap; src: url(\"/assets/fonts/inter-cyrillic-wght-normal.woff2\") format(\"woff2\"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Sometype Mono",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/sometype-mono-latin-500-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Sometype Mono\"; font-style: normal; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/sometype-mono-latin-500-normal.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Redaction 35",
+            "weight": "400",
+            "style": "normal",
+            "srcUrls": [
+              "/assets/fonts/redaction-35-latin-400-normal.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Redaction 35\"; font-style: normal; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/redaction-35-latin-400-normal.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          },
+          {
+            "family": "Redaction 35",
+            "weight": "400",
+            "style": "italic",
+            "srcUrls": [
+              "/assets/fonts/redaction-35-latin-400-italic.woff2"
+            ],
+            "cssText": "@font-face { font-family: \"Redaction 35\"; font-style: italic; font-weight: 400; font-display: swap; src: url(\"/assets/fonts/redaction-35-latin-400-italic.woff2\") format(\"woff2\"); }",
+            "sheetHref": "https://designluno.com/css/style.css?v=1796390482"
+          }
+        ],
+        "resources": {
+          "images": [
+            "https://designluno.com/assets/svg/logo.svg?v=2",
+            "https://designluno.com/assets/img/cat/eyes.webp",
+            "https://designluno.com/assets/img/cat/pupil-0.webp",
+            "https://designluno.com/assets/img/cat/base.webp",
+            "https://designluno.com/assets/img/cat/pupil-1.webp",
+            "https://designluno.com/assets/img/grain.png?v=2",
+            "https://designluno.com/assets/svg/icon-purposeful.svg?v=2",
+            "https://designluno.com/assets/svg/icon-honesty.svg?v=2",
+            "https://designluno.com/assets/svg/icon-empathy.svg?v=2",
+            "https://designluno.com/assets/svg/icon-detail.svg?v=2",
+            "https://designluno.com/assets/svg/icon-collab.svg?v=2",
+            "https://designluno.com/assets/img/awards/wdod.webp",
+            "https://designluno.com/assets/img/awards/cssda-ui.webp",
+            "https://designluno.com/assets/img/awards/cssda-ux.webp",
+            "https://designluno.com/assets/img/awards/cssda-inn.webp",
+            "https://designluno.com/assets/img/awards/wd.webp",
+            "https://designluno.com/assets/img/case-set-cover-800.webp?v=3",
+            "https://designluno.com/assets/img/case-midas-cover-800.webp?v=8",
+            "https://designluno.com/assets/svg/eye-67.svg",
+            "https://designluno.com/assets/img/case-bee-cover-800.webp?v=7",
+            "https://designluno.com/assets/img/case-form-cover-800.webp?v=7",
+            "https://designluno.com/assets/svg/star.svg?v=2",
+            "https://designluno.com/assets/svg/stat-1.svg",
+            "https://designluno.com/assets/svg/stat-2.svg",
+            "https://designluno.com/assets/svg/stat-3.svg",
+            "https://designluno.com/assets/img/review-anton-192.webp?v=3",
+            "https://designluno.com/assets/img/review-sveta-192.webp",
+            "https://designluno.com/assets/img/cat-luna.webp"
+          ],
+          "fonts": [
+            "https://designluno.com/assets/fonts/inter-latin-wght-normal.woff2",
+            "https://designluno.com/assets/fonts/redaction-35-latin-400-italic.woff2",
+            "https://designluno.com/assets/fonts/redaction-35-latin-400-normal.woff2",
+            "https://designluno.com/assets/fonts/sometype-mono-latin-500-normal.woff2"
+          ],
+          "media": []
+        },
+        "images": [
+          {
+            "src": "https://designluno.com/assets/svg/logo.svg?v=2",
+            "srcset": "",
+            "alt": "lunö",
+            "width": 147,
+            "height": 32
+          },
+          {
+            "src": "https://designluno.com/assets/svg/eye-67.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 296,
+            "height": 150
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-set-cover-800.webp?v=3",
+            "srcset": "assets/img/case-set-cover-800.webp?v=3 800w, assets/img/case-set-cover-1200.webp?v=3 1200w, assets/img/case-set-cover.webp?v=3 2000w",
+            "alt": "SET — lunö studio case",
+            "width": 390,
+            "height": 219
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-midas-cover-800.webp?v=8",
+            "srcset": "assets/img/case-midas-cover-800.webp?v=8 800w, assets/img/case-midas-cover-1200.webp?v=8 1200w, assets/img/case-midas-cover.webp?v=8 2000w",
+            "alt": "Midas — lunö studio case",
+            "width": 390,
+            "height": 219
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-bee-cover-800.webp?v=7",
+            "srcset": "assets/img/case-bee-cover-800.webp?v=7 800w, assets/img/case-bee-cover-1200.webp?v=7 1200w, assets/img/case-bee-cover.webp?v=7 2000w",
+            "alt": "Beeyawn — lunö studio case",
+            "width": 390,
+            "height": 219
+          },
+          {
+            "src": "https://designluno.com/assets/img/case-form-cover-800.webp?v=7",
+            "srcset": "assets/img/case-form-cover-800.webp?v=7 800w, assets/img/case-form-cover-1200.webp?v=7 1200w, assets/img/case-form-cover.webp?v=7 2000w",
+            "alt": "førm — lunö studio case",
+            "width": 390,
+            "height": 219
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/star.svg?v=2",
+            "srcset": "",
+            "alt": "",
+            "width": 29,
+            "height": 29
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-1.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 50
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-2.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/svg/stat-3.svg",
+            "srcset": "",
+            "alt": "",
+            "width": 50,
+            "height": 50
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/wdod.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-ui.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-ux.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/cssda-inn.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 1018
+          },
+          {
+            "src": "https://designluno.com/assets/img/awards/wd.webp",
+            "srcset": "",
+            "alt": "",
+            "width": 720,
+            "height": 963
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-anton-192.webp?v=3",
+            "srcset": "",
+            "alt": "Anton G., founder at førm",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-sveta-192.webp",
+            "srcset": "",
+            "alt": "Sveta, CEO at SET",
+            "width": 192,
+            "height": 192
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-danil-192.webp",
+            "srcset": "",
+            "alt": "Danil, Founder at Midas",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-altynai-192.webp",
+            "srcset": "",
+            "alt": "Altynai, Social Media Manager at ORTA",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/review-alexandra-192.webp",
+            "srcset": "",
+            "alt": "Alexandra, Lawyer at Ruskapital",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "src": "https://designluno.com/assets/img/cat-luna.webp",
+            "srcset": "",
+            "alt": "Luna, the studio founder’s cat",
+            "width": 640,
+            "height": 640
+          }
+        ],
+        "canvases": [
+          {
+            "width": 300,
+            "height": 150,
+            "cssWidth": 0,
+            "cssHeight": 0
+          },
+          {
+            "width": 600,
+            "height": 592,
+            "cssWidth": 600,
+            "cssHeight": 592.28125
+          },
+          {
+            "width": 366,
+            "height": 252,
+            "cssWidth": 366,
+            "cssHeight": 252
+          },
+          {
+            "width": 108,
+            "height": 68,
+            "cssWidth": 72,
+            "cssHeight": 45
+          },
+          {
+            "width": 108,
+            "height": 68,
+            "cssWidth": 72,
+            "cssHeight": 45
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 74.02543640136719,
+            "cssHeight": 60.09619140625
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 70.34733581542969,
+            "cssHeight": 51.2548828125
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 64.5317611694336,
+            "cssHeight": 40.8564453125
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 69.5872802734375,
+            "cssHeight": 49.74755859375
+          },
+          {
+            "width": 64,
+            "height": 40,
+            "cssWidth": 73.60350036621094,
+            "cssHeight": 58.84716796875
+          },
+          {
+            "width": 200,
+            "height": 56,
+            "cssWidth": 100,
+            "cssHeight": 28
+          },
+          {
+            "width": 366,
+            "height": 110,
+            "cssWidth": 366,
+            "cssHeight": 110
+          }
+        ]
+      }
+    }
+  ]
+}

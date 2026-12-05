@@ -1,0 +1,121 @@
+/* ============================================================
+   设计 Token — 手工宠物刺绣 × 天然布艺织物（亮色系）
+   原站语义 token 全部保留（结构 CSS 零改动），仅重定向其材质与色值。
+   ============================================================ */
+
+:root {
+  /* ---------- 布色（fabric）—— 亮暖白 / 亮米杏 / 亮冰蓝 ---------- */
+  --cloth-cream: #FFFDF7;
+  --cloth-oat: #FFF6E6;
+  --cloth-frost: #F3F9FF;
+  --cloth-shadow: #F0E4CC;
+
+  /* ---------- 绣线色（thread）—— 高饱和鲜艳 ---------- */
+  --thread-ink: #2B2140;       /* 深紫炭 —— 正文与核心勾边（替代纯黑） */
+  --thread-chestnut: #C24A1E;  /* 暖橙 —— 次级标题/描边 */
+  --thread-gold: #FFB400;      /* 明黄 —— CTA、高亮、绳结、徽章 */
+  --thread-coral: #FF5A7E;     /* 艳粉 —— 柔和高亮与主色块 */
+  --thread-blue: #2B7BFF;      /* 宝蓝 —— 高对比强调与交互焦点 */
+  --thread-sage: #12C9A0;      /* 薄荷绿 —— 辅助装饰与次级状态 */
+
+  /* 文字安全色阶：鲜艳色在浅底上不达 WCAG，正文/链接/小字一律用这些深一档的同色相 */
+  --thread-coral-text: #D6335C;    /* 4.5:1 —— 小字、链接、标签 */
+  --thread-coral-display: #F2476E; /* 3.4:1 —— 大标题高亮（≥24px） */
+  --thread-gold-text: #9A6200;     /* 4.9:1 —— 小字、序号、箭头 */
+  --thread-blue-text: #1A5FD6;     /* 5.6:1 —— 链接、交互焦点 */
+  --thread-sage-text: #0A7A62;     /* 5.2:1 —— 辅助小字 */
+
+  /* 深底专用：文字落在深色布牌/深色布章上时用这些浅一档的同色相 */
+  --thread-coral-on-dark: #FFC2D0; /* 4.9:1 on 深色布牌 */
+  --thread-gold-on-dark: #FFD466;  /* 5.2:1 on 深色布牌 */
+
+  --thread-ink-hi: rgba(255, 255, 255, 0.32);
+  --thread-ink-lo: rgba(43, 33, 64, 0.3);
+
+  /* ---------- 原站语义 token → 刺绣布艺映射 ---------- */
+  --bg: var(--cloth-cream);
+  --beige: var(--thread-ink);
+  --beige-2: rgba(43, 33, 64, 0.72);
+  --pink: var(--thread-coral);
+  --glass: rgba(255, 255, 255, 0.68);
+  --glass-2: rgba(255, 255, 255, 0.52);
+  --glass-blur: blur(16px) saturate(1.06);
+  --surface: var(--cloth-oat);
+  --mono: "Inter Variable", "Inter", system-ui, sans-serif;
+  --serif: "Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif;
+
+  /* ---------- 圆角与尺寸（与原站完全一致） ---------- */
+  --r: 20px;
+  --r-in: 12px;
+  --r-btn: 12px;
+
+  /* ---------- 织物纹理（texture） ----------
+     只用「数学上必然无缝」的重复渐变；真实布纹照片以固定不重复方式叠加，
+     因此任何分辨率下都不会出现平铺接缝。 */
+  /* 只保留极淡的经纬细纹；不再叠加白色斜线层（会与 -45° 层干涉出斜向条带） */
+  --weave-twill:
+    repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.01) 0 1px, transparent 1px 2px),
+    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.008) 0 1px, transparent 1px 2px);
+
+  --weave-plain:
+    repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.007) 0 1px, transparent 1px 2px),
+    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.006) 0 1px, transparent 1px 2px);
+
+  --weave-frost:
+    repeating-linear-gradient(0deg, rgba(43, 123, 255, 0.008) 0 1px, transparent 1px 2px),
+    repeating-linear-gradient(90deg, rgba(43, 123, 255, 0.007) 0 1px, transparent 1px 2px);
+
+  --weave-canvas:
+    repeating-linear-gradient(0deg, rgba(43, 33, 64, 0.012) 0 1px, transparent 1px 2px),
+    repeating-linear-gradient(90deg, rgba(43, 33, 64, 0.011) 0 1px, transparent 1px 2px);
+
+  /* 布面起伏：大尺度柔和明暗，避免死平（渐变本身连续，无接缝） */
+  --cloth-relief:
+    radial-gradient(130% 100% at 10% 6%, rgba(255, 255, 255, 0.9) 0%, transparent 58%),
+    radial-gradient(110% 90% at 92% 94%, rgba(194, 74, 30, 0.05) 0%, transparent 62%);
+
+  /* 布贴投影：柔和贴布阴影 + 内部蓬松 */
+  --patch-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.85),
+    0 12px 26px -14px rgba(43, 33, 64, 0.22),
+    0 2px 5px -2px rgba(43, 33, 64, 0.12);
+  --patch-inner:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(43, 33, 64, 0.06),
+    inset 0 12px 22px -16px rgba(43, 33, 64, 0.12);
+
+  /* 绣线立体 */
+  --thread-raise:
+    0 1px 0 rgba(255, 255, 255, 0.6),
+    0 -1px 0 rgba(43, 33, 64, 0.2),
+    0 2px 3px rgba(43, 33, 64, 0.16);
+  --thread-raise-soft:
+    0 1px 0 rgba(255, 255, 255, 0.7),
+    0 1px 2px rgba(43, 33, 64, 0.12);
+
+  /* 缝线针脚 */
+  --stitch-color: var(--thread-chestnut);
+  --stitch-dash: 9px 7px;
+  --stitch-width: 2px;
+  --stitch-inset: 9px;
+
+  /* 缓动 */
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.35, 0.64, 1);
+  --ease-stitch: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-drape: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* 明亮主题下的主色块渐变（连续渐变，无色块拼接） */
+  --grad-coral: linear-gradient(155deg, #FF7C97 0%, #FF5A7E 46%, #FF3D6C 100%);
+  --grad-gold: linear-gradient(155deg, #FFCB2E 0%, #FFB400 50%, #FF9A00 100%);
+  --grad-plum: linear-gradient(155deg, #43356A 0%, #2B2140 55%, #1D1530 100%);
+  --grad-oat: linear-gradient(160deg, #FFFDF8 0%, #FFF6E6 55%, #FFEFD6 100%);
+  --grad-frost: linear-gradient(160deg, #FFFFFF 0%, #F3F9FF 55%, #E6F2FF 100%);
+}
+
+@media (max-width: 809px) {
+  :root {
+    --r: 16px;
+    --r-in: 10px;
+  }
+}

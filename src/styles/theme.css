@@ -1,0 +1,1732 @@
+/* ============================================================
+   主题层 —— 手工宠物刺绣 × 布艺织物
+   只改变材质与色值；所有尺寸、间距、栅格、动效时序与原站保持一致。
+   ============================================================ */
+
+/* ---------- 0. 字体 ---------- */
+body {
+  font-family: "Inter Variable", "Inter", system-ui, sans-serif;
+}
+
+body.home {
+  --serif: "Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif;
+}
+
+h1,
+h2:not(.label):not(.sr),
+h3,
+.h40,
+.about-text,
+.quote blockquote {
+  font-family: var(--serif);
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-feature-settings: "liga" 1, "kern" 1;
+  text-shadow: var(--thread-raise-soft);
+}
+
+/* 标题里的高亮词：珊瑚粉丝线，斜体（与原站一致） */
+:is(h1, h2, h3, .h40, .about-text, .quote blockquote) .pink {
+  color: var(--thread-coral-display);
+  font-style: italic;
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.55),
+    0 2px 3px rgba(180, 74, 96, 0.28);
+}
+
+.pink {
+  color: var(--thread-coral-text);
+}
+
+.label {
+  color: var(--thread-chestnut);
+  letter-spacing: 0.01em;
+}
+
+/* ---------- 1. 焦点与链接 ---------- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px dashed var(--thread-blue);
+  outline-offset: 3px;
+}
+
+.lnk {
+  color: var(--thread-ink);
+  border-bottom: 1.5px dashed rgba(110, 71, 48, 0.45);
+  height: auto;
+  padding-bottom: 2px;
+}
+.lnk:hover {
+  color: var(--thread-blue-text);
+  border-bottom-color: var(--thread-blue-text);
+}
+.lnk span {
+  color: var(--thread-gold-text);
+}
+
+/* ---------- 2. 顶栏 ---------- */
+.header .logo img {
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.6));
+}
+
+.nav {
+  background-color: rgba(255, 252, 244, 0.78);
+  background-image: var(--weave-plain);
+  background-size: auto;
+  border: 1px solid rgba(43, 34, 30, 0.14);
+  box-shadow:
+    0 8px 20px -12px rgba(43, 34, 30, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+.nav a {
+  background: rgba(255, 255, 255, 0.42);
+  color: var(--thread-ink);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+.nav a.on {
+  color: var(--thread-ink);
+}
+
+/* 导航高亮标记：姜黄缎面绣布章 */
+.nav .nav-ind {
+  background-color: var(--thread-gold);
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.3) 0 2px,
+    rgba(255, 255, 255, 0) 2px 5px
+  );
+  box-shadow:
+    0 2px 6px -2px rgba(43, 34, 30, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -1px 0 rgba(43, 34, 30, 0.18);
+}
+
+.hdr-fade {
+  background: linear-gradient(
+    rgba(247, 242, 227, 0.92) 0%,
+    rgba(247, 242, 227, 0.62) 45%,
+    rgba(247, 242, 227, 0) 100%
+  );
+}
+@media (max-width: 809px) {
+  .hdr-fade {
+    background: rgba(247, 242, 227, 0.92);
+    border-bottom: 1.5px dashed rgba(110, 71, 48, 0.3);
+  }
+}
+
+/* ---------- 3. 按钮 → 刺绣布章 ---------- */
+.btn {
+  font-family: "Inter Variable", "Inter", system-ui, sans-serif;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.btn i {
+  background: currentColor;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.5),
+    0 0 0 1.5px rgba(43, 34, 30, 0.18);
+}
+
+.btn-pink {
+  background-color: var(--thread-gold);
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.26) 0 2px,
+      rgba(255, 255, 255, 0) 2px 5px
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.28) 0%, rgba(43, 34, 30, 0.1) 100%);
+  background-size: auto, auto;
+  color: var(--thread-ink);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.55),
+    0 8px 16px -10px rgba(43, 34, 30, 0.55),
+    0 1px 2px rgba(43, 34, 30, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -2px 0 rgba(43, 34, 30, 0.14);
+}
+
+/* 锁边 */
+.btn-pink::before,
+.btn-dark::before,
+.btn-light::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 3px;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.6) 0 2px,
+    rgba(43, 34, 30, 0.18) 2px 4px
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+/* 内圈明线 */
+.btn-pink::after,
+.btn-dark::after,
+.btn-light::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: calc(var(--r-btn) - 4px);
+  border: 1.5px dashed rgba(43, 34, 30, 0.32);
+  pointer-events: none;
+}
+
+.btn-pink,
+.btn-dark,
+.btn-light {
+  position: relative;
+  transition:
+    transform 0.35s var(--ease-out-soft),
+    box-shadow 0.35s var(--ease-out-soft),
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.btn-pink:hover {
+  transform: translateY(-2px);
+  background-color: #FFCB2E;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6),
+    0 14px 24px -12px rgba(43, 34, 30, 0.55),
+    0 2px 4px rgba(43, 34, 30, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -2px 0 rgba(43, 34, 30, 0.14);
+}
+
+/* 深色布章：炭黑绣线底 + 奶白字 */
+.btn-dark {
+  background-color: var(--thread-ink);
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.08) 0 2px,
+      rgba(255, 255, 255, 0) 2px 5px
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(0, 0, 0, 0.18) 100%);
+  background-size: auto, auto;
+  color: var(--cloth-cream);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.35),
+    0 8px 16px -10px rgba(43, 34, 30, 0.6),
+    0 1px 2px rgba(43, 34, 30, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.28);
+}
+.btn-dark i {
+  background: var(--thread-gold);
+}
+.btn-dark::after {
+  border-color: rgba(247, 242, 227, 0.34);
+}
+.btn-dark:hover {
+  transform: translateY(-2px);
+  background-color: #43356A;
+}
+
+/* 浅色布章：燕麦斜纹底 */
+.btn-light {
+  background-color: var(--cloth-oat);
+  background-image:
+    var(--weave-twill),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(43, 34, 30, 0.06) 100%);
+  background-size: auto, auto;
+  color: var(--thread-ink);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.7),
+    0 8px 16px -10px rgba(43, 34, 30, 0.4),
+    0 1px 2px rgba(43, 34, 30, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    inset 0 -2px 0 rgba(43, 34, 30, 0.1);
+}
+.btn-light i {
+  background: var(--thread-coral);
+}
+@media (hover: hover) {
+  .btn-light:hover {
+    background-color: var(--thread-coral);
+    color: var(--thread-ink);
+  }
+  .btn-light:hover i {
+    background: var(--thread-ink);
+  }
+}
+
+/* 描边布章 */
+.btn-line,
+.btn-line-pink {
+  background-color: rgba(255, 252, 244, 0.5);
+  background-image: none;
+  background-size: 220px 220px;
+  color: var(--thread-ink);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(43, 34, 30, 0.3),
+    inset 0 0 0 3px rgba(255, 255, 255, 0.5);
+}
+.btn-line-pink {
+  color: var(--thread-coral-text);
+  box-shadow:
+    inset 0 0 0 1.5px rgba(229, 132, 150, 0.7),
+    inset 0 0 0 3px rgba(255, 255, 255, 0.5);
+}
+.btn-line:hover,
+.btn-line-pink:hover {
+  background-color: var(--thread-coral);
+  color: var(--thread-ink);
+}
+
+/* ---------- 4. Hero：印花亚麻布底 + 御守 ---------- */
+.hero.hero-c {
+  background-color: var(--cloth-cream);
+  background-image:
+    linear-gradient(180deg, rgba(255, 253, 247, 0.42) 0%, rgba(255, 253, 247, 0.2) 50%, rgba(255, 253, 247, 0.46) 100%),
+    url("/img/hero-fabric.webp");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+
+/* 印花只做四角呼吸感 */
+.hero.hero-c::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("/img/hero-fabric.webp");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.5;
+  -webkit-mask-image: radial-gradient(75% 75% at 100% 0%, #000 0%, transparent 62%),
+    radial-gradient(75% 75% at 0% 100%, #000 0%, transparent 62%);
+  mask-image: radial-gradient(75% 75% at 100% 0%, #000 0%, transparent 62%),
+    radial-gradient(75% 75% at 0% 100%, #000 0%, transparent 62%);
+  mask-composite: add;
+  -webkit-mask-composite: source-over;
+}
+
+/* 内圈平针明线 */
+.hero.hero-c::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  z-index: 3;
+  border-radius: calc(var(--r) - 8px);
+  border: 2px dashed rgba(194, 74, 30, 0.4);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.7));
+}
+
+/* 御守：按自身比例；桌面绝对定位在右栏，平板/移动走文档流，绝不压字 */
+body.home .hero-c .cat,
+.hero-c .cat {
+  position: relative;
+  width: min(340px, 42vh);
+  height: auto;
+  aspect-ratio: 418 / 770;
+  align-self: center;
+  margin: 40px 0 16px;
+  z-index: 1;
+  filter: drop-shadow(0 18px 30px rgba(43, 33, 64, 0.2));
+}
+@media (max-width: 809px) {
+  body.home .hero-c .cat,
+  .hero-c .cat {
+    width: min(230px, 58vw);
+    margin: 32px 0 12px;
+  }
+}
+
+.hc-av {
+  color: var(--thread-ink);
+}
+.hc-av .hc-star {
+  fill: var(--thread-gold);
+}
+.hc-av i {
+  background: var(--thread-coral);
+}
+
+.hero-c .hc-h {
+  color: var(--thread-ink);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.85),
+    0 2px 10px rgba(255, 253, 247, 0.9);
+}
+
+.hero-sub {
+  color: var(--thread-ink);
+}
+
+/* 猫的气泡：米色布贴 */
+.cat-say {
+  left: auto;
+  right: calc(100% + 14px);
+  bottom: 42%;
+  background-color: var(--cloth-cream);
+  background-image: var(--weave-plain);
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow);
+  border: 1.5px dashed rgba(194, 74, 30, 0.4);
+}
+/* 气泡尾巴指向御守 */
+.cat-say::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  margin-top: -7px;
+  border: 7px solid transparent;
+  border-left-color: var(--cloth-cream);
+}
+@media (max-width: 1199px) {
+  .cat-say {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: calc(100% + 10px);
+  }
+  .cat-say::after {
+    left: 50%;
+    top: 100%;
+    margin: 0 0 0 -7px;
+    border-left-color: transparent;
+    border-top-color: var(--cloth-cream);
+  }
+  .cat-say.pop {
+    transform: translateX(-50%) scale(0.9);
+  }
+}
+
+/* ---------- 5. 通用卡片：缝制布贴 ---------- */
+.card,
+.acard,
+.sv-card,
+.wk-list,
+.cs-stat,
+.cx-num-card {
+  background-color: rgba(255, 252, 244, 0.74);
+  background-image:
+    var(--weave-plain),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 62%);
+  background-size: auto, auto;
+  border-radius: var(--r);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+/* 所有布贴统一加内圈平针线 */
+.card::after,
+.acard::after,
+.sv-card::after,
+.wk-list::after,
+.st::after,
+.fq::after,
+.rq::after,
+.c-card::after {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border-radius: calc(var(--r) - 7px);
+  border: 1.5px dashed rgba(110, 71, 48, 0.36);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.7));
+  z-index: 2;
+}
+
+.card,
+.acard,
+.sv-card,
+.wk-list,
+.st,
+.fq,
+.rq,
+.c-card {
+  position: relative;
+}
+
+/* ---------- 6. About ---------- */
+.about {
+  background-color: var(--cloth-frost);
+  background-image:
+    var(--weave-frost),
+    radial-gradient(120% 90% at 15% 10%, rgba(255, 255, 255, 0.85) 0%, transparent 55%);
+  background-size: auto, auto;
+  border-radius: var(--r);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(244, 248, 251, 0.9) 0%,
+    rgba(244, 248, 251, 0.55) 45%,
+    rgba(244, 248, 251, 0.9) 100%
+  );
+  z-index: 0;
+}
+.about > * {
+  position: relative;
+  z-index: 1;
+}
+
+.about-text .w {
+  opacity: 0.22;
+  transition: opacity 0.25s;
+}
+.about-text .w.on {
+  opacity: 1;
+}
+
+.pill {
+  color: var(--thread-blue-text);
+  border: 1.5px dashed var(--thread-blue);
+  background: rgba(30, 111, 209, 0.06);
+}
+
+/* ---------- 7. Cases：布贴叠放 ---------- */
+.cs-full {
+  background-color: var(--cloth-oat);
+  background-image: var(--weave-canvas);
+  background-size: auto;
+  box-shadow:
+    0 -20px 60px -24px rgba(43, 34, 30, 0.45),
+    0 10px 30px -18px rgba(43, 34, 30, 0.35);
+}
+.cs-full::after {
+  background: #F0E4CC;
+}
+
+/* 案例信息牌：深色牛仔布贴 */
+.cs-full .cs-top,
+.cs-info,
+.dg-plate {
+  background-color: rgba(43, 33, 64, 0.92);
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.06) 0 2px,
+      rgba(255, 255, 255, 0) 2px 6px
+    );
+  background-size: auto;
+  color: var(--cloth-cream);
+  border: 1.5px dashed rgba(247, 242, 227, 0.34);
+  box-shadow:
+    0 12px 28px -14px rgba(43, 34, 30, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+.cs-full .cs-name,
+.cwall .dg-plate b,
+.csp-grid .cs-info b,
+.cs-info b,
+.dg-plate b {
+  color: var(--cloth-cream);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+}
+.cs-full:hover .cs-name,
+.cs-full:focus-visible .cs-name,
+.cs-card:hover .cs-info b,
+.csp-grid .cs-card:hover .cs-info b,
+.cwall .dg-card:hover .dg-plate b {
+  color: var(--thread-gold-on-dark);
+}
+.cs-full .cs-meta em,
+.cs-info em,
+.dg-plate em {
+  color: var(--thread-coral-on-dark);
+}
+.cs-full .cs-meta p,
+.cs-info p,
+.dg-plate p {
+  color: rgba(247, 242, 227, 0.86);
+}
+
+.cs-dot,
+.cs-full .cs-dot {
+  background: var(--thread-gold);
+  box-shadow: 0 0 0 2px rgba(43, 34, 30, 0.35);
+}
+
+/* ---------- 8. Services：奶油布卡 ---------- */
+.sv-w {
+  color: var(--thread-ink);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6),
+    0 3px 8px rgba(43, 34, 30, 0.14);
+}
+.sv-star {
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.5));
+}
+
+.sv-card {
+  background-color: rgba(255, 252, 244, 0.86);
+}
+.sv-top h3 {
+  color: var(--thread-ink);
+}
+.sv-pr {
+  color: var(--thread-blue-text);
+}
+.sv-li b {
+  color: var(--thread-gold-text);
+}
+
+/* ---------- 9. Advantages ---------- */
+.av-t {
+  color: var(--thread-ink);
+  text-shadow: var(--thread-raise-soft);
+}
+.av-item.on .av-t {
+  color: var(--thread-ink);
+}
+.av-d p {
+  color: var(--thread-chestnut);
+}
+
+/* ---------- 10. Stats：三块不同布料 ---------- */
+.st {
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.st-pink {
+  background-color: var(--thread-coral);
+  background-image:
+    var(--weave-twill),
+    var(--grad-coral);
+  background-size: auto, auto;
+  color: var(--thread-ink);
+}
+.st-dark {
+  background-color: var(--thread-ink);
+  background-image:
+    var(--weave-canvas),
+    var(--grad-plum);
+  background-size: auto, auto;
+  color: var(--cloth-cream);
+  box-shadow: var(--patch-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.st-dark b {
+  color: var(--thread-gold-on-dark);
+}
+.st-beige {
+  background-color: var(--cloth-oat);
+  background-image: var(--weave-twill), var(--cloth-relief);
+  background-size: auto, auto;
+  color: var(--thread-ink);
+}
+.st b {
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.35),
+    0 3px 6px rgba(43, 34, 30, 0.18);
+}
+.st-dark::after,
+.st-pink::after {
+  border-color: rgba(43, 34, 30, 0.3);
+}
+.st-dark::after {
+  border-color: rgba(247, 242, 227, 0.3);
+}
+
+/* ---------- 11. Awards：明线分隔 ---------- */
+.aw-list {
+  border-top: 1.5px dashed rgba(110, 71, 48, 0.4);
+}
+.aw-row {
+  border-bottom: 1.5px dashed rgba(110, 71, 48, 0.4);
+  color: var(--thread-ink);
+}
+.aw-p b {
+  color: var(--thread-ink);
+}
+.aw-p span {
+  color: var(--thread-chestnut);
+  opacity: 0.8;
+}
+.aw-t {
+  color: var(--thread-ink);
+}
+.aw-dot {
+  background: var(--thread-gold);
+}
+@media (hover: hover) {
+  .aw-row:not(.px):hover {
+    background-color: var(--thread-coral);
+    background-image: var(--weave-twill);
+    background-size: auto;
+    color: var(--thread-ink);
+  }
+  .aw-row:hover {
+    color: var(--thread-ink);
+  }
+  .aw-row:hover .aw-dot {
+    background: var(--thread-ink);
+  }
+}
+.aw-prev {
+  background-color: var(--cloth-cream);
+  box-shadow:
+    0 20px 50px -18px rgba(43, 34, 30, 0.5),
+    0 0 0 1px rgba(43, 34, 30, 0.12);
+}
+
+/* ---------- 12. Reviews ---------- */
+.rq {
+  background-color: rgba(255, 252, 244, 0.8);
+  background-image:
+    var(--weave-plain),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0) 60%);
+  background-size: auto, auto;
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.rq-q {
+  color: var(--thread-gold-text);
+}
+.rq-n {
+  color: var(--thread-chestnut);
+}
+.rq blockquote {
+  color: var(--thread-ink);
+}
+.rq blockquote .pink {
+  color: var(--thread-coral-text);
+}
+.rq figcaption b {
+  color: var(--thread-blue-text);
+}
+.rq figcaption span {
+  color: var(--thread-chestnut);
+}
+.rq-case {
+  color: var(--thread-gold-text);
+}
+.rq-case:hover {
+  color: var(--thread-blue-text);
+}
+
+.nt-b {
+  color: var(--thread-ink);
+  background: rgba(255, 252, 244, 0.5);
+  box-shadow: inset 0 0 0 1.5px rgba(43, 34, 30, 0.22);
+}
+.nt-b:hover {
+  background: var(--thread-gold);
+  color: var(--thread-ink);
+}
+.rq-head .nt-b:disabled {
+  background: rgba(255, 252, 244, 0.3);
+  color: var(--thread-ink);
+}
+
+/* ---------- 13. Process ---------- */
+.pw-c h3 {
+  color: var(--thread-ink);
+  text-shadow: var(--thread-raise-soft);
+}
+.pw-c p {
+  color: var(--thread-chestnut);
+}
+.pw-step:not(.on) .pw-c h3 {
+  opacity: 0.5;
+}
+
+/* ---------- 14. FAQ ---------- */
+.fq {
+  background-color: rgba(255, 252, 244, 0.76);
+  background-image:
+    var(--weave-plain),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 60%);
+  background-size: auto, auto;
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.fq .q .qn {
+  color: var(--thread-gold-text);
+}
+.fq.open .q .qn {
+  color: var(--thread-ink);
+}
+.fq .q .qt {
+  color: var(--thread-ink);
+}
+.fq .a {
+  color: var(--thread-chestnut);
+}
+.fq.open {
+  background-color: var(--thread-coral);
+  background-image:
+    var(--weave-twill),
+    var(--grad-coral);
+  background-size: auto, auto;
+  color: var(--thread-ink);
+}
+.fq.open .a {
+  color: var(--thread-ink);
+}
+.fq.open .q .qt {
+  color: var(--thread-ink);
+}
+.fq.open::after {
+  border-color: rgba(43, 34, 30, 0.34);
+}
+/* 扣眼 */
+.fq .pl {
+  background: var(--thread-gold);
+  box-shadow:
+    0 2px 5px -2px rgba(43, 34, 30, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.fq .pl::before,
+.fq .pl::after {
+  background: var(--thread-ink);
+}
+.fq.open .pl {
+  background: var(--thread-ink);
+}
+.fq.open .pl::before,
+.fq.open .pl::after {
+  background: var(--thread-gold);
+}
+
+/* ---------- 15. Contacts ---------- */
+.wordmark.wm-t {
+  color: var(--thread-ink);
+  opacity: 0.16;
+  text-shadow: none;
+}
+
+.c-card {
+  background-color: rgba(255, 252, 244, 0.7);
+  background-image:
+    var(--weave-plain),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.1) 70%);
+  background-size: auto, auto;
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.luna span {
+  color: var(--thread-chestnut);
+}
+.luna p {
+  background-color: var(--cloth-cream);
+  background-image: var(--weave-plain);
+  background-size: auto;
+  color: var(--thread-ink);
+  border: 1.5px dashed rgba(110, 71, 48, 0.4);
+  box-shadow: var(--patch-shadow);
+}
+
+.c-offer {
+  color: var(--thread-blue-text);
+  border: 1.5px dashed rgba(30, 111, 209, 0.55);
+  background-color: rgba(30, 111, 209, 0.05);
+}
+.c-offer:hover {
+  background-color: var(--thread-blue);
+  color: var(--cloth-cream);
+  border-style: solid;
+}
+div.c-offer:hover {
+  background: none;
+  color: var(--thread-blue-text);
+}
+.c-offer-b {
+  background-color: var(--thread-gold);
+  color: var(--thread-ink);
+}
+
+/* 表单：缝线布框输入 */
+#form input,
+#form textarea,
+.f-sel select {
+  background-color: rgba(255, 255, 255, 0.72);
+  background-image: var(--weave-plain);
+  background-size: auto;
+  color: var(--thread-ink);
+  box-shadow:
+    inset 0 1px 2px rgba(43, 34, 30, 0.12),
+    inset 0 0 0 1px rgba(43, 34, 30, 0.14);
+}
+#form input::placeholder,
+#form textarea::placeholder {
+  color: rgba(110, 71, 48, 0.62);
+}
+#form input:focus,
+#form textarea:focus,
+.f-sel select:focus {
+  box-shadow:
+    inset 0 1px 2px rgba(43, 34, 30, 0.1),
+    inset 0 0 0 1.5px var(--thread-blue),
+    0 0 0 3px rgba(30, 111, 209, 0.16);
+}
+.f-sel select {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%232B221E' stroke-width='1.4' fill='none'/%3E%3C/svg%3E");
+  background-position: right 14px center, 0 0;
+  background-size: 12px 8px;
+  background-repeat: no-repeat, repeat;
+}
+.f-sel option {
+  background: var(--cloth-cream);
+  color: var(--thread-ink);
+}
+
+#form .err {
+  color: #C2455A;
+}
+#form .ff.bad input {
+  box-shadow: inset 0 0 0 1.5px #C2455A;
+}
+#form .ck label {
+  color: var(--thread-chestnut);
+}
+#form .ck a {
+  color: var(--thread-blue-text);
+}
+#form .ck input {
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 0 0 1.5px rgba(43, 34, 30, 0.3);
+}
+#form .ck input:checked {
+  background: var(--thread-gold);
+  box-shadow: none;
+}
+#form .ck input::after {
+  border-color: var(--thread-ink);
+}
+.form-note {
+  color: var(--thread-blue-text);
+}
+.f-stamp {
+  border-color: var(--thread-gold);
+  color: var(--thread-gold-text);
+}
+
+/* ---------- 16. Footer：与 Hero 同款印花亚麻布，统一整套布艺语言 ---------- */
+.footer {
+  background-color: var(--cloth-cream);
+  background-image:
+    linear-gradient(180deg, rgba(255, 253, 247, 0.5) 0%, rgba(255, 253, 247, 0.25) 45%, rgba(255, 253, 247, 0.55) 100%),
+    url("/img/hero-fabric.webp");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  z-index: 1;
+  border-radius: calc(var(--r) - 8px);
+  border: 2px dashed rgba(194, 74, 30, 0.4);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.7));
+}
+.footer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("/img/hero-fabric.webp");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.5;
+  -webkit-mask-image: radial-gradient(75% 80% at 0% 0%, #000 0%, transparent 62%),
+    radial-gradient(75% 80% at 100% 100%, #000 0%, transparent 62%);
+  mask-image: radial-gradient(75% 80% at 0% 0%, #000 0%, transparent 62%),
+    radial-gradient(75% 80% at 100% 100%, #000 0%, transparent 62%);
+  mask-composite: add;
+  -webkit-mask-composite: source-over;
+}
+.f-cols a {
+  color: var(--thread-ink);
+}
+.f-cols a:hover {
+  opacity: 0.62;
+}
+.f-h {
+  color: var(--thread-ink);
+}
+
+/* 时钟：深色牛仔布贴（整站唯一的深色块，作为视觉锚点） */
+.clock {
+  background-color: var(--thread-ink);
+  background-image: var(--weave-canvas);
+  box-shadow:
+    0 10px 24px -14px rgba(43, 33, 64, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.clock .analog circle:first-child {
+  fill: #F2E7DC;
+}
+.clock .analog #ticks circle {
+  fill: var(--thread-chestnut);
+}
+.clock .analog #hh,
+.clock .analog #mm {
+  stroke: var(--thread-ink);
+}
+.clock .analog #ss {
+  stroke: var(--thread-coral);
+}
+.clock .analog circle:last-child {
+  fill: var(--thread-ink);
+}
+.date {
+  color: rgba(255, 253, 247, 0.86);
+}
+.to-top {
+  color: var(--thread-ink);
+}
+
+/* ---------- 17. 预加载：奶油布面 ---------- */
+#pre {
+  background-color: var(--cloth-cream);
+  background-image: var(--weave-twill);
+  background-size: auto;
+}
+#pre .pc {
+  background-color: var(--cloth-cream);
+  border: 1.5px dashed rgba(110, 71, 48, 0.45);
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow);
+}
+#pre .pi b {
+  background: var(--thread-gold);
+}
+
+/* ---------- 18. 页面转场 ---------- */
+::view-transition {
+  background: var(--cloth-cream);
+}
+.pt-curtain {
+  background-color: var(--cloth-cream);
+  background-image: var(--weave-twill);
+  background-size: auto;
+}
+.pt-curtain::before {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--thread-gold) 0 8px,
+    var(--thread-coral) 8px 16px
+  );
+  height: 6px;
+}
+
+/* ---------- 19. Cookie 弹窗 ---------- */
+#ck {
+  background-color: rgba(255, 252, 244, 0.92);
+  background-image: var(--weave-plain);
+  background-size: auto;
+  border: 1.5px dashed rgba(110, 71, 48, 0.45);
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow);
+}
+#ck p {
+  color: var(--thread-chestnut);
+}
+#ck button {
+  border: 1.5px dashed rgba(43, 34, 30, 0.3);
+  color: var(--thread-ink);
+  background: rgba(255, 255, 255, 0.5);
+}
+#ck button:hover {
+  background: rgba(229, 132, 150, 0.18);
+}
+#ck .ok {
+  background: var(--thread-gold);
+  border: 1.5px solid var(--thread-gold);
+  color: var(--thread-ink);
+}
+#ck .ok:hover {
+  background: #FFCB2E;
+}
+#ck label {
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: inset 0 0 0 1px rgba(43, 34, 30, 0.12);
+}
+#ck label small {
+  color: rgba(110, 71, 48, 0.75);
+}
+#ck input {
+  background: rgba(43, 34, 30, 0.18);
+}
+#ck input::before {
+  background: var(--cloth-cream);
+}
+#ck input:checked {
+  background: var(--thread-gold);
+}
+#ck input:checked::before {
+  background: var(--thread-ink);
+}
+
+/* ---------- 20. 手机菜单 ---------- */
+@media (max-width: 809px) {
+  .mmenu {
+    background-color: var(--cloth-cream);
+    background-image:
+      var(--weave-twill),
+      ;
+    background-size: auto, 400px 400px;
+    color: var(--thread-ink);
+  }
+  .mmenu .mm-list {
+    border-top: 1.5px dashed rgba(110, 71, 48, 0.4);
+  }
+  .mmenu a.mm-i {
+    color: var(--thread-ink);
+    border-bottom: 1.5px dashed rgba(110, 71, 48, 0.4);
+  }
+  .mmenu a.mm-i em {
+    color: var(--thread-gold-text);
+  }
+  .mm-c a {
+    color: var(--thread-ink);
+  }
+  .menu-btn {
+    background-color: var(--cloth-oat);
+    background-image: var(--weave-twill);
+    background-size: auto;
+    border: 1.5px dashed rgba(110, 71, 48, 0.45);
+    color: var(--thread-ink);
+  }
+  .menu-btn i {
+    background: var(--thread-gold);
+  }
+  .menu-open .menu-btn {
+    background: var(--thread-ink);
+    border-color: var(--thread-ink);
+    color: var(--cloth-cream);
+  }
+  .menu-open .header .logo img,
+  .menu-open .logo {
+    filter: none;
+  }
+  .mmenu .mm-foot a.btn {
+    background: var(--thread-ink);
+    color: var(--cloth-cream);
+  }
+}
+
+/* ---------- 21. 其它 ---------- */
+.read-bar {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--thread-gold) 0 10px,
+    var(--thread-coral) 10px 20px
+  );
+}
+
+.skip {
+  background: var(--thread-gold);
+  color: var(--thread-ink);
+}
+
+#cur {
+  background: var(--thread-ink);
+  box-shadow: 0 0 0 1.5px rgba(247, 242, 227, 0.7);
+}
+#cur.big {
+  background: rgba(229, 132, 150, 0.3);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  box-shadow: inset 0 0 0 1.5px rgba(229, 132, 150, 0.7);
+}
+#cur.lab {
+  background: var(--thread-gold);
+}
+#cur.lab::after {
+  color: var(--thread-ink);
+}
+
+.tl-pink {
+  background-color: var(--thread-coral);
+  background-image: var(--weave-twill);
+  background-size: auto;
+  color: var(--thread-ink);
+}
+.tl-dark {
+  background-color: rgba(43, 34, 30, 0.88);
+  background-image: var(--weave-canvas);
+  background-size: auto;
+  color: var(--cloth-cream);
+}
+
+.bh {
+  background-color: rgba(255, 252, 244, 0.74);
+  background-image:
+    var(--weave-plain),
+    ;
+  background-size: auto, 400px 400px;
+  color: var(--thread-ink);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.bh-p {
+  color: var(--thread-gold-text);
+  opacity: 0.55;
+}
+
+.p-cta {
+  background-color: rgba(255, 252, 244, 0.76);
+  background-image: var(--weave-plain);
+  background-size: auto;
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+}
+.p-cta p a {
+  color: var(--thread-blue-text);
+}
+
+.zoom {
+  background: rgba(247, 242, 227, 0.94);
+}
+
+/* 布面滚动条 */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cloth-oat);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--thread-chestnut);
+  border: 3px solid var(--cloth-oat);
+  border-radius: 100px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--thread-ink);
+}
+
+/* ---------- 22. 品牌字标与缝线框 ---------- */
+.logo-mark {
+  display: inline-block;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 30px;
+  line-height: 32px;
+  letter-spacing: -0.01em;
+  color: var(--thread-ink);
+  text-transform: none;
+  padding-right: 4px;
+  border-bottom: 2px dashed var(--thread-gold);
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.6),
+    0 2px 3px rgba(43, 34, 30, 0.18);
+}
+@media (max-width: 809px) {
+  .logo-mark {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}
+
+.stitch-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
+}
+
+/* 引用符号：原站用 ASCII 画布，这里用衬线体的引号（针脚质感） */
+.rq-q {
+  font-family: var(--serif);
+  color: var(--thread-gold-text);
+  text-shadow: var(--thread-raise);
+}
+
+/* ---------- 23. 手机端案例卡：信息牌回到页面底色，文字改回深色绣线 ---------- */
+@media (max-width: 809px) {
+  .cs-full .cs-top,
+  .csp-grid .cs-info {
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 0;
+    box-shadow: none;
+  }
+  .cs-full .cs-name,
+  .cs-info b,
+  .csp-grid .cs-info b {
+    color: var(--thread-ink);
+    text-shadow: var(--thread-raise-soft);
+  }
+  .cs-full:hover .cs-name,
+  .cs-full:focus-visible .cs-name,
+  .csp-grid .cs-card:hover .cs-info b {
+    color: var(--thread-coral-text);
+  }
+  .cs-full .cs-meta em,
+  .cs-info em,
+  .cs-full .cs-meta p,
+  .cs-info p {
+    color: var(--thread-chestnut);
+  }
+}
+
+/* ============================================================
+   24. 刺绣图层结构（替代点阵 / ASCII）
+   ============================================================ */
+
+/* ---------- Hero 宠物：单层刺绣图 + 眼眶椭圆裁剪的瞳孔 canvas ---------- */
+.hero-c .cat-cv,
+.hero-c .cat-svg {
+  display: none !important;
+}
+.hero-c .cat-pet {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 62%;
+  will-change: transform, opacity;
+}
+.cat-layer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+/* 瞳孔 canvas：与猫图完全重合，透明底，只在眼眶椭圆内可见 */
+.cat-iris-cv {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+.hero-c .cat:not(.asc) .cat-layer,
+.hero-c .cat:not(.asc) .cat-iris-cv {
+  opacity: 0;
+}
+.hero-c .cat.asc .cat-layer,
+.hero-c .cat.asc .cat-iris-cv {
+  opacity: 1;
+  transition: opacity 0.5s var(--ease-out-soft);
+}
+
+/* ---------- Advantages：刺绣图标交叉淡入 ---------- */
+.av-art {
+  position: relative;
+  display: block;
+}
+.av-ico {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: min(78%, 380px);
+  height: auto;
+  max-height: 78%;
+  object-fit: contain;
+  opacity: 0;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 10px 18px rgba(43, 33, 64, 0.16));
+}
+.av-ico.on {
+  z-index: 2;
+}
+
+/* ---------- Process：刺绣数字贴图 ---------- */
+.pw-num {
+  display: block;
+  width: 170px;
+  height: 96px;
+  margin-top: -12px;
+  object-fit: contain;
+  object-position: left center;
+  opacity: 0.45;
+  transition: opacity 0.45s var(--ease-out-soft), transform 0.45s var(--ease-spring);
+  filter: drop-shadow(0 4px 8px rgba(43, 33, 64, 0.14));
+}
+.pw-num.on {
+  opacity: 1;
+  transform: scale(1.06);
+}
+@media (max-width: 1199px) {
+  .pw-num {
+    width: 120px;
+    height: 70px;
+    margin-top: -6px;
+  }
+}
+@media (max-width: 809px) {
+  .pw-num {
+    width: 64px;
+    height: 40px;
+    margin-top: -2px;
+  }
+}
+
+/* ---------- 品牌字标 ---------- */
+.logo-mark {
+  display: block;
+  width: 147px;
+  height: auto;
+  filter: drop-shadow(0 2px 3px rgba(43, 33, 64, 0.16));
+}
+@media (max-width: 809px) {
+  .logo-mark {
+    width: 112px;
+  }
+}
+.menu-open .header .logo-mark {
+  filter: none;
+}
+
+/* ---------- 页脚刺绣花边 ---------- */
+.f-art {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 168px;
+  overflow: hidden;
+  pointer-events: none;
+  --sheen: -30%;
+  /* 顶部渐隐，避免花边与底布之间出现硬边 */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 38%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 38%, #000 100%);
+}
+.f-art img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 72%;
+  filter: drop-shadow(0 -2px 6px rgba(43, 33, 64, 0.1));
+}
+/* 丝线流光：独立叠加层，不遮挡花边本体 */
+.f-art::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 26%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.5) 50%, transparent 100%);
+  transform: translateX(var(--sheen));
+  mix-blend-mode: screen;
+}
+@media (max-width: 809px) {
+  .f-art {
+    height: 96px;
+  }
+}
+
+/* ---------- 案例封面：针脚走线显影 ---------- */
+.cs-img img {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.1s var(--ease-drape), transform 0.9s var(--ease-out-soft);
+}
+.cs-img img.stitched {
+  clip-path: inset(0 0 0 0);
+}
+.cs-img {
+  position: relative;
+}
+.cs-img::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  z-index: 2;
+  background: repeating-linear-gradient(180deg, var(--thread-gold) 0 9px, transparent 9px 14px);
+  box-shadow: 0 0 12px rgba(255, 180, 0, 0.6);
+  opacity: 0;
+  pointer-events: none;
+}
+.cs-card:has(.cs-img img.stitched) .cs-img::after {
+  animation: stitch-needle 1.1s var(--ease-drape) forwards;
+}
+@keyframes stitch-needle {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(var(--w, 900px));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cs-img img {
+    clip-path: none;
+    transition: none;
+  }
+  .cs-card:has(.cs-img img.stitched) .cs-img::after {
+    animation: none;
+  }
+}
+
+/* ---------- 预加载：针脚进度线 ---------- */
+#pre .pre-thread {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--thread-coral) 0 14px,
+    var(--thread-gold) 14px 28px,
+    var(--thread-blue) 28px 42px,
+    var(--thread-sage) 42px 56px
+  );
+  border-radius: 0 3px 3px 0;
+}
+#pre canvas {
+  display: none;
+}
+
+
+/* ---------- 25. 统一残留的原站色（优先级覆盖） ---------- */
+.cs-img,
+.cs-full .cs-img,
+.csp-grid .cs-card .cs-img {
+  background-color: var(--cloth-oat);
+  background-image: var(--weave-canvas);
+}
+.contacts .c-card,
+body .contacts .c-card {
+  background-color: rgba(255, 255, 255, 0.78);
+  background-image:
+    var(--weave-plain),
+    url("/img/print-botanical.webp"),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0.15) 70%);
+  background-size: auto, 520px auto, auto;
+  background-position: 0 0, right -4% bottom -6%, 0 0;
+  background-repeat: repeat, no-repeat, no-repeat;
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+.cs-card,
+.wk-media,
+.cs-full,
+.cx-cover,
+.cx-img,
+.cx-next,
+.pg-c,
+.menu-btn {
+  background-color: var(--cloth-oat);
+}
+
+
+/* ============================================================
+   26. Hero 重排 —— 消除标题与御守的遮挡
+   桌面端：标题两块 + 副标题 + 按钮全部收进左栏，御守独立占据右栏，
+   两者之间保留 >= 200px 间隙，任何断点下都不再互相压盖。
+   ============================================================ */
+@media (min-width: 1200px) {
+  .hero-c .hc-h {
+    position: absolute;
+    left: 44px;
+    top: 40px;
+    width: 660px;
+    z-index: 2;
+  }
+  .hero-c .hc-h .h1-a,
+  .hero-c .hc-h .h1-b {
+    position: static;
+    display: block;
+    max-width: none;
+    white-space: normal;
+    text-align: left;
+  }
+  .hero-c .hc-h .h1-b {
+    margin-top: 0.06em;
+  }
+  body.home .hero-c .cat,
+  .hero-c .cat {
+    position: absolute;
+    left: auto;
+    right: 8%;
+    top: 50%;
+    margin: 0;
+    transform: translateY(-50%);
+    width: min(340px, 42vh);
+    height: auto;
+  }
+  .hero-c .hc-bot {
+    left: 44px;
+    bottom: 40px;
+    width: 420px;
+  }
+}
+
+
+/* ---------- 27. 光标：触屏不出现，桌面端不遮挡文字 ---------- */
+/* 基础尺寸由原站的 48px 收到 32px：悬停放大后也不遮挡 17px 正文 */
+#cur {
+  width: 32px;
+  height: 32px;
+  margin: -16px 0 0 -16px;
+  background: var(--thread-ink);
+  box-shadow: 0 0 0 1.5px rgba(255, 253, 247, 0.75);
+}
+#cur.big {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+#cur.lab {
+  background: var(--thread-gold);
+}
+/* 粗指针（触屏 / 笔）一律不显示自定义光标 */
+@media (hover: none), (pointer: coarse) {
+  #cur {
+    display: none !important;
+  }
+  html.cur-on,
+  html.cur-on * {
+    cursor: auto !important;
+  }
+}
+
+
+/* ---------- 28. 移动端页脚：收紧行高与间距，消除大片空白 ---------- */
+@media (max-width: 809px) {
+  .footer {
+    min-height: 0;
+    padding: 24px 20px 132px;
+  }
+  .f-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 22px;
+  }
+  .f-cols > div:nth-child(n + 3) {
+    grid-column: 1 / -1;
+  }
+  .f-cols .f-h {
+    font-size: 28px;
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+  .f-cols a {
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    line-height: 1.35;
+    min-height: 30px;
+    padding: 0;
+  }
+  /* 第三、四栏（contact / legal）内部再分两列，避免整栏拉得过长 */
+  .f-cols > div:nth-child(3),
+  .f-cols > div:nth-child(4) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    align-items: start;
+  }
+  .f-cols > div:nth-child(3) .f-h,
+  .f-cols > div:nth-child(4) .f-h {
+    grid-column: 1 / -1;
+  }
+}
+
+
+/* ============================================================
+   29. 珊瑚色块统一为「染色亚麻布」
+   全站底布是米白亚麻；珊瑚色块必须带同样的织纹，才属于同一套布艺语言，
+   而不是一块纯色渐变。
+   ============================================================ */
+.st-pink,
+.fq.open,
+.quote.q-pink,
+.tl-pink,
+.c-offer-b,
+.btn-pink,
+.btn-dark {
+  background-blend-mode: normal, multiply;
+}
+.st-pink,
+.fq.open,
+.quote.q-pink,
+.tl-pink {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0.08) 48%, rgba(255, 255, 255, 0.34) 100%),
+    url("/img/fabric.webp"),
+    var(--grad-coral);
+  background-size: auto, 512px 512px, auto;
+  background-position: 0 0, 0 0, 0 0;
+  background-repeat: no-repeat, repeat, no-repeat;
+  background-blend-mode: normal, multiply, normal;
+}
+/* 布章按钮同样带织纹 */
+.btn-pink {
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.26) 0 2px, rgba(255, 255, 255, 0) 2px 5px),
+    url("/img/fabric.webp"),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.28) 0%, rgba(43, 33, 64, 0.1) 100%);
+  background-size: auto, 512px 512px, auto;
+  background-repeat: repeat, repeat, no-repeat;
+  background-blend-mode: normal, multiply, normal;
+}
+.btn-dark {
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.08) 0 2px, rgba(255, 255, 255, 0) 2px 5px),
+    url("/img/fabric.webp"),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(0, 0, 0, 0.18) 100%);
+  background-size: auto, 512px 512px, auto;
+  background-repeat: repeat, repeat, no-repeat;
+  background-blend-mode: normal, multiply, normal;
+}
+/* 深色数据卡 */
+.st-dark {
+  background-image:
+    url("/img/fabric.webp"),
+    var(--grad-plum);
+  background-size: 512px 512px, auto;
+  background-repeat: repeat, no-repeat;
+  background-blend-mode: multiply, normal;
+}
+/* 燕麦色数据卡 */
+.st-beige {
+  background-image:
+    url("/img/fabric.webp"),
+    var(--grad-oat);
+  background-size: 512px 512px, auto;
+  background-repeat: repeat, no-repeat;
+  background-blend-mode: multiply, normal;
+}

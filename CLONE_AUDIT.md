@@ -1,0 +1,343 @@
+# Clone Audit
+
+- Project: /Users/a123/Downloads/designluno-embroidery
+- Scanned files: 115
+- Findings: 411
+
+## 保真度硬伤（字体 / 图片 / 颜色）
+- 未发现
+
+## 追踪脚本 / 统计像素
+- research/app.min.js:1 · Google Tag Manager · `GTM-TGT5WDHG`
+- research/app.min.js:1 · Google Tag Manager · `googletagmanager`
+- research/app.min.js.raw.md:1 · Google Tag Manager · `GTM-TGT5WDHG`
+- research/app.min.js.raw.md:1 · Google Tag Manager · `googletagmanager`
+- research/app.modules.js:76 · Google Tag Manager · `GTM-TGT5WDHG`
+- research/app.modules.js:76 · Google Tag Manager · `googletagmanager`
+
+## 原站品牌残留
+- about/index.html:6 · brand residue: lunö studio · `lunö studio`
+- about/index.html:12 · brand residue: lunö studio · `lunö studio`
+- about/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/brand-identity-package/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/brand-identity-package/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/brand-identity-package/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/can-ai-design-your-logo/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/can-ai-design-your-logo/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/can-ai-design-your-logo/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/freelancer-vs-design-studio-vs-agency/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/freelancer-vs-design-studio-vs-agency/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/freelancer-vs-design-studio-vs-agency/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/how-long-does-it-take-to-design-a-website/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/how-long-does-it-take-to-design-a-website/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/how-long-does-it-take-to-design-a-website/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/how-to-explain-to-a-designer-what-you-want/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/how-to-explain-to-a-designer-what-you-want/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/how-to-explain-to-a-designer-what-you-want/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/how-to-write-a-design-brief/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/how-to-write-a-design-brief/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/how-to-write-a-design-brief/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/index.html:7 · brand residue: lunö studio · `lunö studio`
+- blog/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/index.html:14 · brand residue: lunö studio · `lunö studio`
+- blog/logo-vs-brand-identity/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/logo-vs-brand-identity/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/logo-vs-brand-identity/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/signs-your-website-is-losing-customers/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/signs-your-website-is-losing-customers/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/signs-your-website-is-losing-customers/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/website-first-screen/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/website-first-screen/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/website-first-screen/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/website-looks-like-competitors/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/website-looks-like-competitors/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/website-looks-like-competitors/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/what-is-a-brand-guideline/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/what-is-a-brand-guideline/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/what-is-a-brand-guideline/index.html:13 · brand residue: lunö studio · `lunö studio`
+- blog/why-your-brand-looks-cheap/index.html:6 · brand residue: lunö studio · `lunö studio`
+- blog/why-your-brand-looks-cheap/index.html:12 · brand residue: lunö studio · `lunö studio`
+- blog/why-your-brand-looks-cheap/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/beeyawn/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/beeyawn/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/beeyawn/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/beeyawn/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/beeyawn/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cases/form/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/form/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/form/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/form/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/form/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cases/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cases/midas/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/midas/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/midas/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/midas/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/midas/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cases/orta/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/orta/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/orta/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/orta/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/orta/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cases/project-54/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/project-54/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/project-54/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/project-54/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/project-54/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cases/set/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cases/set/index.html:7 · brand residue: lunö studio · `lunö studio`
+- cases/set/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cases/set/index.html:13 · brand residue: lunö studio · `lunö studio`
+- cases/set/index.html:14 · brand residue: lunö studio · `lunö studio`
+- cookies/index.html:6 · brand residue: lunö studio · `lunö studio`
+- cookies/index.html:12 · brand residue: lunö studio · `lunö studio`
+- cookies/index.html:13 · brand residue: lunö studio · `lunö studio`
+- index.html:11 · brand residue: lunö studio · `lunö studio`
+- index.html:12 · brand residue: lunö studio · `lunö studio`
+- index.html:15 · brand residue: lunö studio · `lunö studio`
+- privacy/index.html:6 · brand residue: lunö studio · `lunö studio`
+- privacy/index.html:7 · brand residue: lunö studio · `lunö studio`
+- privacy/index.html:12 · brand residue: lunö studio · `lunö studio`
+- privacy/index.html:13 · brand residue: lunö studio · `lunö studio`
+- privacy/index.html:14 · brand residue: lunö studio · `lunö studio`
+- src/components/Shell.tsx:37 · brand residue: lunö studio · `lunö studio`
+- src/data/cases.ts:122 · brand residue: lunö studio · `lunö studio`
+- src/data/cases.ts:190 · brand residue: lunö studio · `lunö studio`
+- src/data/cases.ts:232 · brand residue: lunö studio · `lunö studio`
+- src/data/cases.ts:366 · brand residue: lunö studio · `lunö studio`
+- src/data/cases.ts:376 · brand residue: lunö studio · `lunö studio`
+- src/pages/About.tsx:65 · brand residue: lunö studio · `lunö studio`
+- src/pages/About.tsx:109 · brand residue: lunö studio · `lunö studio`
+- src/pages/About.tsx:156 · brand residue: lunö studio · `lunö studio`
+- src/pages/CaseDetail.tsx:182 · brand residue: lunö studio · `lunö studio`
+- src/pages/CasesList.tsx:17 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:12 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:21 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:31 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:40 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:115 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:116 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:117 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:118 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:119 · brand residue: lunö studio · `lunö studio`
+- src/pages/Home.tsx:120 · brand residue: lunö studio · `lunö studio`
+- src/pages/Legal.tsx:22 · brand residue: lunö studio · `lunö studio`
+- src/pages/Legal.tsx:87 · brand residue: lunö studio · `lunö studio`
+
+## 日文残留
+- 未发现
+
+## TODO / 占位内容
+- 未发现
+
+## 外部依赖 / 外链风险
+- about/index.html:9 · external URL · `https://designluno.com/about/`
+- about/index.html:15 · external URL · `https://designluno.com/about/`
+- blog/brand-identity-package/index.html:9 · external URL · `https://designluno.com/blog/brand-identity-package/`
+- blog/brand-identity-package/index.html:15 · external URL · `https://designluno.com/blog/brand-identity-package/`
+- blog/can-ai-design-your-logo/index.html:9 · external URL · `https://designluno.com/blog/can-ai-design-your-logo/`
+- blog/can-ai-design-your-logo/index.html:15 · external URL · `https://designluno.com/blog/can-ai-design-your-logo/`
+- blog/freelancer-vs-design-studio-vs-agency/index.html:9 · external URL · `https://designluno.com/blog/freelancer-vs-design-studio-vs-agency/`
+- blog/freelancer-vs-design-studio-vs-agency/index.html:15 · external URL · `https://designluno.com/blog/freelancer-vs-design-studio-vs-agency/`
+- blog/how-long-does-it-take-to-design-a-website/index.html:9 · external URL · `https://designluno.com/blog/how-long-does-it-take-to-design-a-website/`
+- blog/how-long-does-it-take-to-design-a-website/index.html:15 · external URL · `https://designluno.com/blog/how-long-does-it-take-to-design-a-website/`
+- blog/how-to-explain-to-a-designer-what-you-want/index.html:9 · external URL · `https://designluno.com/blog/how-to-explain-to-a-designer-what-you-want/`
+- blog/how-to-explain-to-a-designer-what-you-want/index.html:15 · external URL · `https://designluno.com/blog/how-to-explain-to-a-designer-what-you-want/`
+- blog/how-to-write-a-design-brief/index.html:9 · external URL · `https://designluno.com/blog/how-to-write-a-design-brief/`
+- blog/how-to-write-a-design-brief/index.html:15 · external URL · `https://designluno.com/blog/how-to-write-a-design-brief/`
+- blog/index.html:9 · external URL · `https://designluno.com/blog/`
+- blog/index.html:15 · external URL · `https://designluno.com/blog/`
+- blog/logo-vs-brand-identity/index.html:9 · external URL · `https://designluno.com/blog/logo-vs-brand-identity/`
+- blog/logo-vs-brand-identity/index.html:15 · external URL · `https://designluno.com/blog/logo-vs-brand-identity/`
+- blog/signs-your-website-is-losing-customers/index.html:9 · external URL · `https://designluno.com/blog/signs-your-website-is-losing-customers/`
+- blog/signs-your-website-is-losing-customers/index.html:15 · external URL · `https://designluno.com/blog/signs-your-website-is-losing-customers/`
+- blog/website-first-screen/index.html:9 · external URL · `https://designluno.com/blog/website-first-screen/`
+- blog/website-first-screen/index.html:15 · external URL · `https://designluno.com/blog/website-first-screen/`
+- blog/website-looks-like-competitors/index.html:9 · external URL · `https://designluno.com/blog/website-looks-like-competitors/`
+- blog/website-looks-like-competitors/index.html:15 · external URL · `https://designluno.com/blog/website-looks-like-competitors/`
+- blog/what-is-a-brand-guideline/index.html:9 · external URL · `https://designluno.com/blog/what-is-a-brand-guideline/`
+- blog/what-is-a-brand-guideline/index.html:15 · external URL · `https://designluno.com/blog/what-is-a-brand-guideline/`
+- blog/why-your-brand-looks-cheap/index.html:9 · external URL · `https://designluno.com/blog/why-your-brand-looks-cheap/`
+- blog/why-your-brand-looks-cheap/index.html:15 · external URL · `https://designluno.com/blog/why-your-brand-looks-cheap/`
+- cases/beeyawn/index.html:9 · external URL · `https://designluno.com/cases/beeyawn/`
+- cases/beeyawn/index.html:15 · external URL · `https://designluno.com/cases/beeyawn/`
+- cases/form/index.html:9 · external URL · `https://designluno.com/cases/form/`
+- cases/form/index.html:15 · external URL · `https://designluno.com/cases/form/`
+- cases/index.html:9 · external URL · `https://designluno.com/cases/`
+- cases/index.html:15 · external URL · `https://designluno.com/cases/`
+- cases/midas/index.html:9 · external URL · `https://designluno.com/cases/midas/`
+- cases/midas/index.html:15 · external URL · `https://designluno.com/cases/midas/`
+- cases/orta/index.html:9 · external URL · `https://designluno.com/cases/orta/`
+- cases/orta/index.html:15 · external URL · `https://designluno.com/cases/orta/`
+- cases/project-54/index.html:9 · external URL · `https://designluno.com/cases/project-54/`
+- cases/project-54/index.html:15 · external URL · `https://designluno.com/cases/project-54/`
+- cases/set/index.html:9 · external URL · `https://designluno.com/cases/set/`
+- cases/set/index.html:15 · external URL · `https://designluno.com/cases/set/`
+- cookies/index.html:9 · external URL · `https://designluno.com/cookies/`
+- cookies/index.html:15 · external URL · `https://designluno.com/cookies/`
+- index.html:15 · external URL · `https://schema.org`
+- index.html:15 · external URL · `https://designluno.com/`
+- index.html:15 · external URL · `https://www.instagram.com/dsgn.luno/`
+- index.html:15 · external URL · `https://www.behance.net/dsgn_luno`
+- index.html:15 · external URL · `https://t.me/dsgn_luno`
+- index.html:15 · external URL · `https://wa.me/995599906542`
+- package-lock.json:30 · external URL · `https://registry.npmmirror.com/@babel/code-frame/-/code-frame-7.29.17.tgz`
+- package-lock.json:45 · external URL · `https://registry.npmmirror.com/@babel/compat-data/-/compat-data-7.29.17.tgz`
+- package-lock.json:55 · external URL · `https://registry.npmmirror.com/@babel/core/-/core-7.29.17.tgz`
+- package-lock.json:81 · external URL · `https://opencollective.com/babel`
+- package-lock.json:86 · external URL · `https://registry.npmmirror.com/@babel/generator/-/generator-7.29.17.tgz`
+- package-lock.json:103 · external URL · `https://registry.npmmirror.com/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.17.tgz`
+- package-lock.json:120 · external URL · `https://registry.npmmirror.com/@babel/helper-globals/-/helper-globals-7.29.17.tgz`
+- package-lock.json:130 · external URL · `https://registry.npmmirror.com/@babel/helper-module-imports/-/helper-module-imports-7.29.17.tgz`
+- package-lock.json:144 · external URL · `https://registry.npmmirror.com/@babel/helper-module-transforms/-/helper-module-transforms-7.29.17.tgz`
+- package-lock.json:162 · external URL · `https://registry.npmmirror.com/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.17.tgz`
+- package-lock.json:172 · external URL · `https://registry.npmmirror.com/@babel/helper-string-parser/-/helper-string-parser-7.29.17.tgz`
+- package-lock.json:182 · external URL · `https://registry.npmmirror.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.17.tgz`
+- package-lock.json:192 · external URL · `https://registry.npmmirror.com/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz`
+- package-lock.json:202 · external URL · `https://registry.npmmirror.com/@babel/helpers/-/helpers-7.29.17.tgz`
+- package-lock.json:216 · external URL · `https://registry.npmmirror.com/@babel/parser/-/parser-7.29.17.tgz`
+- package-lock.json:232 · external URL · `https://registry.npmmirror.com/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.29.7.tgz`
+- package-lock.json:248 · external URL · `https://registry.npmmirror.com/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.29.7.tgz`
+- package-lock.json:264 · external URL · `https://registry.npmmirror.com/@babel/template/-/template-7.29.17.tgz`
+- package-lock.json:279 · external URL · `https://registry.npmmirror.com/@babel/traverse/-/traverse-7.29.17.tgz`
+- package-lock.json:298 · external URL · `https://registry.npmmirror.com/@babel/types/-/types-7.29.17.tgz`
+- package-lock.json:312 · external URL · `https://registry.npmmirror.com/@emnapi/runtime/-/runtime-1.11.3.tgz`
+- package-lock.json:322 · external URL · `https://registry.npmmirror.com/@esbuild/aix-ppc64/-/aix-ppc64-0.25.12.tgz`
+- package-lock.json:339 · external URL · `https://registry.npmmirror.com/@esbuild/android-arm/-/android-arm-0.25.12.tgz`
+- package-lock.json:356 · external URL · `https://registry.npmmirror.com/@esbuild/android-arm64/-/android-arm64-0.25.12.tgz`
+- package-lock.json:373 · external URL · `https://registry.npmmirror.com/@esbuild/android-x64/-/android-x64-0.25.12.tgz`
+- package-lock.json:390 · external URL · `https://registry.npmmirror.com/@esbuild/darwin-arm64/-/darwin-arm64-0.25.12.tgz`
+- package-lock.json:407 · external URL · `https://registry.npmmirror.com/@esbuild/darwin-x64/-/darwin-x64-0.25.12.tgz`
+- package-lock.json:424 · external URL · `https://registry.npmmirror.com/@esbuild/freebsd-arm64/-/freebsd-arm64-0.25.12.tgz`
+- package-lock.json:441 · external URL · `https://registry.npmmirror.com/@esbuild/freebsd-x64/-/freebsd-x64-0.25.12.tgz`
+- package-lock.json:458 · external URL · `https://registry.npmmirror.com/@esbuild/linux-arm/-/linux-arm-0.25.12.tgz`
+- package-lock.json:475 · external URL · `https://registry.npmmirror.com/@esbuild/linux-arm64/-/linux-arm64-0.25.12.tgz`
+- package-lock.json:492 · external URL · `https://registry.npmmirror.com/@esbuild/linux-ia32/-/linux-ia32-0.25.12.tgz`
+- package-lock.json:509 · external URL · `https://registry.npmmirror.com/@esbuild/linux-loong64/-/linux-loong64-0.25.12.tgz`
+- package-lock.json:526 · external URL · `https://registry.npmmirror.com/@esbuild/linux-mips64el/-/linux-mips64el-0.25.12.tgz`
+- package-lock.json:543 · external URL · `https://registry.npmmirror.com/@esbuild/linux-ppc64/-/linux-ppc64-0.25.12.tgz`
+- package-lock.json:560 · external URL · `https://registry.npmmirror.com/@esbuild/linux-riscv64/-/linux-riscv64-0.25.12.tgz`
+- package-lock.json:577 · external URL · `https://registry.npmmirror.com/@esbuild/linux-s390x/-/linux-s390x-0.25.12.tgz`
+- package-lock.json:594 · external URL · `https://registry.npmmirror.com/@esbuild/linux-x64/-/linux-x64-0.25.12.tgz`
+- package-lock.json:611 · external URL · `https://registry.npmmirror.com/@esbuild/netbsd-arm64/-/netbsd-arm64-0.25.12.tgz`
+- package-lock.json:628 · external URL · `https://registry.npmmirror.com/@esbuild/netbsd-x64/-/netbsd-x64-0.25.12.tgz`
+- package-lock.json:645 · external URL · `https://registry.npmmirror.com/@esbuild/openbsd-arm64/-/openbsd-arm64-0.25.12.tgz`
+- package-lock.json:662 · external URL · `https://registry.npmmirror.com/@esbuild/openbsd-x64/-/openbsd-x64-0.25.12.tgz`
+- package-lock.json:679 · external URL · `https://registry.npmmirror.com/@esbuild/openharmony-arm64/-/openharmony-arm64-0.25.12.tgz`
+- package-lock.json:696 · external URL · `https://registry.npmmirror.com/@esbuild/sunos-x64/-/sunos-x64-0.25.12.tgz`
+- package-lock.json:713 · external URL · `https://registry.npmmirror.com/@esbuild/win32-arm64/-/win32-arm64-0.25.12.tgz`
+- package-lock.json:730 · external URL · `https://registry.npmmirror.com/@esbuild/win32-ia32/-/win32-ia32-0.25.12.tgz`
+- package-lock.json:747 · external URL · `https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.25.12.tgz`
+- package-lock.json:764 · external URL · `https://registry.npmmirror.com/@fontsource-variable/fraunces/-/fraunces-5.3.0.tgz`
+- package-lock.json:768 · external URL · `https://github.com/sponsors/ayuhito`
+- package-lock.json:773 · external URL · `https://registry.npmmirror.com/@fontsource-variable/inter/-/inter-5.3.0.tgz`
+- package-lock.json:777 · external URL · `https://github.com/sponsors/ayuhito`
+- package-lock.json:782 · external URL · `https://registry.npmmirror.com/@fontsource/sometype-mono/-/sometype-mono-5.3.0.tgz`
+- package-lock.json:786 · external URL · `https://github.com/sponsors/ayuhito`
+- package-lock.json:791 · external URL · `https://registry.npmmirror.com/@img/colour/-/colour-1.1.0.tgz`
+- package-lock.json:800 · external URL · `https://registry.npmmirror.com/@img/sharp-darwin-arm64/-/sharp-darwin-arm64-0.35.6.tgz`
+- package-lock.json:814 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:822 · external URL · `https://registry.npmmirror.com/@img/sharp-darwin-x64/-/sharp-darwin-x64-0.35.6.tgz`
+- package-lock.json:836 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:844 · external URL · `https://registry.npmmirror.com/@img/sharp-freebsd-wasm32/-/sharp-freebsd-wasm32-0.35.6.tgz`
+- package-lock.json:858 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:863 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-darwin-arm64/-/sharp-libvips-darwin-arm64-1.3.5.tgz`
+- package-lock.json:874 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:879 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-darwin-x64/-/sharp-libvips-darwin-x64-1.3.5.tgz`
+- package-lock.json:890 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:895 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linux-arm/-/sharp-libvips-linux-arm-1.3.5.tgz`
+- package-lock.json:909 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:914 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linux-arm64/-/sharp-libvips-linux-arm64-1.3.5.tgz`
+- package-lock.json:928 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:933 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linux-ppc64/-/sharp-libvips-linux-ppc64-1.3.5.tgz`
+- package-lock.json:947 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:952 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linux-riscv64/-/sharp-libvips-linux-riscv64-1.3.5.tgz`
+- package-lock.json:966 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:971 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linux-s390x/-/sharp-libvips-linux-s390x-1.3.5.tgz`
+- package-lock.json:985 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:990 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.3.5.tgz`
+- package-lock.json:1004 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1009 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linuxmusl-arm64/-/sharp-libvips-linuxmusl-arm64-1.3.5.tgz`
+- package-lock.json:1023 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1028 · external URL · `https://registry.npmmirror.com/@img/sharp-libvips-linuxmusl-x64/-/sharp-libvips-linuxmusl-x64-1.3.5.tgz`
+- package-lock.json:1042 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1047 · external URL · `https://registry.npmmirror.com/@img/sharp-linux-arm/-/sharp-linux-arm-0.35.6.tgz`
+- package-lock.json:1064 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1072 · external URL · `https://registry.npmmirror.com/@img/sharp-linux-arm64/-/sharp-linux-arm64-0.35.6.tgz`
+- package-lock.json:1089 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1097 · external URL · `https://registry.npmmirror.com/@img/sharp-linux-ppc64/-/sharp-linux-ppc64-0.35.6.tgz`
+- package-lock.json:1114 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1122 · external URL · `https://registry.npmmirror.com/@img/sharp-linux-riscv64/-/sharp-linux-riscv64-0.35.6.tgz`
+- package-lock.json:1139 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1147 · external URL · `https://registry.npmmirror.com/@img/sharp-linux-s390x/-/sharp-linux-s390x-0.35.6.tgz`
+- package-lock.json:1164 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1172 · external URL · `https://registry.npmmirror.com/@img/sharp-linux-x64/-/sharp-linux-x64-0.35.6.tgz`
+- package-lock.json:1189 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1197 · external URL · `https://registry.npmmirror.com/@img/sharp-linuxmusl-arm64/-/sharp-linuxmusl-arm64-0.35.6.tgz`
+- package-lock.json:1214 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1222 · external URL · `https://registry.npmmirror.com/@img/sharp-linuxmusl-x64/-/sharp-linuxmusl-x64-0.35.6.tgz`
+- package-lock.json:1239 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1247 · external URL · `https://registry.npmmirror.com/@img/sharp-wasm32/-/sharp-wasm32-0.35.6.tgz`
+- package-lock.json:1258 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1263 · external URL · `https://registry.npmmirror.com/@img/sharp-webcontainers-wasm32/-/sharp-webcontainers-wasm32-0.35.6.tgz`
+- package-lock.json:1277 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1282 · external URL · `https://registry.npmmirror.com/@img/sharp-win32-arm64/-/sharp-win32-arm64-0.35.6.tgz`
+- package-lock.json:1296 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1301 · external URL · `https://registry.npmmirror.com/@img/sharp-win32-ia32/-/sharp-win32-ia32-0.35.6.tgz`
+- package-lock.json:1315 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1320 · external URL · `https://registry.npmmirror.com/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.6.tgz`
+- package-lock.json:1334 · external URL · `https://opencollective.com/libvips`
+- package-lock.json:1339 · external URL · `https://registry.npmmirror.com/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz`
+- package-lock.json:1350 · external URL · `https://registry.npmmirror.com/@jridgewell/remapping/-/remapping-2.3.5.tgz`
+- package-lock.json:1361 · external URL · `https://registry.npmmirror.com/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz`
+- package-lock.json:1371 · external URL · `https://registry.npmmirror.com/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz`
+- package-lock.json:1378 · external URL · `https://registry.npmmirror.com/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz`
+- package-lock.json:1389 · external URL · `https://registry.npmmirror.com/@rolldown/pluginutils/-/pluginutils-1.0.0-beta.27.tgz`
+- package-lock.json:1396 · external URL · `https://registry.npmmirror.com/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.70.0.tgz`
+- package-lock.json:1410 · external URL · `https://registry.npmmirror.com/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.70.0.tgz`
+- package-lock.json:1424 · external URL · `https://registry.npmmirror.com/@rollup/rollup-android-x64/-/rollup-android-x64-4.70.0.tgz`
+- package-lock.json:1438 · external URL · `https://registry.npmmirror.com/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.70.0.tgz`
+- package-lock.json:1452 · external URL · `https://registry.npmmirror.com/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.70.0.tgz`
+- package-lock.json:1466 · external URL · `https://registry.npmmirror.com/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.70.0.tgz`
+- package-lock.json:1480 · external URL · `https://registry.npmmirror.com/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.70.0.tgz`
+- package-lock.json:1494 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.70.0.tgz`
+- package-lock.json:1511 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.70.0.tgz`
+- package-lock.json:1528 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.70.0.tgz`
+- package-lock.json:1545 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.70.0.tgz`
+- package-lock.json:1562 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.70.0.tgz`
+- package-lock.json:1579 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.70.0.tgz`
+- package-lock.json:1596 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.70.0.tgz`
+- package-lock.json:1613 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.70.0.tgz`
+- package-lock.json:1630 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.70.0.tgz`
+- package-lock.json:1647 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.70.0.tgz`
+- package-lock.json:1664 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.70.0.tgz`
+- package-lock.json:1681 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.70.0.tgz`
+- package-lock.json:1698 · external URL · `https://registry.npmmirror.com/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.70.0.tgz`
+- package-lock.json:1715 · external URL · `https://registry.npmmirror.com/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.70.0.tgz`
+- package-lock.json:1729 · external URL · `https://registry.npmmirror.com/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.70.0.tgz`
+- package-lock.json:1743 · external URL · `https://registry.npmmirror.com/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.70.0.tgz`
+- package-lock.json:1757 · external URL · `https://registry.npmmirror.com/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.70.0.tgz`
+- package-lock.json:1771 · external URL · `https://registry.npmmirror.com/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.70.0.tgz`
+- package-lock.json:1785 · external URL · `https://registry.npmmirror.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.70.0.tgz`
+- package-lock.json:1799 · external URL · `https://registry.npmmirror.com/@types/babel__core/-/babel__core-7.20.5.tgz`
+- package-lock.json:1813 · external URL · `https://registry.npmmirror.com/@types/babel__generator/-/babel__generator-7.27.0.tgz`
+- package-lock.json:1823 · external URL · `https://registry.npmmirror.com/@types/babel__template/-/babel__template-7.4.4.tgz`
+- package-lock.json:1834 · external URL · `https://registry.npmmirror.com/@types/babel__traverse/-/babel__traverse-7.28.0.tgz`
+- package-lock.json:1844 · external URL · `https://registry.npmmirror.com/@types/estree/-/estree-1.0.11.tgz`
+- package-lock.json:1851 · external URL · `https://registry.npmmirror.com/@types/node/-/node-26.6.11.tgz`
+- package-lock.json:1861 · external URL · `https://registry.npmmirror.com/@types/prop-types/-/prop-types-15.7.15.tgz`
+- package-lock.json:1868 · external URL · `https://registry.npmmirror.com/@types/react/-/react-18.3.32.tgz`
+- package-lock.json:1879 · external URL · `https://registry.npmmirror.com/@types/react-dom/-/react-dom-18.3.7.tgz`
+- package-lock.json:1889 · external URL · `https://registry.npmmirror.com/@vitejs/plugin-react/-/plugin-react-4.7.0.tgz`
+- package-lock.json:1910 · external URL · `https://registry.npmmirror.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.42.tgz`
+- package-lock.json:1923 · external URL · `https://registry.npmmirror.com/browserslist/-/browserslist-4.29.6.tgz`
+- 还有 92 条未展开
+
+## 结论
+- 需要处理上面的残留项后再声明可部署。

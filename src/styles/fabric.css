@@ -1,0 +1,306 @@
+/* ============================================================
+   布艺材质系统 —— Fabric & Thread
+   全站禁止扁平纯色：背景由「织纹渐变 + 起伏 + 真实布纹照片」构成。
+   拼接痕迹清零：
+     · 织纹只用 repeating-linear-gradient（数学上必然无缝）
+     · 真实布纹照片以 fixed + cover 方式整屏铺一张，绝不平铺
+     · 印花只做角落装饰，单张大图 + 渐隐遮罩，绝不平铺
+   ============================================================ */
+
+/* ---------- 1. 全局底布 ---------- */
+html {
+  background-color: var(--cloth-cream);
+}
+
+body {
+  background-color: var(--cloth-cream);
+  background-image:
+    var(--weave-twill),
+    var(--cloth-relief),
+    var(--grad-oat);
+  color: var(--thread-ink);
+}
+
+/* 真实布纹照片：整屏一张，fixed + cover，不重复 → 没有任何接缝 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  /* 1024px 素亚麻按 1:1 平铺：织纹清晰可见但柔和；
+     贴图已做无缝处理（高低频分离 + 50% 偏移交叉混合），因此没有接缝。 */
+  background-image: url("/img/fabric.webp");
+  background-size: 1024px 1024px;
+  background-position: 0 0;
+  background-repeat: repeat;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+/* ---------- 2. 布色分区层 ---------- */
+.cloth-cream,
+.cloth-oat,
+.cloth-frost,
+.cloth-canvas {
+  position: relative;
+  isolation: isolate;
+}
+
+.cloth-cream {
+  background-color: var(--cloth-cream);
+  background-image: var(--weave-twill), var(--cloth-relief);
+}
+.cloth-oat {
+  background-color: var(--cloth-oat);
+  background-image: var(--weave-twill), var(--cloth-relief);
+}
+.cloth-frost {
+  background-color: var(--cloth-frost);
+  background-image: var(--weave-frost), radial-gradient(130% 100% at 12% 8%, rgba(255, 255, 255, 0.95) 0%, transparent 60%);
+}
+.cloth-canvas {
+  background-color: var(--cloth-oat);
+  background-image: var(--weave-canvas), var(--cloth-relief);
+}
+
+/* ---------- 3. 印花层：单张大图做角落装饰，绝不平铺 ---------- */
+.print-corner {
+  position: relative;
+}
+.print-corner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background-repeat: no-repeat;
+  background-position: right -6% bottom -8%;
+  background-size: min(560px, 62%) auto;
+  opacity: 0.2;
+  -webkit-mask-image: radial-gradient(120% 120% at 100% 100%, #000 0%, transparent 68%);
+  mask-image: radial-gradient(120% 120% at 100% 100%, #000 0%, transparent 68%);
+}
+.print-corner.floral::before {
+  background-image: url("/img/print-floral.webp");
+}
+.print-corner.snow::before {
+  background-image: url("/img/print-snow.webp");
+  background-position: left -6% top -8%;
+  -webkit-mask-image: radial-gradient(120% 120% at 0% 0%, #000 0%, transparent 68%);
+  mask-image: radial-gradient(120% 120% at 0% 0%, #000 0%, transparent 68%);
+}
+.print-corner.botanical::before {
+  background-image: url("/img/print-botanical.webp");
+}
+
+/* ---------- 4. 布贴（Patch）材质 ---------- */
+.patch {
+  position: relative;
+  border-radius: var(--r);
+  background-color: rgba(255, 255, 255, 0.78);
+  background-image:
+    var(--weave-plain),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(255, 255, 255, 0) 60%);
+  box-shadow: var(--patch-shadow), var(--patch-inner);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+.patch::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    inset 0 0 0 1px rgba(43, 33, 64, 0.08),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.7);
+}
+
+/* ---------- 5. 缝线（Stitch） ---------- */
+.stitch {
+  position: relative;
+}
+.stitch::after {
+  content: "";
+  position: absolute;
+  inset: var(--stitch-inset);
+  border-radius: calc(var(--r) - var(--stitch-inset) + 2px);
+  border: var(--stitch-width) dashed var(--stitch-color);
+  pointer-events: none;
+  opacity: 0.55;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.85));
+}
+.stitch-fine::after {
+  inset: 5px;
+  border-width: 1.5px;
+  border-radius: calc(var(--r-in) - 3px);
+  opacity: 0.45;
+}
+
+/* 锁边 / 缎面绣包边：斜向绞合绳纹环 */
+.satin {
+  position: relative;
+}
+.satin::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 4px;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--satin-a, var(--thread-gold)) 0 2.5px,
+    var(--satin-b, #E08E00) 2.5px 5px
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  filter: drop-shadow(0 1px 1px rgba(43, 33, 64, 0.2));
+}
+
+.seam-cross {
+  height: 12px;
+  border: 0;
+  margin: 0;
+  background-image:
+    linear-gradient(45deg, transparent 44%, var(--stitch-color) 44% 56%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, var(--stitch-color) 44% 56%, transparent 56%);
+  background-size: 12px 12px;
+  opacity: 0.32;
+}
+.seam-run {
+  height: 0;
+  border: 0;
+  margin: 0;
+  border-top: var(--stitch-width) dashed var(--stitch-color);
+  opacity: 0.38;
+}
+
+/* ---------- 6. 绣线文字 ---------- */
+.thread {
+  text-shadow: var(--thread-raise);
+}
+.thread-soft {
+  text-shadow: var(--thread-raise-soft);
+}
+
+/* ---------- 7. 布章按钮 ---------- */
+.badge {
+  position: relative;
+  border: 0;
+  border-radius: var(--r-btn);
+  background-color: var(--badge-bg, var(--thread-gold));
+  background-image:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.3) 0 2px, rgba(255, 255, 255, 0) 2px 5px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0%, rgba(43, 33, 64, 0.08) 100%);
+  color: var(--badge-ink, var(--thread-ink));
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.65),
+    0 8px 16px -10px rgba(43, 33, 64, 0.42),
+    0 1px 2px rgba(43, 33, 64, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -2px 0 rgba(43, 33, 64, 0.12);
+  transition:
+    transform 0.35s var(--ease-out-soft),
+    box-shadow 0.35s var(--ease-out-soft),
+    filter 0.3s;
+}
+.badge::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 3px;
+  pointer-events: none;
+  background: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.65) 0 2px, rgba(43, 33, 64, 0.14) 2px 4px);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+.badge::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: calc(var(--r-btn) - 4px);
+  border: 1.5px dashed rgba(43, 33, 64, 0.3);
+  pointer-events: none;
+}
+.badge:hover {
+  transform: translateY(-2px);
+}
+.badge:active {
+  transform: translateY(0);
+  filter: brightness(0.97);
+}
+
+/* ---------- 8. 编织绳结 ---------- */
+.cord {
+  display: inline-block;
+  width: 1.9em;
+  height: 0.9em;
+  vertical-align: -0.08em;
+}
+
+/* ---------- 9. 针脚走线动画 ---------- */
+.stitch-path {
+  stroke-dasharray: var(--len, 1200);
+  stroke-dashoffset: var(--len, 1200);
+  transition: stroke-dashoffset 1.1s var(--ease-drape);
+}
+.stitch-draw .stitch-path,
+.stitch-path.on {
+  stroke-dashoffset: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .stitch-path {
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+}
+
+/* ---------- 10. 织物回弹 ---------- */
+.cloth-lift {
+  transition:
+    transform 0.5s var(--ease-spring),
+    box-shadow 0.45s var(--ease-out-soft);
+}
+.cloth-lift:hover {
+  transform: translateY(-3px) rotate(-0.25deg);
+}
+
+/* ---------- 11. 丝线流光：给刺绣图加一道缓慢掠过的柔光 ---------- */
+@keyframes thread-sheen {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+.sheen {
+  position: relative;
+  overflow: hidden;
+}
+.sheen::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%);
+  animation: thread-sheen 4.6s var(--ease-drape) infinite;
+  mix-blend-mode: screen;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sheen::after {
+    animation: none;
+    opacity: 0;
+  }
+}

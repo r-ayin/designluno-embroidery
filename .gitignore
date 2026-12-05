@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# 生图中间产物与本地截图
+.img-cache/
+shots/
+
+# 原站逆向抓取的资料（第三方源码与截图，不随仓库发布）
+research/
+RECON/screenshots/

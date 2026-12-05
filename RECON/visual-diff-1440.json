@@ -1,0 +1,26 @@
+{
+  "original": {
+    "width": 1440,
+    "height": 17024
+  },
+  "clone": {
+    "width": 1440,
+    "height": 16976
+  },
+  "comparedCanvas": {
+    "width": 1440,
+    "height": 17024
+  },
+  "threshold": 0.08,
+  "changedPixels": 23737937,
+  "totalPixels": 24514560,
+  "diffPixelRatio": 0.9683199290544069,
+  "meanAbsDiff": 0.5615881511620627,
+  "rmse": 0.5934959990152132,
+  "visualScore": 1,
+  "files": {
+    "original": "/Users/a123/Downloads/designluno-embroidery/RECON/screenshots/original-1440.png",
+    "clone": "/Users/a123/Downloads/designluno-embroidery/RECON/screenshots/clone-1440.png",
+    "diff": "/Users/a123/Downloads/designluno-embroidery/RECON/screenshots/visual-diff-1440.png"
+  }
+}
